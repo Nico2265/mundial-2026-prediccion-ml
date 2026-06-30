@@ -1,0 +1,129 @@
+season,match_date,stage,home_team_id,away_team_id,home_team,away_team,home_score,away_score,home_xg,away_xg,home_fouls,away_fouls,home_yellows,away_yellows,home_reds,away_reds
+2022,2022-12-01,Group Stage,CAN,MAR,Canada,Morocco,1,2,1.096,0.426,16,15,4,0,0,0
+2022,2022-11-21,Group Stage,ENG,IRN,England,Iran,6,2,1.987,1.456,9,21,0,2,0,0
+2022,2022-12-01,Group Stage,CRO,BEL,Croatia,Belgium,0,0,0.695,2.382,11,10,0,1,0,0
+2022,2022-11-25,Group Stage,NED,ECU,Netherlands,Ecuador,1,1,0.104,1.651,16,13,0,1,0,0
+2022,2022-12-01,Group Stage,JPN,ESP,Japan,Spain,2,1,1.158,0.858,11,8,3,0,0,0
+2022,2022-11-25,Group Stage,ENG,USA,England,United States,0,0,0.461,0.514,11,16,0,0,0,0
+2022,2022-11-29,Group Stage,IRN,USA,Iran,United States,0,1,0.921,1.17,21,13,3,1,0,0
+2022,2022-11-23,Group Stage,MAR,CRO,Morocco,Croatia,0,0,0.363,0.85,18,12,1,0,0,0
+2022,2022-11-25,Group Stage,WAL,IRN,Wales,Iran,0,2,0.616,1.454,9,10,1,2,1,0
+2022,2022-11-30,Group Stage,TUN,FRA,Tunisia,France,1,0,0.298,0.477,16,8,1,0,0,0
+2022,2022-11-29,Group Stage,WAL,ENG,Wales,England,0,3,0.208,2.915,19,11,2,0,0,0
+2022,2022-11-24,Group Stage,SUI,CMR,Switzerland,Cameroon,1,0,1.427,0.613,14,10,2,1,0,0
+2022,2022-11-24,Group Stage,POR,GHA,Portugal,Ghana,3,2,2.097,0.78,15,20,2,4,0,0
+2022,2022-11-21,Group Stage,SEN,NED,Senegal,Netherlands,0,2,0.691,1.124,13,16,2,1,0,0
+2022,2022-11-21,Group Stage,USA,WAL,United States,Wales,1,1,0.602,1.395,17,10,4,2,0,0
+2022,2022-11-26,Group Stage,POL,KSA,Poland,Saudi Arabia,2,0,1.734,1.972,18,16,3,2,0,0
+2022,2022-11-29,Group Stage,NED,QAT,Netherlands,Qatar,2,0,1.714,0.144,19,8,1,0,0,0
+2022,2022-11-26,Group Stage,FRA,DEN,France,Denmark,2,1,1.934,0.889,4,11,1,2,0,0
+2022,2022-11-23,Group Stage,GER,JPN,Germany,Japan,1,2,2.768,1.249,7,15,0,0,0,0
+2022,2022-11-22,Group Stage,DEN,TUN,Denmark,Tunisia,0,0,1.567,1.06,13,10,2,1,0,0
+2022,2022-11-22,Group Stage,MEX,POL,Mexico,Poland,0,0,0.529,1.138,14,15,2,1,0,0
+2022,2022-11-25,Group Stage,QAT,SEN,Qatar,Senegal,1,3,0.96,0.903,11,13,3,3,0,0
+2022,2022-11-23,Group Stage,BEL,CAN,Belgium,Canada,1,0,0.67,2.546,11,15,3,2,0,0
+2022,2022-11-28,Group Stage,BRA,SUI,Brazil,Switzerland,1,0,0.923,0.289,10,18,1,1,0,0
+2022,2022-12-09,Quarter-finals,NED,ARG,Netherlands,Argentina,2,2,4.487,5.857,37,22,8,8,1,0
+2022,2022-12-01,Group Stage,CRC,GER,Costa Rica,Germany,2,4,1.035,4.316,4,9,1,0,0,0
+2022,2022-11-27,Group Stage,JPN,CRC,Japan,Costa Rica,0,1,0.774,0.199,24,13,3,3,0,0
+2022,2022-12-18,Final,ARG,FRA,Argentina,France,3,3,5.892,5.407,29,19,5,3,0,0
+2022,2022-12-17,3rd Place Final,CRO,MAR,Croatia,Morocco,2,1,0.849,0.991,14,15,0,2,0,0
+2022,2022-12-02,Group Stage,SRB,SUI,Serbia,Switzerland,2,3,1.189,3.104,21,14,7,4,0,0
+2022,2022-12-03,Round of 16,ARG,AUS,Argentina,Australia,2,1,1.482,0.426,9,18,0,2,0,0
+2022,2022-11-30,Group Stage,AUS,DEN,Australia,Denmark,1,0,0.47,0.737,12,10,2,1,0,0
+2022,2022-11-24,Group Stage,BRA,SRB,Brazil,Serbia,2,0,2.124,0.163,8,11,0,3,0,0
+2022,2022-11-26,Group Stage,TUN,AUS,Tunisia,Australia,0,1,1.052,0.359,15,16,3,0,0,0
+2022,2022-11-29,Group Stage,ECU,SEN,Ecuador,Senegal,1,2,1.002,1.707,23,10,0,1,0,0
+2022,2022-11-24,Group Stage,URU,KOR,Uruguay,South Korea,0,0,0.417,0.493,7,11,1,1,0,0
+2022,2022-12-10,Quarter-finals,MAR,POR,Morocco,Portugal,1,0,0.972,0.744,18,9,3,1,1,0
+2022,2022-11-30,Group Stage,KSA,MEX,Saudi Arabia,Mexico,1,2,1.076,2.322,21,18,6,1,0,0
+2022,2022-11-30,Group Stage,POL,ARG,Poland,Argentina,0,2,0.198,3.077,9,12,1,1,0,0
+2022,2022-11-26,Group Stage,ARG,MEX,Argentina,Mexico,2,0,0.325,0.206,15,21,1,4,0,0
+2022,2022-12-06,Round of 16,POR,SUI,Portugal,Switzerland,6,1,2.284,1.272,14,15,0,2,0,0
+2022,2022-12-04,Round of 16,ENG,SEN,England,Senegal,3,0,1.02,0.973,16,13,0,1,0,0
+2022,2022-12-13,Semi-finals,ARG,CRO,Argentina,Croatia,3,0,1.864,0.41,20,10,2,2,0,0
+2022,2022-12-10,Quarter-finals,ENG,FRA,England,France,1,2,2.353,0.839,10,15,1,3,0,0
+2022,2022-12-14,Semi-finals,FRA,MAR,France,Morocco,2,0,2.002,1.23,14,14,0,1,0,0
+2022,2022-12-09,Quarter-finals,CRO,BRA,Croatia,Brazil,1,1,3.767,4.95,23,25,2,3,0,0
+2022,2022-12-06,Round of 16,MAR,ESP,Morocco,Spain,0,0,3.704,2.845,19,14,1,1,0,0
+2022,2022-12-05,Round of 16,JPN,CRO,Japan,Croatia,1,1,4.203,3.988,13,16,0,2,0,0
+2022,2022-12-05,Round of 16,BRA,KOR,Brazil,South Korea,4,1,3.261,0.345,8,12,0,1,0,0
+2022,2022-12-04,Round of 16,FRA,POL,France,Poland,3,1,1.126,1.594,11,10,1,2,0,0
+2022,2022-12-03,Round of 16,NED,USA,Netherlands,United States,3,1,1.482,1.652,11,5,2,0,0,0
+2022,2022-11-28,Group Stage,POR,URU,Portugal,Uruguay,2,0,1.214,1.217,11,16,3,2,0,0
+2022,2022-11-27,Group Stage,ESP,GER,Spain,Germany,1,1,0.64,1.147,14,15,1,3,0,0
+2022,2022-11-28,Group Stage,CMR,SRB,Cameroon,Serbia,3,3,2.07,1.738,9,16,2,2,0,0
+2022,2022-11-27,Group Stage,BEL,MAR,Belgium,Morocco,0,2,0.643,0.991,10,16,1,1,0,0
+2022,2022-11-20,Group Stage,QAT,ECU,Qatar,Ecuador,0,2,0.304,1.154,17,14,4,2,0,0
+2022,2022-11-22,Group Stage,ARG,KSA,Argentina,Saudi Arabia,1,2,2.492,0.153,7,22,0,6,0,0
+2022,2022-11-28,Group Stage,KOR,GHA,South Korea,Ghana,2,3,1.368,1.181,15,10,2,2,0,0
+2022,2022-12-02,Group Stage,GHA,URU,Ghana,Uruguay,0,2,1.393,1.637,21,11,2,5,0,0
+2022,2022-11-23,Group Stage,ESP,CRC,Spain,Costa Rica,7,0,2.762,0.0,8,14,0,2,0,0
+2022,2022-11-27,Group Stage,CRO,CAN,Croatia,Canada,4,1,2.61,0.287,15,6,2,2,0,0
+2022,2022-12-02,Group Stage,CMR,BRA,Cameroon,Brazil,1,0,0.383,2.378,17,15,5,2,1,0
+2022,2022-11-22,Group Stage,FRA,AUS,France,Australia,4,1,3.17,0.323,4,14,0,3,0,0
+2022,2022-12-02,Group Stage,KOR,POR,South Korea,Portugal,2,1,1.399,0.974,9,10,2,0,0,0
+2018,2018-07-06,Quarter-finals,BRA,BEL,Brazil,Belgium,1,2,2.609,0.405,20,18,2,2,0,0
+2018,2018-07-02,Round of 16,BEL,JPN,Belgium,Japan,3,2,2.918,0.694,13,11,0,1,0,0
+2018,2018-06-24,Group Stage,ENG,PAN,England,Panama,6,1,3.168,1.08,14,13,1,3,0,0
+2018,2018-06-19,Group Stage,POL,SEN,Poland,Senegal,1,2,1.042,1.428,7,17,1,1,0,0
+2018,2018-06-22,Group Stage,SRB,SUI,Serbia,Switzerland,1,2,1.153,1.557,20,13,4,1,0,0
+2018,2018-06-18,Group Stage,SWE,KOR,Sweden,South Korea,1,0,2.015,0.414,19,22,1,2,0,0
+2018,2018-06-17,Group Stage,GER,MEX,Germany,Mexico,0,1,2.299,0.993,13,15,2,2,0,0
+2018,2018-06-20,Group Stage,IRN,ESP,Iran,Spain,0,1,0.426,2.197,14,15,2,0,0,0
+2018,2018-06-20,Group Stage,URU,KSA,Uruguay,Saudi Arabia,1,0,1.807,0.273,13,12,0,0,0,0
+2018,2018-06-21,Group Stage,FRA,PER,France,Peru,1,0,1.862,0.625,11,14,2,2,0,0
+2018,2018-06-21,Group Stage,ARG,CRO,Argentina,Croatia,0,3,1.218,1.832,20,23,4,4,0,0
+2018,2018-07-03,Round of 16,COL,ENG,Colombia,England,1,1,4.749,6.162,23,13,6,2,0,0
+2018,2018-06-28,Group Stage,PAN,TUN,Panama,Tunisia,1,2,0.691,2.852,20,20,1,3,0,0
+2018,2018-06-28,Group Stage,JPN,POL,Japan,Poland,0,1,0.891,1.041,12,9,1,0,0,0
+2018,2018-06-26,Group Stage,ISL,CRO,Iceland,Croatia,1,2,2.133,0.674,14,13,3,1,0,0
+2018,2018-06-19,Group Stage,RUS,EGY,Russia,Egypt,3,1,0.981,1.698,10,11,2,1,0,0
+2018,2018-06-16,Group Stage,ARG,ISL,Argentina,Iceland,1,1,2.081,1.032,11,17,0,0,0,0
+2018,2018-06-28,Group Stage,ENG,BEL,England,Belgium,0,1,1.201,0.965,14,16,0,2,0,0
+2018,2018-07-03,Round of 16,SWE,SUI,Sweden,Switzerland,1,0,0.91,0.533,12,16,1,2,0,1
+2018,2018-06-25,Group Stage,IRN,POR,Iran,Portugal,1,1,1.577,1.522,16,9,1,2,0,0
+2018,2018-06-20,Group Stage,POR,MAR,Portugal,Morocco,1,0,0.885,1.455,18,23,1,1,0,0
+2018,2018-07-11,Semi-finals,CRO,ENG,Croatia,England,2,1,2.141,0.547,26,13,2,1,0,0
+2018,2018-06-22,Group Stage,BRA,CRC,Brazil,Costa Rica,2,0,3.096,0.159,11,17,2,1,0,0
+2018,2018-06-15,Group Stage,EGY,URU,Egypt,Uruguay,0,1,0.364,1.941,16,7,1,0,0,0
+2018,2018-06-23,Group Stage,KOR,MEX,South Korea,Mexico,1,2,0.822,1.878,26,8,3,0,0,0
+2018,2018-06-18,Group Stage,BEL,PAN,Belgium,Panama,3,0,1.212,0.625,17,20,3,5,0,0
+2018,2018-06-24,Group Stage,POL,COL,Poland,Colombia,0,3,1.114,1.387,17,11,2,0,0,0
+2018,2018-06-15,Group Stage,POR,ESP,Portugal,Spain,3,3,1.435,1.661,13,11,1,1,0,0
+2018,2018-06-27,Group Stage,SRB,BRA,Serbia,Brazil,0,2,0.948,1.42,14,7,3,0,0,0
+2018,2018-06-23,Group Stage,GER,SWE,Germany,Sweden,2,1,1.318,0.815,12,17,2,2,1,0
+2018,2018-06-18,Group Stage,TUN,ENG,Tunisia,England,1,2,0.946,2.626,15,9,0,1,0,0
+2018,2018-06-30,Round of 16,FRA,ARG,France,Argentina,4,3,1.638,1.447,23,14,2,4,0,0
+2018,2018-07-01,Round of 16,CRO,DEN,Croatia,Denmark,1,1,6.088,4.614,7,19,0,1,0,0
+2018,2018-06-22,Group Stage,NGA,ISL,Nigeria,Iceland,2,0,1.312,1.552,10,12,1,0,0,0
+2018,2018-06-16,Group Stage,CRO,NGA,Croatia,Nigeria,2,0,1.694,0.762,21,15,2,1,0,0
+2018,2018-06-26,Group Stage,AUS,PER,Australia,Peru,0,2,1.629,0.336,12,12,3,2,0,0
+2018,2018-06-28,Group Stage,SEN,COL,Senegal,Colombia,0,1,0.361,0.285,15,16,1,1,0,0
+2018,2018-06-27,Group Stage,SUI,CRC,Switzerland,Costa Rica,2,2,1.22,1.576,10,15,2,2,0,0
+2018,2018-06-16,Group Stage,FRA,AUS,France,Australia,2,1,1.562,0.98,17,20,1,3,0,0
+2018,2018-06-25,Group Stage,URU,RUS,Uruguay,Russia,3,0,2.483,0.18,19,19,1,2,0,1
+2018,2018-07-02,Round of 16,BRA,MEX,Brazil,Mexico,2,0,3.32,0.583,8,19,2,4,0,0
+2018,2018-06-21,Group Stage,DEN,AUS,Denmark,Australia,1,1,1.014,1.412,7,6,2,0,0,0
+2018,2018-06-17,Group Stage,CRC,SRB,Costa Rica,Serbia,0,1,0.596,1.993,18,13,2,2,0,0
+2018,2018-07-06,Quarter-finals,URU,FRA,Uruguay,France,0,2,0.693,0.539,22,18,2,2,0,0
+2018,2018-07-15,Final,FRA,CRO,France,Croatia,4,2,1.098,1.48,14,14,1,1,0,0
+2018,2018-07-01,Round of 16,ESP,RUS,Spain,Russia,1,1,5.359,4.54,6,21,1,2,0,0
+2018,2018-06-23,Group Stage,BEL,TUN,Belgium,Tunisia,5,2,5.336,1.188,13,15,0,1,0,0
+2018,2018-06-16,Group Stage,PER,DEN,Peru,Denmark,0,1,1.926,1.122,12,21,1,2,0,0
+2018,2018-06-25,Group Stage,ESP,MAR,Spain,Morocco,2,2,2.604,1.072,6,18,0,6,0,0
+2018,2018-06-17,Group Stage,BRA,SUI,Brazil,Switzerland,1,1,1.867,0.472,12,21,1,2,0,0
+2018,2018-06-26,Group Stage,NGA,ARG,Nigeria,Argentina,1,2,1.305,0.851,21,17,2,3,0,0
+2018,2018-06-30,Round of 16,URU,POR,Uruguay,Portugal,2,1,0.476,0.996,14,13,0,1,0,0
+2018,2018-06-15,Group Stage,MAR,IRN,Morocco,Iran,0,1,1.059,0.698,22,16,1,3,0,0
+2018,2018-06-14,Group Stage,RUS,KSA,Russia,Saudi Arabia,5,0,1.282,0.249,23,12,1,1,0,0
+2018,2018-06-27,Group Stage,MEX,SWE,Mexico,Sweden,0,3,1.611,2.79,16,18,3,2,0,0
+2018,2018-07-07,Quarter-finals,SWE,ENG,Sweden,England,0,2,0.834,0.758,14,8,2,1,0,0
+2018,2018-06-27,Group Stage,KOR,GER,South Korea,Germany,2,0,1.775,2.706,16,7,4,0,0,0
+2018,2018-06-19,Group Stage,COL,JPN,Colombia,Japan,1,2,0.806,2.321,15,11,2,0,1,0
+2018,2018-07-10,Semi-finals,FRA,BEL,France,Belgium,1,0,1.682,0.567,6,17,2,3,0,0
+2018,2018-07-14,3rd Place Final,BEL,ENG,Belgium,England,2,0,1.321,1.335,12,4,1,2,0,0
+2018,2018-07-07,Quarter-finals,RUS,CRO,Russia,Croatia,2,2,4.988,5.568,24,18,1,4,0,0
+2018,2018-06-26,Group Stage,DEN,FRA,Denmark,France,0,0,0.139,0.418,11,10,1,0,0,0
+2018,2018-06-24,Group Stage,JPN,SEN,Japan,Senegal,2,2,0.982,1.878,9,15,2,3,0,0
+2018,2018-06-25,Group Stage,KSA,EGY,Saudi Arabia,Egypt,2,1,2.546,0.924,9,17,0,2,0,0

@@ -1,0 +1,105 @@
+id_match,date,group,stage,matchday,status,home_team_id,away_team_id,home_team,away_team,home_score,away_score,home_pen,away_pen,home_formation,away_formation,possession_home,attendance,stadium,winner
+400021443,2026-06-11,Group A,First Stage,,0,MEX,RSA,Mexico,South Africa,2,0,,,4-1-2-3,5-3-2,,80824,Mexico City Stadium,43911
+400021441,2026-06-12,Group A,First Stage,,0,KOR,CZE,Korea Republic,Czechia,2,1,,,3-4-3,5-2-3,,44985,Guadalajara Stadium,43822
+400021449,2026-06-12,Group B,First Stage,,0,CAN,BIH,Canada,Bosnia and Herzegovina,1,1,,,4-4-2,4-4-2,,43002,Toronto Stadium,
+400021458,2026-06-13,Group D,First Stage,,0,USA,PAR,USA,Paraguay,4,1,,,4-2-3-1,4-4-2,,70492,Los Angeles Stadium,43921
+400021447,2026-06-13,Group B,First Stage,,0,QAT,SUI,Qatar,Switzerland,1,1,,,4-2-3-1,4-3-3,,67966,San Francisco Bay Area Stadium,
+400021456,2026-06-13,Group C,First Stage,,0,BRA,MAR,Brazil,Morocco,1,1,,,4-4-2,4-2-3-1,,80663,New York/New Jersey Stadium,
+400021453,2026-06-14,Group C,First Stage,,0,HAI,SCO,Haiti,Scotland,0,1,,,4-4-2,4-4-2,,64146,Boston Stadium,43967
+400021463,2026-06-14,Group D,First Stage,,0,AUS,TUR,Australia,Türkiye,2,0,,,5-4-1,4-2-3-1,,52497,BC Place Vancouver,43976
+400021464,2026-06-14,Group E,First Stage,,0,GER,CUW,Germany,Curaçao,7,1,,,3-4-3,4-1-2-3,,68021,Houston Stadium,43948
+400021470,2026-06-14,Group F,First Stage,,0,NED,JPN,Netherlands,Japan,2,2,,,4-1-2-3,3-4-3,,69285,Dallas Stadium,
+400021467,2026-06-14,Group E,First Stage,,0,CIV,ECU,Côte d'Ivoire,Ecuador,1,0,,,4-4-2,4-4-2,,68274,Philadelphia Stadium,43854
+400021474,2026-06-15,Group F,First Stage,,0,SWE,TUN,Sweden,Tunisia,5,1,,,3-4-1-2,5-3-2,,50987,Monterrey Stadium,43970
+400021482,2026-06-15,Group H,First Stage,,0,ESP,CPV,Spain,Cabo Verde,0,0,,,4-1-2-3,4-1-2-3,,67640,Atlanta Stadium,
+400021478,2026-06-15,Group G,First Stage,,0,BEL,EGY,Belgium,Egypt,1,1,,,4-2-3-1,4-2-3-1,,66775,Seattle Stadium,
+400021486,2026-06-15,Group H,First Stage,,0,KSA,URU,Saudi Arabia,Uruguay,1,1,,,4-4-2,4-4-2,,62764,Miami Stadium,
+400021476,2026-06-16,Group G,First Stage,,0,IRN,NZL,IR Iran,New Zealand,2,2,,,4-3-3,4-4-2,,70108,Los Angeles Stadium,
+400021490,2026-06-16,Group I,First Stage,,0,FRA,SEN,France,Senegal,3,1,,,4-2-3-1,4-3-3,,80545,New York/New Jersey Stadium,43946
+400021488,2026-06-16,Group I,First Stage,,0,IRQ,NOR,Iraq,Norway,1,4,,,4-4-2,4-1-2-3,,63106,Boston Stadium,43961
+400021496,2026-06-17,Group J,First Stage,,0,ARG,ALG,Argentina,Algeria,3,0,,,4-3-3,4-3-3,,69045,Kansas City Stadium,43922
+400021498,2026-06-17,Group J,First Stage,,0,AUT,JOR,Austria,Jordan,3,1,,,4-2-3-1,3-4-3,,68527,San Francisco Bay Area Stadium,43934
+400021502,2026-06-17,Group K,First Stage,,0,POR,COD,Portugal,Congo DR,1,1,,,4-2-3-1,5-3-2,,68777,Houston Stadium,
+400021507,2026-06-17,Group L,First Stage,,0,ENG,CRO,England,Croatia,4,2,,,4-2-3-1,3-4-3,,70389,Dallas Stadium,43942
+400021510,2026-06-17,Group L,First Stage,,0,GHA,PAN,Ghana,Panama,1,0,,,4-1-2-3,3-4-3,,42942,Toronto Stadium,43860
+400021504,2026-06-18,Group K,First Stage,,0,UZB,COL,Uzbekistan,Colombia,1,3,,,3-4-3,4-1-2-3,,80824,Mexico City Stadium,43926
+400021440,2026-06-18,Group A,First Stage,,0,CZE,RSA,Czechia,South Africa,1,1,,,3-5-2,4-3-3,,67442,Atlanta Stadium,
+400021446,2026-06-18,Group B,First Stage,,0,SUI,BIH,Switzerland,Bosnia and Herzegovina,4,1,,,4-3-3,4-4-2,,70026,Los Angeles Stadium,43971
+400021450,2026-06-18,Group B,First Stage,,0,CAN,QAT,Canada,Qatar,6,0,,,4-4-2,4-3-3,,52497,BC Place Vancouver,43899
+400021442,2026-06-19,Group A,First Stage,,0,MEX,KOR,Mexico,Korea Republic,1,0,,,4-1-2-3,3-4-3,,45522,Guadalajara Stadium,43911
+400021462,2026-06-19,Group D,First Stage,,0,USA,AUS,USA,Australia,2,0,,,3-5-2,5-4-1,,66925,Seattle Stadium,43921
+400021454,2026-06-19,Group C,First Stage,,0,SCO,MAR,Scotland,Morocco,0,1,,,4-4-2,4-2-3-1,,64146,Boston Stadium,43872
+400021457,2026-06-20,Group C,First Stage,,0,BRA,HAI,Brazil,Haiti,3,0,,,4-3-3,5-4-1,,68324,Philadelphia Stadium,43924
+400021460,2026-06-20,Group D,First Stage,,0,TUR,PAR,Türkiye,Paraguay,0,1,,,4-2-3-1,4-2-3-1,,68827,San Francisco Bay Area Stadium,43928
+400021472,2026-06-20,Group F,First Stage,,0,NED,SWE,Netherlands,Sweden,5,1,,,4-3-3,3-5-2,,68777,Houston Stadium,43960
+400021469,2026-06-20,Group E,First Stage,,0,GER,CIV,Germany,Côte d'Ivoire,2,1,,,4-2-3-1,4-1-2-3,,43036,Toronto Stadium,43948
+400021465,2026-06-21,Group E,First Stage,,0,ECU,CUW,Ecuador,Curaçao,0,0,,,3-5-2,5-3-2,,68598,Kansas City Stadium,
+400021475,2026-06-21,Group F,First Stage,,0,TUN,JPN,Tunisia,Japan,0,4,,,5-3-2,3-4-3,,51243,Monterrey Stadium,43819
+400021483,2026-06-21,Group H,First Stage,,0,ESP,KSA,Spain,Saudi Arabia,4,0,,,4-1-2-3,5-4-1,,68239,Atlanta Stadium,43969
+400021477,2026-06-21,Group G,First Stage,,0,BEL,IRN,Belgium,IR Iran,0,0,,,4-2-3-1,5-2-3,,70317,Los Angeles Stadium,
+400021487,2026-06-21,Group H,First Stage,,0,URU,CPV,Uruguay,Cabo Verde,2,2,,,4-1-2-3,4-1-2-3,,64003,Miami Stadium,
+400021480,2026-06-22,Group G,First Stage,,0,NZL,EGY,New Zealand,Egypt,1,3,,,4-4-2,4-2-3-1,,52497,BC Place Vancouver,43855
+400021494,2026-06-22,Group J,First Stage,,0,ARG,AUT,Argentina,Austria,2,0,,,4-1-3-2,4-2-3-1,,70649,Dallas Stadium,43922
+400021492,2026-06-22,Group I,First Stage,,0,FRA,IRQ,France,Iraq,3,0,,,4-2-3-1,4-2-3-1,,68324,Philadelphia Stadium,43946
+400021491,2026-06-23,Group I,First Stage,,0,NOR,SEN,Norway,Senegal,3,2,,,4-1-2-3,4-3-3,,80663,New York/New Jersey Stadium,43961
+400021499,2026-06-23,Group J,First Stage,,0,JOR,ALG,Jordan,Algeria,1,2,,,3-4-3,4-2-1-3,,68371,San Francisco Bay Area Stadium,43843
+400021503,2026-06-23,Group K,First Stage,,0,POR,UZB,Portugal,Uzbekistan,5,0,,,4-2-3-1,3-4-3,,68777,Houston Stadium,43963
+400021506,2026-06-23,Group L,First Stage,,0,ENG,GHA,England,Ghana,0,0,,,4-2-3-1,4-4-2,,63983,Boston Stadium,
+400021511,2026-06-23,Group L,First Stage,,0,PAN,CRO,Panama,Croatia,0,1,,,3-4-3,4-2-3-1,,43036,Toronto Stadium,43938
+400021501,2026-06-24,Group K,First Stage,,0,COL,COD,Colombia,Congo DR,1,0,,,4-1-2-3,5-3-2,,45358,Guadalajara Stadium,43926
+400021448,2026-06-24,Group B,First Stage,,0,BIH,QAT,Bosnia and Herzegovina,Qatar,3,1,,,4-4-2,4-1-2-3,,66925,Seattle Stadium,44037
+400021451,2026-06-24,Group B,First Stage,,0,SUI,CAN,Switzerland,Canada,2,1,,,4-4-2,4-4-2,,52497,BC Place Vancouver,43971
+400021452,2026-06-24,Group C,First Stage,,0,MAR,HAI,Morocco,Haiti,4,2,,,4-2-3-1,4-4-2,,68239,Atlanta Stadium,43872
+400021455,2026-06-24,Group C,First Stage,,0,SCO,BRA,Scotland,Brazil,0,3,,,4-2-3-1,4-3-3,,64478,Miami Stadium,43924
+400021445,2026-06-25,Group A,First Stage,,0,RSA,KOR,South Africa,Korea Republic,1,0,,,4-2-3-1,3-4-3,,51243,Monterrey Stadium,43883
+400021444,2026-06-25,Group A,First Stage,,0,CZE,MEX,Czechia,Mexico,0,3,,,5-2-3,4-1-2-3,,80824,Mexico City Stadium,43911
+400021468,2026-06-25,Group E,First Stage,,0,CUW,CIV,Curaçao,Côte d'Ivoire,0,2,,,5-4-1,4-1-2-3,,68324,Philadelphia Stadium,43854
+400021466,2026-06-25,Group E,First Stage,,0,ECU,GER,Ecuador,Germany,2,1,,,4-4-2,4-2-3-1,,80663,New York/New Jersey Stadium,43927
+400021473,2026-06-25,Group F,First Stage,,0,TUN,NED,Tunisia,Netherlands,1,3,,,5-4-1,4-1-2-3,,68391,Kansas City Stadium,43960
+400021471,2026-06-25,Group F,First Stage,,0,JPN,SWE,Japan,Sweden,1,1,,,3-4-3,3-4-3,,70137,Dallas Stadium,
+400021461,2026-06-26,Group D,First Stage,,0,PAR,AUS,Paraguay,Australia,0,0,,,5-3-2,3-4-3,,68827,San Francisco Bay Area Stadium,
+400021459,2026-06-26,Group D,First Stage,,0,TUR,USA,Türkiye,USA,3,2,,,3-4-3,4-1-2-3,,70492,Los Angeles Stadium,43972
+400021493,2026-06-26,Group I,First Stage,,0,SEN,IRQ,Senegal,Iraq,5,0,,,4-1-2-3,4-4-2,,43036,Toronto Stadium,43879
+400021489,2026-06-26,Group I,First Stage,,0,NOR,FRA,Norway,France,1,4,,,4-1-2-3,4-2-3-1,,64146,Boston Stadium,43946
+400021484,2026-06-27,Group H,First Stage,,0,URU,ESP,Uruguay,Spain,0,1,,,4-1-2-3,4-1-2-3,,45065,Guadalajara Stadium,43969
+400021485,2026-06-27,Group H,First Stage,,0,CPV,KSA,Cabo Verde,Saudi Arabia,0,0,,,4-1-2-3,4-4-2,,68278,Houston Stadium,
+400021481,2026-06-27,Group G,First Stage,,0,NZL,BEL,New Zealand,Belgium,1,5,,,4-2-3-1,4-2-3-1,,52497,BC Place Vancouver,43935
+400021479,2026-06-27,Group G,First Stage,,0,EGY,IRN,Egypt,IR Iran,1,1,,,4-2-3-1,5-4-1,,66925,Seattle Stadium,
+400021508,2026-06-27,Group L,First Stage,,0,PAN,ENG,Panama,England,0,2,,,3-4-3,4-2-3-1,,80663,New York/New Jersey Stadium,43942
+400021509,2026-06-27,Group L,First Stage,,0,CRO,GHA,Croatia,Ghana,2,1,,,4-2-3-1,4-1-2-3,,68324,Philadelphia Stadium,43938
+400021500,2026-06-27,Group K,First Stage,,0,COD,UZB,Congo DR,Uzbekistan,3,1,,,4-4-2,3-4-3,,68239,Atlanta Stadium,20014
+400021505,2026-06-27,Group K,First Stage,,0,COL,POR,Colombia,Portugal,0,0,,,4-1-2-3,4-2-3-1,,64478,Miami Stadium,
+400021497,2026-06-28,Group J,First Stage,,0,ALG,AUT,Algeria,Austria,3,3,,,4-2-3-1,4-2-3-1,,69045,Kansas City Stadium,
+400021495,2026-06-28,Group J,First Stage,,0,JOR,ARG,Jordan,Argentina,1,3,,,3-4-3,4-1-2-3,,70649,Dallas Stadium,43922
+400021518,2026-06-28,,Round of 32,,0,RSA,CAN,South Africa,Canada,0,1,,,4-2-3-1,4-4-2,,69237,Los Angeles Stadium,43899
+400021516,2026-06-29,,Round of 32,,0,BRA,JPN,Brazil,Japan,2,1,,,4-1-2-3,3-4-3,,68777,Houston Stadium,43924
+400021513,2026-06-29,,Round of 32,,0,GER,PAR,Germany,Paraguay,1,1,3,4,4-2-3-1,4-4-2,,63945,Boston Stadium,43928
+400021522,2026-06-30,,Round of 32,,0,NED,MAR,Netherlands,Morocco,1,1,2,3,3-4-3,4-2-3-1,,51243,Monterrey Stadium,43872
+400021514,2026-06-30,,Round of 32,,1,CIV,NOR,Côte d'Ivoire,Norway,,,,,,,,,Dallas Stadium,
+400021523,2026-06-30,,Round of 32,,1,FRA,SWE,France,Sweden,,,,,,,,,New York/New Jersey Stadium,
+400021520,2026-07-01,,Round of 32,,1,MEX,ECU,Mexico,Ecuador,,,,,,,,,Mexico City Stadium,
+400021512,2026-07-01,,Round of 32,,1,ENG,COD,England,Congo DR,,,,,,,,,Atlanta Stadium,
+400021525,2026-07-01,,Round of 32,,1,BEL,SEN,Belgium,Senegal,,,,,,,,,Seattle Stadium,
+400021524,2026-07-02,,Round of 32,,1,USA,BIH,USA,Bosnia and Herzegovina,,,,,,,,,San Francisco Bay Area Stadium,
+400021519,2026-07-02,,Round of 32,,1,ESP,AUT,Spain,Austria,,,,,,,,,Los Angeles Stadium,
+400021526,2026-07-02,,Round of 32,,1,POR,CRO,Portugal,Croatia,,,,,,,,,Toronto Stadium,
+400021527,2026-07-03,,Round of 32,,1,SUI,ALG,Switzerland,Algeria,,,,,,,,,BC Place Vancouver,
+400021515,2026-07-03,,Round of 32,,1,AUS,EGY,Australia,Egypt,,,,,,,,,Dallas Stadium,
+400021521,2026-07-03,,Round of 32,,1,ARG,CPV,Argentina,Cabo Verde,,,,,,,,,Miami Stadium,
+400021517,2026-07-04,,Round of 32,,1,COL,GHA,Colombia,Ghana,,,,,,,,,Kansas City Stadium,
+400021530,2026-07-04,,Round of 16,,1,CAN,MAR,Canada,Morocco,,,,,,,,,Houston Stadium,
+400021533,2026-07-04,,Round of 16,,1,,,,,,,,,,,,,Philadelphia Stadium,
+400021532,2026-07-05,,Round of 16,,1,,,,,,,,,,,,,New York/New Jersey Stadium,
+400021531,2026-07-06,,Round of 16,,1,,,,,,,,,,,,,Mexico City Stadium,
+400021529,2026-07-06,,Round of 16,,1,,,,,,,,,,,,,Dallas Stadium,
+400021534,2026-07-07,,Round of 16,,1,,,,,,,,,,,,,Seattle Stadium,
+400021528,2026-07-07,,Round of 16,,1,,,,,,,,,,,,,Atlanta Stadium,
+400021535,2026-07-07,,Round of 16,,1,,,,,,,,,,,,,BC Place Vancouver,
+400021536,2026-07-09,,Quarter-final,,1,,,,,,,,,,,,,Boston Stadium,
+400021538,2026-07-10,,Quarter-final,,1,,,,,,,,,,,,,Los Angeles Stadium,
+400021539,2026-07-11,,Quarter-final,,1,,,,,,,,,,,,,Miami Stadium,
+400021537,2026-07-12,,Quarter-final,,1,,,,,,,,,,,,,Kansas City Stadium,
+400021541,2026-07-14,,Semi-final,,1,,,,,,,,,,,,,Dallas Stadium,
+400021540,2026-07-15,,Semi-final,,1,,,,,,,,,,,,,Atlanta Stadium,
+400021542,2026-07-18,,Play-off for third place,,1,,,,,,,,,,,,,Miami Stadium,
+400021543,2026-07-19,,Final,,1,,,,,,,,,,,,,New York/New Jersey Stadium,

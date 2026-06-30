@@ -1,0 +1,7 @@
+{
+  "K": 8,
+  "emb_ensemble_w": 0.65,
+  "ens_test_logloss": 0.7601790428161621,
+  "final_test_logloss": 0.7564751934278477,
+  "ci95_halfwidth": 0.04713187739253044
+}

@@ -1,0 +1,17 @@
+=== EVALUACION EN TEST (>= 2022-09, incluye Mundial 2022 y 2026) ===
+baseline_prior               log_loss=0.9664  brier=0.5728  acc=0.582
+logreg_elo_diff              log_loss=0.8156  brier=0.4791  acc=0.633
+hist_grad_boosting           log_loss=0.7718  brier=0.4584  acc=0.656
+mlp_keras_128_64_32          log_loss=0.7627  brier=0.4545  acc=0.657
+
+HGB TimeSeriesSplit CV log_loss = 0.8174 +/- 0.0655
+
+Mejor modelo: mlp_keras
+mlp_keras+calibrado          log_loss=0.8121  brier=0.4562  acc=0.655
+
+=== ANCLA DE REALISMO (factor de suerte) ===
+acierto del favorito del modelo (test) = 0.657  => 'suerte/sorpresa' = 0.343
+acierto del favorito por Elo           = 0.593  => sorpresa = 0.407
+Poisson lambda_home rango=[0.26,9.29] lambda_away rango=[0.11,7.03] (deben variar por equipo)
+
+Poisson goles  pred_home=1.87 real=1.82 | pred_away=0.85 real=0.90

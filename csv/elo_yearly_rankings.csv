@@ -1,0 +1,2190 @@
+year,rank,team_code,team_name,elo_rating
+2018,1,"BR","Brazil",2136
+2018,2,"FR","France",2092
+2018,3,"BE","Belgium",2034
+2018,4,"ES","Spain",2011
+2018,5,"NL","Netherlands",1985
+2018,6,"CO","Colombia",1960
+2018,7,"EN","England",1959
+2018,7,"PT","Portugal",1959
+2018,9,"DE","Germany",1937
+2018,10,"HR","Croatia",1924
+2018,11,"UY","Uruguay",1921
+2018,11,"CH","Switzerland",1921
+2018,13,"AR","Argentina",1920
+2018,14,"DK","Denmark",1897
+2018,15,"IT","Italy",1888
+2018,16,"PE","Peru",1855
+2018,17,"CL","Chile",1851
+2018,18,"SE","Sweden",1850
+2018,19,"IR","Iran",1823
+2018,20,"RS","Serbia",1814
+2018,21,"BA","Bosnia and Herzegovina",1795
+2018,22,"MX","Mexico",1779
+2018,23,"KR","South Korea",1778
+2018,24,"UA","Ukraine",1772
+2018,24,"EC","Ecuador",1772
+2018,26,"AT","Austria",1765
+2018,27,"WA","Wales",1761
+2018,28,"VE","Venezuela",1756
+2018,29,"SN","Senegal",1755
+2018,30,"RO","Romania",1752
+2018,30,"RU","Russia",1752
+2018,32,"PL","Poland",1751
+2018,33,"SK","Slovakia",1748
+2018,34,"US","United States",1742
+2018,35,"AU","Australia",1736
+2018,36,"JP","Japan",1730
+2018,37,"CZ","Czechia",1728
+2018,37,"MA","Morocco",1728
+2018,39,"PY","Paraguay",1724
+2018,39,"CR","Costa Rica",1724
+2018,41,"SQ","Scotland",1720
+2018,42,"NG","Nigeria",1712
+2018,43,"IE","Ireland",1705
+2018,44,"TR","Turkey",1690
+2018,45,"NO","Norway",1678
+2018,46,"IS","Iceland",1668
+2018,47,"BO","Bolivia",1655
+2018,48,"TN","Tunisia",1646
+2018,49,"BG","Bulgaria",1628
+2018,50,"GH","Ghana",1622
+2018,50,"EI","Northern Ireland",1622
+2018,52,"FI","Finland",1620
+2018,53,"EG","Egypt",1613
+2018,54,"GR","Greece",1612
+2018,55,"HU","Hungary",1610
+2018,56,"CI","Ivory Coast",1603
+2018,57,"SY","Syria",1599
+2018,58,"CM","Cameroon",1598
+2018,59,"UZ","Uzbekistan",1591
+2018,59,"HN","Honduras",1591
+2018,61,"ME","Montenegro",1588
+2018,62,"SA","Saudi Arabia",1583
+2018,63,"IQ","Iraq",1581
+2018,64,"JM","Jamaica",1569
+2018,65,"PA","Panama",1565
+2018,66,"SI","Slovenia",1561
+2018,66,"IL","Israel",1561
+2018,68,"ZA","South Africa",1548
+2018,69,"CA","Canada",1546
+2018,69,"GE","Georgia",1546
+2018,71,"CD","DR Congo",1542
+2018,72,"DZ","Algeria",1541
+2018,73,"BY","Belarus",1538
+2018,74,"OM","Oman",1528
+2018,75,"ML","Mali",1527
+2018,76,"BF","Burkina Faso",1524
+2018,77,"QA","Qatar",1522
+2018,78,"MK","Macedonia",1518
+2018,79,"CN","China",1514
+2018,79,"AL","Albania",1514
+2018,81,"HT","Haiti",1512
+2018,82,"NZ","New Zealand",1502
+2018,83,"KO","Kosovo",1495
+2018,84,"GT","Guatemala",1494
+2018,85,"AE","United Arab Emirates",1484
+2018,86,"LY","Libya",1474
+2018,87,"UG","Uganda",1472
+2018,88,"EE","Estonia",1467
+2018,89,"ZW","Zimbabwe",1466
+2018,90,"GN","Guinea",1465
+2018,91,"LB","Lebanon",1454
+2018,92,"SV","El Salvador",1453
+2018,93,"MQ","Martinique",1452
+2018,94,"AM","Armenia",1448
+2018,95,"JO","Jordan",1447
+2018,96,"NS","Northern Cyprus",1442
+2018,97,"KW","Kuwait",1438
+2018,98,"TT","Trinidad and Tobago",1433
+2018,99,"BH","Bahrain",1432
+2018,100,"KP","North Korea",1431
+2018,101,"KD","Kurdistan",1424
+2018,102,"CY","Cyprus",1414
+2018,103,"ZM","Zambia",1413
+2018,104,"GA","Gabon",1403
+2018,104,"AZ","Azerbaijan",1403
+2018,106,"CV","Cape Verde",1399
+2018,107,"CG","Congo",1386
+2018,107,"BJ","Benin",1386
+2018,109,"KE","Kenya",1384
+2018,109,"TH","Thailand",1384
+2018,111,"PS","Palestine",1383
+2018,112,"RE","Reunion",1381
+2018,113,"NA","Namibia",1376
+2018,114,"ZN","Zanzibar",1366
+2018,115,"BI","Burundi",1359
+2018,116,"TG","Togo",1357
+2018,117,"SL","Sierra Leone",1355
+2018,118,"MR","Mauritania",1352
+2018,119,"LU","Luxembourg",1347
+2018,120,"LR","Liberia",1339
+2018,121,"CU","Cuba",1338
+2018,121,"MG","Madagascar",1338
+2018,121,"VN","Vietnam",1338
+2018,121,"LT","Lithuania",1338
+2018,125,"CW","Curaçao",1332
+2018,126,"KZ","Kazakhstan",1330
+2018,126,"CF","Central African Republic",1330
+2018,128,"MD","Moldova",1323
+2018,129,"AO","Angola",1322
+2018,130,"TZ","Tanzania",1321
+2018,131,"GF","French Guiana",1319
+2018,132,"BW","Botswana",1318
+2018,133,"GW","Guinea-Bissau",1310
+2018,134,"NE","Niger",1309
+2018,135,"GM","Gambia",1303
+2018,136,"LV","Latvia",1298
+2018,137,"LS","Lesotho",1296
+2018,138,"MZ","Mozambique",1295
+2018,139,"GQ","Equatorial Guinea",1292
+2018,140,"KG","Kyrgyzstan",1291
+2018,141,"NI","Nicaragua",1279
+2018,142,"SD","Sudan",1275
+2018,143,"RW","Rwanda",1268
+2018,144,"DO","Dominican Republic",1265
+2018,145,"ET","Ethiopia",1257
+2018,145,"SR","Suriname",1257
+2018,147,"FO","Faroe Islands",1254
+2018,148,"TM","Turkmenistan",1253
+2018,148,"TD","Chad",1253
+2018,150,"MW","Malawi",1251
+2018,151,"KN","Saint Kitts and Nevis",1245
+2018,152,"IN","India",1221
+2018,153,"TI","Tahiti",1220
+2018,154,"NC","New Caledonia",1218
+2018,154,"YT","Mayotte",1218
+2018,156,"HK","Hong Kong",1215
+2018,157,"TJ","Tajikistan",1214
+2018,158,"FJ","Fiji",1207
+2018,159,"VU","Vanuatu",1205
+2018,160,"GP","Guadeloupe",1204
+2018,161,"ID","Indonesia",1202
+2018,161,"SB","Solomon Islands",1202
+2018,163,"SW","Eswatini",1199
+2018,164,"YE","Yemen",1191
+2018,165,"GY","Guyana",1183
+2018,166,"BM","Bermuda",1181
+2018,167,"MT","Malta",1177
+2018,168,"PH","Philippines",1176
+2018,169,"AG","Antigua and Barbuda",1169
+2018,170,"BZ","Belize",1155
+2018,171,"AF","Afghanistan",1153
+2018,172,"LI","Liechtenstein",1137
+2018,173,"LC","Saint Lucia",1135
+2018,174,"BB","Barbados",1133
+2018,175,"MY","Malaysia",1131
+2018,176,"GI","Gibraltar",1102
+2018,177,"PG","Papua New Guinea",1091
+2018,178,"KM","Comoros",1089
+2018,179,"AD","Andorra",1084
+2018,180,"SG","Singapore",1080
+2018,181,"VC","Saint Vincent and the Grenadines",1078
+2018,182,"ER","Eritrea",1074
+2018,183,"ST","Sao Tome and Principe",1072
+2018,184,"MU","Mauritius",1071
+2018,185,"GD","Grenada",1069
+2018,186,"MM","Myanmar",1061
+2018,187,"DM","Dominica",1043
+2018,188,"SS","South Sudan",1020
+2018,189,"PR","Puerto Rico",1007
+2018,190,"JS","Somaliland",1005
+2018,191,"EH","Western Sahara",996
+2018,192,"MV","Maldives",983
+2018,193,"TW","Taiwan",975
+2018,194,"BQ","Bonaire",973
+2018,195,"SC","Seychelles",968
+2018,196,"GL","Greenland",962
+2018,197,"KY","Cayman Islands",943
+2018,198,"PK","Pakistan",939
+2018,199,"AW","Aruba",931
+2018,200,"MC","Monaco",903
+2018,201,"NP","Nepal",883
+2018,202,"BS","Bahamas",852
+2018,203,"SO","Somalia",844
+2018,204,"SM","San Marino",835
+2018,205,"MF","Saint Martin",827
+2018,206,"SX","Sint Maarten",810
+2018,207,"BD","Bangladesh",798
+2018,208,"KH","Cambodia",795
+2018,208,"GU","Guam",795
+2018,210,"DJ","Djibouti",788
+2018,211,"TV","Tuvalu",779
+2018,212,"TC","Turks and Caicos Islands",777
+2018,213,"HG","Chagos Islands",773
+2018,214,"EU","Sint Eustatius",757
+2018,215,"MS","Montserrat",731
+2018,216,"VI","US Virgin Islands",715
+2018,217,"LK","Sri Lanka",713
+2018,218,"MN","Mongolia",710
+2018,219,"WF","Wallis and Futuna",699
+2018,220,"BL","Saint Barthelemy",698
+2018,221,"LA","Laos",695
+2018,222,"VA","Vatican",692
+2018,223,"WS","Samoa",690
+2018,224,"CK","Cook Islands",686
+2018,225,"MO","Macao",677
+2018,225,"PM","Saint Pierre and Miquelon",677
+2018,227,"AB","Saba",671
+2018,228,"TL","East Timor",648
+2018,229,"VG","British Virgin Islands",642
+2018,230,"TE","Tibet",629
+2018,231,"BN","Brunei",618
+2018,232,"FK","Falkland Islands",580
+2018,233,"AI","Anguilla",578
+2018,233,"CX","Christmas Island",578
+2018,235,"FM","FS Micronesia",564
+2018,236,"BT","Bhutan",562
+2018,237,"TO","Tonga",545
+2018,238,"KI","Kiribati",544
+2018,239,"NU","Niue",496
+2018,240,"AS","Eastern Samoa",462
+2018,241,"CC","Cocos Islands",422
+2018,242,"MP","Northern Mariana Islands",410
+2018,243,"PW","Palau",402
+2019,1,"BE","Belgium",2083
+2019,2,"BR","Brazil",2081
+2019,3,"FR","France",2046
+2019,4,"ES","Spain",2028
+2019,5,"NL","Netherlands",2017
+2019,6,"PT","Portugal",1986
+2019,7,"CO","Colombia",1985
+2019,8,"AR","Argentina",1970
+2019,9,"IT","Italy",1968
+2019,10,"UY","Uruguay",1965
+2019,11,"DE","Germany",1964
+2019,12,"EN","England",1955
+2019,13,"HR","Croatia",1920
+2019,14,"MX","Mexico",1901
+2019,15,"CH","Switzerland",1897
+2019,16,"DK","Denmark",1891
+2019,17,"PE","Peru",1865
+2019,18,"SE","Sweden",1859
+2019,19,"UA","Ukraine",1856
+2019,20,"VE","Venezuela",1829
+2019,21,"CL","Chile",1807
+2019,22,"RS","Serbia",1794
+2019,22,"RU","Russia",1794
+2019,24,"PL","Poland",1789
+2019,25,"WA","Wales",1783
+2019,26,"TR","Turkey",1778
+2019,27,"KR","South Korea",1772
+2019,28,"SN","Senegal",1763
+2019,29,"JP","Japan",1744
+2019,30,"DZ","Algeria",1742
+2019,31,"AT","Austria",1741
+2019,32,"IR","Iran",1739
+2019,33,"PY","Paraguay",1738
+2019,34,"CZ","Czechia",1735
+2019,34,"SK","Slovakia",1735
+2019,36,"IE","Ireland",1729
+2019,37,"EC","Ecuador",1725
+2019,38,"NO","Norway",1722
+2019,39,"US","United States",1720
+2019,40,"AU","Australia",1713
+2019,41,"NG","Nigeria",1709
+2019,42,"RO","Romania",1701
+2019,43,"BA","Bosnia and Herzegovina",1683
+2019,44,"EI","Northern Ireland",1678
+2019,45,"IS","Iceland",1672
+2019,46,"QA","Qatar",1668
+2019,47,"MA","Morocco",1659
+2019,48,"CR","Costa Rica",1657
+2019,49,"FI","Finland",1647
+2019,50,"SQ","Scotland",1639
+2019,51,"GH","Ghana",1630
+2019,51,"HN","Honduras",1630
+2019,53,"IQ","Iraq",1623
+2019,54,"TN","Tunisia",1619
+2019,55,"HU","Hungary",1618
+2019,56,"CI","Ivory Coast",1615
+2019,57,"GR","Greece",1607
+2019,58,"CA","Canada",1603
+2019,59,"BO","Bolivia",1595
+2019,60,"SI","Slovenia",1586
+2019,61,"EG","Egypt",1581
+2019,61,"JM","Jamaica",1581
+2019,63,"UZ","Uzbekistan",1580
+2019,64,"CM","Cameroon",1578
+2019,65,"BG","Bulgaria",1574
+2019,66,"KO","Kosovo",1564
+2019,67,"HT","Haiti",1557
+2019,68,"SA","Saudi Arabia",1554
+2019,69,"GE","Georgia",1551
+2019,70,"NM","North Macedonia",1546
+2019,71,"IL","Israel",1538
+2019,72,"BH","Bahrain",1537
+2019,73,"ML","Mali",1534
+2019,74,"ZA","South Africa",1531
+2019,74,"AL","Albania",1531
+2019,76,"BF","Burkina Faso",1526
+2019,77,"ME","Montenegro",1522
+2019,78,"UG","Uganda",1517
+2019,79,"OM","Oman",1504
+2019,80,"PA","Panama",1503
+2019,81,"CD","DR Congo",1502
+2019,82,"GT","Guatemala",1501
+2019,83,"BY","Belarus",1493
+2019,84,"SV","El Salvador",1489
+2019,85,"NZ","New Zealand",1485
+2019,86,"SY","Syria",1484
+2019,87,"JO","Jordan",1477
+2019,88,"LY","Libya",1464
+2019,89,"CN","China",1461
+2019,90,"BJ","Benin",1459
+2019,91,"GA","Gabon",1457
+2019,92,"AE","United Arab Emirates",1451
+2019,93,"AM","Armenia",1450
+2019,94,"MQ","Martinique",1446
+2019,95,"NS","Northern Cyprus",1442
+2019,96,"EE","Estonia",1433
+2019,97,"ZM","Zambia",1432
+2019,98,"GN","Guinea",1430
+2019,99,"MG","Madagascar",1428
+2019,100,"KD","Kurdistan",1424
+2019,101,"KW","Kuwait",1420
+2019,102,"CW","Curaçao",1412
+2019,103,"VN","Vietnam",1411
+2019,104,"ZW","Zimbabwe",1408
+2019,105,"LB","Lebanon",1405
+2019,106,"CV","Cape Verde",1401
+2019,107,"CY","Cyprus",1399
+2019,108,"CG","Congo",1389
+2019,109,"PS","Palestine",1385
+2019,110,"MR","Mauritania",1380
+2019,111,"KP","North Korea",1378
+2019,112,"KE","Kenya",1376
+2019,112,"AZ","Azerbaijan",1376
+2019,114,"RE","Reunion",1369
+2019,115,"TH","Thailand",1361
+2019,116,"KZ","Kazakhstan",1360
+2019,117,"CF","Central African Republic",1346
+2019,118,"TT","Trinidad and Tobago",1345
+2019,119,"MW","Malawi",1343
+2019,120,"AO","Angola",1340
+2019,121,"MZ","Mozambique",1339
+2019,121,"LU","Luxembourg",1339
+2019,123,"GM","Gambia",1332
+2019,124,"SL","Sierra Leone",1330
+2019,125,"LR","Liberia",1326
+2019,126,"ZN","Zanzibar",1322
+2019,127,"LT","Lithuania",1321
+2019,128,"NA","Namibia",1320
+2019,129,"TG","Togo",1313
+2019,129,"SR","Suriname",1313
+2019,131,"BM","Bermuda",1299
+2019,132,"BW","Botswana",1298
+2019,133,"TZ","Tanzania",1297
+2019,133,"LS","Lesotho",1297
+2019,133,"GQ","Equatorial Guinea",1297
+2019,136,"GW","Guinea-Bissau",1291
+2019,137,"ET","Ethiopia",1281
+2019,138,"KG","Kyrgyzstan",1273
+2019,139,"TM","Turkmenistan",1269
+2019,140,"CU","Cuba",1268
+2019,141,"SD","Sudan",1266
+2019,141,"NC","New Caledonia",1266
+2019,143,"GF","French Guiana",1262
+2019,144,"RW","Rwanda",1256
+2019,145,"LV","Latvia",1254
+2019,146,"NE","Niger",1252
+2019,147,"MD","Moldova",1239
+2019,148,"TJ","Tajikistan",1238
+2019,149,"FJ","Fiji",1227
+2019,150,"FO","Faroe Islands",1225
+2019,151,"YT","Mayotte",1224
+2019,152,"GY","Guyana",1218
+2019,153,"GD","Grenada",1211
+2019,154,"TD","Chad",1210
+2019,154,"YE","Yemen",1210
+2019,156,"GP","Guadeloupe",1209
+2019,157,"MY","Malaysia",1205
+2019,158,"KN","Saint Kitts and Nevis",1197
+2019,159,"TI","Tahiti",1193
+2019,159,"IN","India",1193
+2019,161,"KM","Comoros",1189
+2019,162,"NI","Nicaragua",1188
+2019,163,"DO","Dominican Republic",1182
+2019,164,"VC","Saint Vincent and the Grenadines",1177
+2019,165,"HK","Hong Kong",1172
+2019,166,"VU","Vanuatu",1171
+2019,167,"MT","Malta",1167
+2019,168,"BI","Burundi",1163
+2019,169,"SG","Singapore",1161
+2019,170,"SB","Solomon Islands",1157
+2019,171,"AG","Antigua and Barbuda",1156
+2019,172,"PH","Philippines",1155
+2019,173,"PG","Papua New Guinea",1150
+2019,174,"ER","Eritrea",1149
+2019,175,"LI","Liechtenstein",1141
+2019,176,"AF","Afghanistan",1140
+2019,177,"BZ","Belize",1138
+2019,178,"ID","Indonesia",1120
+2019,178,"SW","Eswatini",1120
+2019,180,"AD","Andorra",1107
+2019,181,"BB","Barbados",1104
+2019,182,"ST","Sao Tome and Principe",1089
+2019,183,"GI","Gibraltar",1085
+2019,184,"SS","South Sudan",1055
+2019,185,"MM","Myanmar",1051
+2019,186,"LC","Saint Lucia",1031
+2019,187,"MU","Mauritius",1027
+2019,188,"DM","Dominica",1021
+2019,189,"JS","Somaliland",1005
+2019,190,"EH","Western Sahara",996
+2019,191,"PR","Puerto Rico",974
+2019,192,"GL","Greenland",962
+2019,193,"BQ","Bonaire",958
+2019,194,"MV","Maldives",949
+2019,195,"TW","Taiwan",943
+2019,196,"NP","Nepal",923
+2019,197,"SO","Somalia",917
+2019,198,"KY","Cayman Islands",913
+2019,198,"SC","Seychelles",913
+2019,200,"MC","Monaco",903
+2019,201,"BS","Bahamas",898
+2019,202,"DJ","Djibouti",896
+2019,203,"AW","Aruba",891
+2019,204,"PK","Pakistan",879
+2019,205,"MS","Montserrat",861
+2019,206,"MF","Saint Martin",853
+2019,207,"KH","Cambodia",840
+2019,208,"BD","Bangladesh",837
+2019,209,"SM","San Marino",820
+2019,210,"TC","Turks and Caicos Islands",800
+2019,211,"HG","Chagos Islands",773
+2019,212,"SX","Sint Maarten",764
+2019,213,"EU","Sint Eustatius",757
+2019,214,"TV","Tuvalu",737
+2019,215,"GU","Guam",736
+2019,216,"MN","Mongolia",733
+2019,217,"BL","Saint Barthelemy",713
+2019,218,"VI","US Virgin Islands",706
+2019,219,"MO","Macao",699
+2019,219,"WF","Wallis and Futuna",699
+2019,221,"LA","Laos",693
+2019,222,"VA","Vatican",692
+2019,223,"CK","Cook Islands",686
+2019,224,"WS","Samoa",677
+2019,224,"PM","Saint Pierre and Miquelon",677
+2019,226,"LK","Sri Lanka",676
+2019,227,"AB","Saba",671
+2019,228,"TL","East Timor",642
+2019,229,"TE","Tibet",629
+2019,230,"BN","Brunei",624
+2019,231,"VG","British Virgin Islands",608
+2019,232,"FK","Falkland Islands",580
+2019,233,"CX","Christmas Island",578
+2019,234,"BT","Bhutan",568
+2019,235,"FM","FS Micronesia",564
+2019,236,"AI","Anguilla",546
+2019,237,"KI","Kiribati",544
+2019,238,"TO","Tonga",527
+2019,239,"NU","Niue",496
+2019,240,"AS","Eastern Samoa",471
+2019,241,"CC","Cocos Islands",422
+2019,242,"MP","Northern Mariana Islands",410
+2019,243,"PW","Palau",402
+2020,1,"BR","Brazil",2135
+2020,2,"BE","Belgium",2110
+2020,3,"FR","France",2091
+2020,4,"ES","Spain",2050
+2020,5,"PT","Portugal",2038
+2020,6,"IT","Italy",1997
+2020,7,"NL","Netherlands",1994
+2020,7,"AR","Argentina",1994
+2020,9,"EN","England",1961
+2020,10,"DE","Germany",1955
+2020,11,"UY","Uruguay",1952
+2020,12,"MX","Mexico",1928
+2020,13,"DK","Denmark",1927
+2020,14,"CO","Colombia",1896
+2020,15,"CH","Switzerland",1870
+2020,16,"HR","Croatia",1860
+2020,17,"UA","Ukraine",1835
+2020,18,"WA","Wales",1829
+2020,19,"EC","Ecuador",1825
+2020,20,"SE","Sweden",1820
+2020,21,"CL","Chile",1813
+2020,22,"PL","Poland",1812
+2020,23,"VE","Venezuela",1801
+2020,24,"PE","Peru",1792
+2020,25,"RS","Serbia",1789
+2020,26,"AT","Austria",1786
+2020,27,"KR","South Korea",1773
+2020,28,"PY","Paraguay",1769
+2020,29,"NO","Norway",1763
+2020,29,"IR","Iran",1763
+2020,31,"CZ","Czechia",1760
+2020,32,"SN","Senegal",1755
+2020,33,"TR","Turkey",1752
+2020,34,"DZ","Algeria",1747
+2020,35,"US","United States",1745
+2020,36,"HU","Hungary",1744
+2020,36,"RU","Russia",1744
+2020,36,"JP","Japan",1744
+2020,39,"AU","Australia",1713
+2020,40,"FI","Finland",1708
+2020,41,"MA","Morocco",1681
+2020,42,"NG","Nigeria",1668
+2020,43,"RO","Romania",1666
+2020,44,"SK","Slovakia",1664
+2020,45,"SQ","Scotland",1659
+2020,45,"IE","Ireland",1659
+2020,47,"QA","Qatar",1638
+2020,48,"BA","Bosnia and Herzegovina",1634
+2020,49,"IS","Iceland",1633
+2020,50,"SI","Slovenia",1628
+2020,51,"IQ","Iraq",1627
+2020,52,"GR","Greece",1626
+2020,53,"CR","Costa Rica",1621
+2020,54,"CI","Ivory Coast",1617
+2020,55,"TN","Tunisia",1615
+2020,56,"HN","Honduras",1610
+2020,57,"CM","Cameroon",1604
+2020,58,"GH","Ghana",1603
+2020,59,"EG","Egypt",1601
+2020,60,"CA","Canada",1599
+2020,61,"IL","Israel",1591
+2020,62,"EI","Northern Ireland",1586
+2020,63,"BO","Bolivia",1583
+2020,63,"JM","Jamaica",1583
+2020,65,"ML","Mali",1573
+2020,66,"NM","North Macedonia",1569
+2020,67,"BH","Bahrain",1564
+2020,68,"HT","Haiti",1557
+2020,69,"AL","Albania",1556
+2020,70,"SA","Saudi Arabia",1555
+2020,71,"UZ","Uzbekistan",1552
+2020,72,"BF","Burkina Faso",1551
+2020,73,"PA","Panama",1533
+2020,74,"ME","Montenegro",1530
+2020,75,"AM","Armenia",1522
+2020,76,"ZA","South Africa",1515
+2020,77,"GE","Georgia",1507
+2020,78,"BG","Bulgaria",1504
+2020,78,"OM","Oman",1504
+2020,80,"CD","DR Congo",1500
+2020,81,"BY","Belarus",1496
+2020,82,"KO","Kosovo",1491
+2020,82,"JO","Jordan",1491
+2020,84,"SY","Syria",1486
+2020,84,"GT","Guatemala",1486
+2020,86,"NZ","New Zealand",1485
+2020,87,"UG","Uganda",1482
+2020,88,"SV","El Salvador",1479
+2020,89,"BJ","Benin",1476
+2020,90,"CN","China",1461
+2020,91,"ZM","Zambia",1446
+2020,91,"MQ","Martinique",1446
+2020,93,"NS","Northern Cyprus",1442
+2020,94,"GN","Guinea",1434
+2020,95,"GA","Gabon",1431
+2020,96,"AE","United Arab Emirates",1429
+2020,97,"KD","Kurdistan",1424
+2020,98,"MG","Madagascar",1421
+2020,99,"KW","Kuwait",1420
+2020,100,"ZW","Zimbabwe",1417
+2020,101,"CW","Curaçao",1412
+2020,102,"VN","Vietnam",1411
+2020,103,"PS","Palestine",1402
+2020,104,"LY","Libya",1399
+2020,105,"LB","Lebanon",1396
+2020,106,"CV","Cape Verde",1384
+2020,107,"AZ","Azerbaijan",1383
+2020,108,"EE","Estonia",1382
+2020,109,"KP","North Korea",1378
+2020,110,"CG","Congo",1375
+2020,111,"LT","Lithuania",1371
+2020,112,"RE","Reunion",1369
+2020,113,"LU","Luxembourg",1363
+2020,114,"TH","Thailand",1361
+2020,115,"GM","Gambia",1355
+2020,116,"AO","Angola",1350
+2020,117,"KE","Kenya",1349
+2020,118,"TT","Trinidad and Tobago",1345
+2020,118,"SL","Sierra Leone",1345
+2020,118,"GQ","Equatorial Guinea",1345
+2020,121,"MR","Mauritania",1337
+2020,122,"MW","Malawi",1335
+2020,123,"KZ","Kazakhstan",1333
+2020,124,"CF","Central African Republic",1332
+2020,125,"SD","Sudan",1329
+2020,126,"LR","Liberia",1326
+2020,126,"CY","Cyprus",1326
+2020,128,"ZN","Zanzibar",1322
+2020,129,"BW","Botswana",1315
+2020,130,"SR","Suriname",1313
+2020,131,"NA","Namibia",1310
+2020,132,"BM","Bermuda",1296
+2020,133,"GW","Guinea-Bissau",1295
+2020,133,"LS","Lesotho",1295
+2020,135,"TG","Togo",1293
+2020,136,"TZ","Tanzania",1291
+2020,137,"MZ","Mozambique",1289
+2020,138,"ET","Ethiopia",1274
+2020,139,"KG","Kyrgyzstan",1273
+2020,140,"TM","Turkmenistan",1269
+2020,140,"RW","Rwanda",1269
+2020,142,"CU","Cuba",1268
+2020,143,"NC","New Caledonia",1266
+2020,144,"GF","French Guiana",1262
+2020,145,"LV","Latvia",1261
+2020,145,"FO","Faroe Islands",1261
+2020,147,"NE","Niger",1254
+2020,148,"BI","Burundi",1250
+2020,149,"KM","Comoros",1242
+2020,150,"TJ","Tajikistan",1230
+2020,151,"FJ","Fiji",1227
+2020,152,"MD","Moldova",1226
+2020,153,"YT","Mayotte",1224
+2020,154,"GY","Guyana",1218
+2020,155,"MT","Malta",1214
+2020,156,"GD","Grenada",1211
+2020,157,"YE","Yemen",1210
+2020,158,"GP","Guadeloupe",1209
+2020,159,"NI","Nicaragua",1208
+2020,160,"MY","Malaysia",1205
+2020,161,"KN","Saint Kitts and Nevis",1197
+2020,162,"TI","Tahiti",1193
+2020,162,"IN","India",1193
+2020,164,"DO","Dominican Republic",1182
+2020,165,"TD","Chad",1180
+2020,166,"VC","Saint Vincent and the Grenadines",1177
+2020,167,"HK","Hong Kong",1172
+2020,168,"VU","Vanuatu",1171
+2020,169,"SG","Singapore",1161
+2020,170,"SB","Solomon Islands",1157
+2020,171,"AG","Antigua and Barbuda",1156
+2020,172,"PH","Philippines",1155
+2020,173,"PG","Papua New Guinea",1150
+2020,174,"AF","Afghanistan",1140
+2020,175,"ER","Eritrea",1139
+2020,176,"BZ","Belize",1138
+2020,177,"SW","Eswatini",1122
+2020,178,"ID","Indonesia",1120
+2020,179,"LI","Liechtenstein",1115
+2020,180,"BB","Barbados",1100
+2020,181,"GI","Gibraltar",1094
+2020,182,"SS","South Sudan",1090
+2020,183,"ST","Sao Tome and Principe",1083
+2020,184,"MM","Myanmar",1051
+2020,185,"AD","Andorra",1036
+2020,186,"LC","Saint Lucia",1031
+2020,187,"DM","Dominica",1021
+2020,188,"MU","Mauritius",1007
+2020,189,"JS","Somaliland",1005
+2020,190,"EH","Western Sahara",996
+2020,191,"PR","Puerto Rico",974
+2020,192,"GL","Greenland",962
+2020,193,"BQ","Bonaire",958
+2020,194,"MV","Maldives",949
+2020,195,"TW","Taiwan",943
+2020,196,"SO","Somalia",917
+2020,197,"KY","Cayman Islands",913
+2020,198,"NP","Nepal",909
+2020,199,"SC","Seychelles",907
+2020,200,"MC","Monaco",903
+2020,201,"BS","Bahamas",898
+2020,202,"DJ","Djibouti",896
+2020,203,"AW","Aruba",891
+2020,204,"PK","Pakistan",879
+2020,205,"MS","Montserrat",861
+2020,206,"MF","Saint Martin",853
+2020,207,"BD","Bangladesh",848
+2020,208,"KH","Cambodia",840
+2020,209,"SM","San Marino",830
+2020,210,"TC","Turks and Caicos Islands",800
+2020,211,"HG","Chagos Islands",773
+2020,212,"SX","Sint Maarten",764
+2020,213,"EU","Sint Eustatius",757
+2020,214,"TV","Tuvalu",737
+2020,215,"GU","Guam",736
+2020,216,"MN","Mongolia",733
+2020,217,"BL","Saint Barthelemy",713
+2020,218,"VI","US Virgin Islands",706
+2020,219,"MO","Macao",699
+2020,219,"WF","Wallis and Futuna",699
+2020,221,"LA","Laos",693
+2020,222,"VA","Vatican",692
+2020,223,"CK","Cook Islands",686
+2020,224,"WS","Samoa",677
+2020,224,"PM","Saint Pierre and Miquelon",677
+2020,226,"AB","Saba",671
+2020,227,"LK","Sri Lanka",665
+2020,228,"TL","East Timor",642
+2020,229,"TE","Tibet",629
+2020,230,"BN","Brunei",624
+2020,231,"VG","British Virgin Islands",608
+2020,232,"FK","Falkland Islands",580
+2020,233,"CX","Christmas Island",578
+2020,234,"BT","Bhutan",568
+2020,235,"FM","FS Micronesia",564
+2020,236,"AI","Anguilla",546
+2020,237,"KI","Kiribati",544
+2020,238,"TO","Tonga",527
+2020,239,"NU","Niue",496
+2020,240,"AS","Eastern Samoa",471
+2020,241,"CC","Cocos Islands",422
+2020,242,"MP","Northern Mariana Islands",410
+2020,243,"PW","Palau",402
+2021,1,"BR","Brazil",2149
+2021,2,"FR","France",2114
+2021,3,"AR","Argentina",2101
+2021,4,"BE","Belgium",2074
+2021,5,"ES","Spain",2037
+2021,6,"EN","England",2031
+2021,7,"IT","Italy",2030
+2021,8,"PT","Portugal",1972
+2021,9,"DE","Germany",1962
+2021,10,"DK","Denmark",1937
+2021,11,"CH","Switzerland",1933
+2021,12,"NL","Netherlands",1929
+2021,13,"CO","Colombia",1904
+2021,14,"HR","Croatia",1858
+2021,14,"US","United States",1858
+2021,16,"EC","Ecuador",1848
+2021,17,"UY","Uruguay",1847
+2021,17,"RS","Serbia",1847
+2021,19,"MX","Mexico",1839
+2021,20,"IR","Iran",1837
+2021,21,"WA","Wales",1836
+2021,22,"PE","Peru",1834
+2021,23,"CZ","Czechia",1833
+2021,24,"SE","Sweden",1821
+2021,25,"UA","Ukraine",1817
+2021,26,"DZ","Algeria",1799
+2021,27,"CL","Chile",1793
+2021,28,"KR","South Korea",1788
+2021,29,"CA","Canada",1784
+2021,30,"PL","Poland",1769
+2021,31,"MA","Morocco",1764
+2021,32,"RU","Russia",1762
+2021,33,"JP","Japan",1760
+2021,34,"AU","Australia",1734
+2021,35,"NO","Norway",1733
+2021,36,"AT","Austria",1730
+2021,37,"PY","Paraguay",1729
+2021,38,"SQ","Scotland",1728
+2021,39,"HU","Hungary",1726
+2021,39,"TR","Turkey",1726
+2021,41,"FI","Finland",1722
+2021,42,"SN","Senegal",1702
+2021,43,"BO","Bolivia",1693
+2021,44,"IE","Ireland",1682
+2021,45,"VE","Venezuela",1677
+2021,46,"GR","Greece",1670
+2021,47,"SK","Slovakia",1667
+2021,48,"RO","Romania",1666
+2021,49,"QA","Qatar",1663
+2021,50,"EG","Egypt",1658
+2021,51,"CI","Ivory Coast",1646
+2021,52,"NG","Nigeria",1643
+2021,53,"TN","Tunisia",1638
+2021,54,"NM","North Macedonia",1629
+2021,54,"IL","Israel",1629
+2021,54,"SA","Saudi Arabia",1629
+2021,57,"PA","Panama",1626
+2021,58,"CR","Costa Rica",1617
+2021,59,"SI","Slovenia",1616
+2021,60,"ML","Mali",1615
+2021,61,"CM","Cameroon",1607
+2021,62,"EI","Northern Ireland",1602
+2021,63,"GH","Ghana",1600
+2021,63,"BA","Bosnia and Herzegovina",1600
+2021,65,"JM","Jamaica",1587
+2021,66,"AL","Albania",1586
+2021,67,"BF","Burkina Faso",1561
+2021,68,"IQ","Iraq",1551
+2021,69,"GE","Georgia",1549
+2021,70,"ZA","South Africa",1548
+2021,71,"IS","Iceland",1546
+2021,72,"JO","Jordan",1529
+2021,73,"NZ","New Zealand",1528
+2021,74,"HT","Haiti",1526
+2021,74,"OM","Oman",1526
+2021,76,"UZ","Uzbekistan",1524
+2021,77,"BG","Bulgaria",1517
+2021,78,"ME","Montenegro",1513
+2021,79,"CD","DR Congo",1509
+2021,80,"CN","China",1505
+2021,80,"BH","Bahrain",1505
+2021,82,"SV","El Salvador",1499
+2021,83,"AM","Armenia",1498
+2021,84,"HN","Honduras",1495
+2021,85,"AE","United Arab Emirates",1487
+2021,86,"KO","Kosovo",1471
+2021,87,"CV","Cape Verde",1467
+2021,88,"GT","Guatemala",1459
+2021,89,"UG","Uganda",1458
+2021,90,"BY","Belarus",1452
+2021,91,"NS","Northern Cyprus",1442
+2021,92,"BJ","Benin",1431
+2021,93,"EE","Estonia",1428
+2021,94,"SY","Syria",1427
+2021,94,"GQ","Equatorial Guinea",1427
+2021,96,"ZM","Zambia",1424
+2021,96,"KD","Kurdistan",1424
+2021,98,"GA","Gabon",1413
+2021,99,"LU","Luxembourg",1407
+2021,100,"CW","Curaçao",1404
+2021,101,"GN","Guinea",1403
+2021,101,"PS","Palestine",1403
+2021,103,"TH","Thailand",1393
+2021,104,"MQ","Martinique",1388
+2021,104,"GW","Guinea-Bissau",1388
+2021,106,"LB","Lebanon",1384
+2021,107,"KP","North Korea",1378
+2021,108,"KW","Kuwait",1373
+2021,109,"KE","Kenya",1371
+2021,110,"RE","Reunion",1369
+2021,111,"TT","Trinidad and Tobago",1368
+2021,112,"AO","Angola",1360
+2021,113,"LR","Liberia",1354
+2021,114,"NA","Namibia",1353
+2021,115,"MR","Mauritania",1352
+2021,116,"GM","Gambia",1351
+2021,117,"KZ","Kazakhstan",1349
+2021,118,"ET","Ethiopia",1346
+2021,119,"VN","Vietnam",1341
+2021,120,"SL","Sierra Leone",1334
+2021,120,"SR","Suriname",1334
+2021,122,"TG","Togo",1332
+2021,123,"LY","Libya",1330
+2021,124,"LV","Latvia",1327
+2021,125,"LT","Lithuania",1323
+2021,126,"ZN","Zanzibar",1322
+2021,127,"MG","Madagascar",1321
+2021,127,"AZ","Azerbaijan",1321
+2021,129,"CG","Congo",1314
+2021,130,"ZW","Zimbabwe",1311
+2021,131,"SD","Sudan",1309
+2021,132,"TZ","Tanzania",1307
+2021,133,"MZ","Mozambique",1305
+2021,134,"BW","Botswana",1301
+2021,135,"CY","Cyprus",1292
+2021,136,"TM","Turkmenistan",1291
+2021,137,"MW","Malawi",1282
+2021,138,"KG","Kyrgyzstan",1280
+2021,139,"CU","Cuba",1276
+2021,140,"CF","Central African Republic",1269
+2021,141,"GF","French Guiana",1268
+2021,142,"NC","New Caledonia",1266
+2021,143,"TJ","Tajikistan",1265
+2021,144,"RW","Rwanda",1262
+2021,145,"BM","Bermuda",1248
+2021,146,"NE","Niger",1246
+2021,147,"BI","Burundi",1245
+2021,147,"FO","Faroe Islands",1245
+2021,147,"KM","Comoros",1245
+2021,150,"SW","Eswatini",1242
+2021,151,"MT","Malta",1231
+2021,152,"NI","Nicaragua",1229
+2021,153,"FJ","Fiji",1227
+2021,154,"YT","Mayotte",1224
+2021,155,"GP","Guadeloupe",1213
+2021,156,"IN","India",1209
+2021,157,"ID","Indonesia",1208
+2021,158,"LS","Lesotho",1201
+2021,159,"KN","Saint Kitts and Nevis",1197
+2021,160,"TI","Tahiti",1193
+2021,161,"MD","Moldova",1189
+2021,162,"TD","Chad",1180
+2021,163,"VU","Vanuatu",1171
+2021,163,"DO","Dominican Republic",1171
+2021,165,"YE","Yemen",1170
+2021,166,"AG","Antigua and Barbuda",1163
+2021,167,"HK","Hong Kong",1162
+2021,168,"SB","Solomon Islands",1157
+2021,169,"PG","Papua New Guinea",1150
+2021,170,"MY","Malaysia",1147
+2021,171,"AF","Afghanistan",1145
+2021,172,"GY","Guyana",1143
+2021,173,"VC","Saint Vincent and the Grenadines",1139
+2021,173,"ER","Eritrea",1139
+2021,175,"GD","Grenada",1135
+2021,176,"PH","Philippines",1133
+2021,177,"BZ","Belize",1125
+2021,178,"SG","Singapore",1100
+2021,179,"LI","Liechtenstein",1093
+2021,180,"SS","South Sudan",1084
+2021,181,"BB","Barbados",1082
+2021,182,"ST","Sao Tome and Principe",1064
+2021,183,"PR","Puerto Rico",1058
+2021,184,"AD","Andorra",1057
+2021,185,"GI","Gibraltar",1046
+2021,186,"LC","Saint Lucia",1031
+2021,187,"DM","Dominica",1022
+2021,188,"MU","Mauritius",1007
+2021,189,"JS","Somaliland",1005
+2021,190,"EH","Western Sahara",996
+2021,191,"MM","Myanmar",965
+2021,192,"GL","Greenland",962
+2021,193,"BQ","Bonaire",957
+2021,194,"NP","Nepal",940
+2021,194,"MS","Montserrat",940
+2021,196,"AW","Aruba",908
+2021,196,"SO","Somalia",908
+2021,198,"MV","Maldives",904
+2021,199,"MC","Monaco",903
+2021,200,"SC","Seychelles",897
+2021,201,"KY","Cayman Islands",891
+2021,202,"DJ","Djibouti",884
+2021,203,"TW","Taiwan",882
+2021,204,"PK","Pakistan",879
+2021,205,"BS","Bahamas",863
+2021,206,"KH","Cambodia",862
+2021,207,"BD","Bangladesh",858
+2021,208,"MF","Saint Martin",853
+2021,209,"SM","San Marino",793
+2021,210,"HG","Chagos Islands",773
+2021,211,"TC","Turks and Caicos Islands",771
+2021,212,"MN","Mongolia",769
+2021,213,"SX","Sint Maarten",764
+2021,214,"EU","Sint Eustatius",757
+2021,215,"TV","Tuvalu",737
+2021,216,"BL","Saint Barthelemy",713
+2021,217,"GU","Guam",702
+2021,218,"MO","Macao",699
+2021,218,"WF","Wallis and Futuna",699
+2021,220,"VA","Vatican",692
+2021,221,"CK","Cook Islands",686
+2021,222,"LK","Sri Lanka",684
+2021,223,"WS","Samoa",677
+2021,223,"PM","Saint Pierre and Miquelon",677
+2021,225,"AB","Saba",671
+2021,226,"LA","Laos",663
+2021,227,"VI","US Virgin Islands",659
+2021,228,"TE","Tibet",629
+2021,229,"TL","East Timor",627
+2021,230,"BN","Brunei",624
+2021,231,"VG","British Virgin Islands",601
+2021,232,"FK","Falkland Islands",580
+2021,233,"CX","Christmas Island",578
+2021,234,"BT","Bhutan",568
+2021,235,"FM","FS Micronesia",564
+2021,236,"AI","Anguilla",555
+2021,237,"KI","Kiribati",544
+2021,238,"TO","Tonga",527
+2021,239,"NU","Niue",496
+2021,240,"AS","Eastern Samoa",471
+2021,241,"CC","Cocos Islands",422
+2021,242,"MP","Northern Mariana Islands",410
+2021,243,"PW","Palau",402
+2022,1,"AR","Argentina",2144
+2022,2,"BR","Brazil",2133
+2022,3,"FR","France",2081
+2022,4,"NL","Netherlands",2073
+2022,5,"PT","Portugal",1998
+2022,6,"ES","Spain",1997
+2022,7,"IT","Italy",1973
+2022,8,"EN","England",1966
+2022,9,"DE","Germany",1955
+2022,10,"HR","Croatia",1950
+2022,11,"BE","Belgium",1947
+2022,12,"CO","Colombia",1919
+2022,13,"UY","Uruguay",1904
+2022,14,"DK","Denmark",1883
+2022,15,"CH","Switzerland",1878
+2022,16,"MA","Morocco",1866
+2022,17,"JP","Japan",1851
+2022,18,"PE","Peru",1850
+2022,19,"EC","Ecuador",1841
+2022,20,"RS","Serbia",1836
+2022,21,"HU","Hungary",1825
+2022,22,"UA","Ukraine",1822
+2022,23,"US","United States",1817
+2022,24,"MX","Mexico",1812
+2022,25,"PL","Poland",1801
+2022,26,"KR","South Korea",1788
+2022,27,"IR","Iran",1780
+2022,28,"CZ","Czechia",1779
+2022,29,"AU","Australia",1772
+2022,30,"SE","Sweden",1757
+2022,31,"NO","Norway",1754
+2022,31,"RU","Russia",1754
+2022,33,"SQ","Scotland",1751
+2022,33,"AT","Austria",1751
+2022,35,"TN","Tunisia",1745
+2022,35,"SN","Senegal",1745
+2022,37,"CR","Costa Rica",1737
+2022,38,"PY","Paraguay",1727
+2022,39,"WA","Wales",1716
+2022,40,"TR","Turkey",1711
+2022,40,"CA","Canada",1711
+2022,42,"DZ","Algeria",1705
+2022,43,"CL","Chile",1696
+2022,44,"FI","Finland",1689
+2022,44,"GR","Greece",1689
+2022,46,"VE","Venezuela",1684
+2022,47,"CM","Cameroon",1676
+2022,48,"IE","Ireland",1675
+2022,49,"CI","Ivory Coast",1668
+2022,50,"SI","Slovenia",1667
+2022,51,"EG","Egypt",1660
+2022,52,"GE","Georgia",1652
+2022,53,"PA","Panama",1645
+2022,54,"SA","Saudi Arabia",1644
+2022,55,"NG","Nigeria",1627
+2022,56,"IL","Israel",1619
+2022,57,"BO","Bolivia",1617
+2022,57,"ML","Mali",1617
+2022,59,"BA","Bosnia and Herzegovina",1616
+2022,60,"RO","Romania",1610
+2022,61,"BF","Burkina Faso",1602
+2022,62,"GH","Ghana",1593
+2022,63,"JO","Jordan",1590
+2022,64,"SK","Slovakia",1579
+2022,65,"QA","Qatar",1577
+2022,66,"IQ","Iraq",1575
+2022,66,"UZ","Uzbekistan",1575
+2022,68,"OM","Oman",1567
+2022,69,"JM","Jamaica",1556
+2022,70,"IS","Iceland",1543
+2022,70,"AL","Albania",1543
+2022,72,"ZA","South Africa",1541
+2022,73,"EI","Northern Ireland",1540
+2022,74,"ME","Montenegro",1539
+2022,75,"HT","Haiti",1536
+2022,76,"NM","North Macedonia",1533
+2022,77,"NZ","New Zealand",1527
+2022,78,"BG","Bulgaria",1522
+2022,79,"KO","Kosovo",1507
+2022,80,"BH","Bahrain",1494
+2022,81,"AE","United Arab Emirates",1493
+2022,82,"GA","Gabon",1488
+2022,83,"SV","El Salvador",1483
+2022,84,"CV","Cape Verde",1481
+2022,85,"HN","Honduras",1471
+2022,85,"CN","China",1471
+2022,87,"ZM","Zambia",1464
+2022,88,"CD","DR Congo",1453
+2022,89,"AM","Armenia",1451
+2022,90,"GT","Guatemala",1450
+2022,91,"LU","Luxembourg",1443
+2022,92,"NS","Northern Cyprus",1442
+2022,93,"PS","Palestine",1432
+2022,94,"GQ","Equatorial Guinea",1431
+2022,95,"EE","Estonia",1429
+2022,96,"KD","Kurdistan",1424
+2022,97,"AZ","Azerbaijan",1423
+2022,98,"GM","Gambia",1421
+2022,99,"BY","Belarus",1415
+2022,100,"SY","Syria",1413
+2022,101,"AO","Angola",1406
+2022,102,"VN","Vietnam",1401
+2022,103,"UG","Uganda",1392
+2022,104,"KZ","Kazakhstan",1391
+2022,105,"MR","Mauritania",1389
+2022,106,"MQ","Martinique",1388
+2022,107,"TH","Thailand",1383
+2022,107,"BJ","Benin",1383
+2022,109,"GN","Guinea",1382
+2022,110,"GW","Guinea-Bissau",1380
+2022,111,"KP","North Korea",1378
+2022,112,"KE","Kenya",1371
+2022,113,"RE","Reunion",1369
+2022,114,"NA","Namibia",1364
+2022,115,"BW","Botswana",1363
+2022,116,"CW","Curaçao",1362
+2022,117,"CY","Cyprus",1355
+2022,118,"LV","Latvia",1352
+2022,119,"LY","Libya",1348
+2022,119,"ET","Ethiopia",1348
+2022,121,"GF","French Guiana",1347
+2022,122,"TT","Trinidad and Tobago",1340
+2022,123,"SL","Sierra Leone",1333
+2022,124,"TJ","Tajikistan",1328
+2022,125,"CU","Cuba",1326
+2022,126,"TG","Togo",1324
+2022,127,"ZN","Zanzibar",1322
+2022,128,"SR","Suriname",1320
+2022,129,"MZ","Mozambique",1319
+2022,130,"LB","Lebanon",1316
+2022,131,"KW","Kuwait",1315
+2022,132,"ZW","Zimbabwe",1313
+2022,133,"TZ","Tanzania",1312
+2022,134,"FO","Faroe Islands",1308
+2022,135,"LR","Liberia",1307
+2022,136,"SD","Sudan",1303
+2022,137,"CG","Congo",1298
+2022,138,"MG","Madagascar",1297
+2022,139,"SW","Eswatini",1296
+2022,140,"MW","Malawi",1294
+2022,141,"ID","Indonesia",1278
+2022,141,"RW","Rwanda",1278
+2022,143,"KG","Kyrgyzstan",1267
+2022,144,"CF","Central African Republic",1262
+2022,145,"MT","Malta",1259
+2022,146,"NI","Nicaragua",1257
+2022,147,"BI","Burundi",1253
+2022,148,"TM","Turkmenistan",1252
+2022,149,"LT","Lithuania",1248
+2022,150,"FJ","Fiji",1247
+2022,150,"KM","Comoros",1247
+2022,152,"NE","Niger",1241
+2022,153,"MD","Moldova",1232
+2022,154,"YT","Mayotte",1224
+2022,155,"PG","Papua New Guinea",1223
+2022,156,"IN","India",1220
+2022,156,"LS","Lesotho",1220
+2022,158,"MY","Malaysia",1216
+2022,159,"GP","Guadeloupe",1215
+2022,160,"BM","Bermuda",1205
+2022,160,"SB","Solomon Islands",1205
+2022,162,"TD","Chad",1186
+2022,163,"GY","Guyana",1183
+2022,164,"KN","Saint Kitts and Nevis",1176
+2022,165,"DO","Dominican Republic",1175
+2022,166,"NC","New Caledonia",1169
+2022,167,"AG","Antigua and Barbuda",1164
+2022,168,"TI","Tahiti",1156
+2022,169,"SG","Singapore",1150
+2022,170,"HK","Hong Kong",1140
+2022,171,"ER","Eritrea",1139
+2022,172,"GD","Grenada",1135
+2022,173,"VU","Vanuatu",1124
+2022,174,"AD","Andorra",1109
+2022,175,"SS","South Sudan",1101
+2022,176,"YE","Yemen",1099
+2022,177,"AF","Afghanistan",1098
+2022,178,"PR","Puerto Rico",1087
+2022,179,"BZ","Belize",1075
+2022,180,"GI","Gibraltar",1068
+2022,180,"ST","Sao Tome and Principe",1068
+2022,182,"PH","Philippines",1064
+2022,183,"VC","Saint Vincent and the Grenadines",1063
+2022,184,"LC","Saint Lucia",1045
+2022,185,"BB","Barbados",1007
+2022,186,"JS","Somaliland",1005
+2022,187,"EH","Western Sahara",996
+2022,188,"DM","Dominica",989
+2022,189,"LI","Liechtenstein",977
+2022,190,"BQ","Bonaire",971
+2022,191,"MS","Montserrat",965
+2022,192,"GL","Greenland",962
+2022,193,"AW","Aruba",958
+2022,194,"MU","Mauritius",950
+2022,195,"NP","Nepal",943
+2022,196,"MV","Maldives",930
+2022,197,"MC","Monaco",903
+2022,198,"TW","Taiwan",901
+2022,199,"MM","Myanmar",900
+2022,200,"SO","Somalia",895
+2022,201,"SC","Seychelles",883
+2022,202,"KH","Cambodia",879
+2022,203,"PK","Pakistan",873
+2022,204,"DJ","Djibouti",860
+2022,205,"BS","Bahamas",858
+2022,206,"BD","Bangladesh",848
+2022,207,"KY","Cayman Islands",839
+2022,208,"MF","Saint Martin",838
+2022,209,"MN","Mongolia",805
+2022,210,"SM","San Marino",783
+2022,211,"SX","Sint Maarten",776
+2022,212,"HG","Chagos Islands",773
+2022,213,"EU","Sint Eustatius",757
+2022,214,"TV","Tuvalu",737
+2022,215,"TC","Turks and Caicos Islands",725
+2022,216,"BL","Saint Barthelemy",713
+2022,217,"GU","Guam",707
+2022,218,"MO","Macao",699
+2022,218,"WF","Wallis and Futuna",699
+2022,220,"VA","Vatican",692
+2022,221,"CK","Cook Islands",682
+2022,222,"LK","Sri Lanka",681
+2022,223,"WS","Samoa",677
+2022,223,"PM","Saint Pierre and Miquelon",677
+2022,225,"AB","Saba",671
+2022,226,"LA","Laos",662
+2022,227,"VI","US Virgin Islands",661
+2022,228,"TE","Tibet",629
+2022,229,"TL","East Timor",624
+2022,230,"AI","Anguilla",614
+2022,231,"VG","British Virgin Islands",613
+2022,232,"BN","Brunei",603
+2022,233,"FK","Falkland Islands",580
+2022,234,"CX","Christmas Island",578
+2022,235,"BT","Bhutan",568
+2022,236,"FM","FS Micronesia",564
+2022,237,"KI","Kiribati",544
+2022,238,"TO","Tonga",527
+2022,239,"NU","Niue",496
+2022,240,"AS","Eastern Samoa",471
+2022,241,"CC","Cocos Islands",422
+2022,242,"MP","Northern Mariana Islands",405
+2022,243,"PW","Palau",402
+2023,1,"AR","Argentina",2139
+2023,2,"FR","France",2109
+2023,3,"ES","Spain",2034
+2023,4,"PT","Portugal",2032
+2023,5,"EN","England",2014
+2023,6,"BR","Brazil",2011
+2023,7,"UY","Uruguay",2006
+2023,8,"BE","Belgium",1990
+2023,9,"CO","Colombia",1984
+2023,10,"NL","Netherlands",1970
+2023,11,"HR","Croatia",1951
+2023,12,"IT","Italy",1937
+2023,13,"JP","Japan",1905
+2023,14,"DE","Germany",1885
+2023,15,"EC","Ecuador",1882
+2023,16,"UA","Ukraine",1850
+2023,17,"MA","Morocco",1846
+2023,18,"AT","Austria",1835
+2023,19,"HU","Hungary",1834
+2023,20,"IR","Iran",1827
+2023,21,"DK","Denmark",1825
+2023,22,"RS","Serbia",1802
+2023,23,"SQ","Scotland",1800
+2023,24,"KR","South Korea",1799
+2023,25,"MX","Mexico",1794
+2023,26,"CH","Switzerland",1791
+2023,27,"AU","Australia",1783
+2023,28,"US","United States",1774
+2023,29,"TR","Turkey",1765
+2023,29,"PA","Panama",1765
+2023,31,"CZ","Czechia",1757
+2023,31,"RU","Russia",1757
+2023,33,"NO","Norway",1755
+2023,33,"VE","Venezuela",1755
+2023,35,"PE","Peru",1742
+2023,36,"TN","Tunisia",1738
+2023,37,"SN","Senegal",1731
+2023,38,"GR","Greece",1728
+2023,39,"DZ","Algeria",1723
+2023,40,"SI","Slovenia",1710
+2023,41,"PL","Poland",1709
+2023,42,"PY","Paraguay",1706
+2023,43,"CA","Canada",1705
+2023,44,"CL","Chile",1700
+2023,45,"WA","Wales",1695
+2023,46,"SE","Sweden",1691
+2023,47,"EG","Egypt",1684
+2023,48,"RO","Romania",1674
+2023,49,"SK","Slovakia",1661
+2023,50,"UZ","Uzbekistan",1643
+2023,51,"CI","Ivory Coast",1642
+2023,52,"FI","Finland",1641
+2023,53,"GE","Georgia",1638
+2023,54,"AL","Albania",1631
+2023,55,"IQ","Iraq",1621
+2023,56,"CM","Cameroon",1617
+2023,56,"JM","Jamaica",1617
+2023,58,"ML","Mali",1614
+2023,59,"BO","Bolivia",1611
+2023,60,"IE","Ireland",1608
+2023,61,"IL","Israel",1602
+2023,62,"NG","Nigeria",1587
+2023,63,"SA","Saudi Arabia",1586
+2023,64,"CR","Costa Rica",1576
+2023,65,"NM","North Macedonia",1567
+2023,66,"BF","Burkina Faso",1564
+2023,67,"OM","Oman",1556
+2023,68,"ME","Montenegro",1549
+2023,69,"GH","Ghana",1548
+2023,70,"QA","Qatar",1534
+2023,71,"HN","Honduras",1531
+2023,72,"AE","United Arab Emirates",1530
+2023,73,"NZ","New Zealand",1525
+2023,74,"LU","Luxembourg",1520
+2023,75,"GQ","Equatorial Guinea",1515
+2023,76,"JO","Jordan",1503
+2023,77,"KO","Kosovo",1500
+2023,78,"CD","DR Congo",1497
+2023,78,"AZ","Azerbaijan",1497
+2023,80,"HT","Haiti",1496
+2023,81,"GT","Guatemala",1494
+2023,82,"EI","Northern Ireland",1491
+2023,83,"ZM","Zambia",1488
+2023,84,"ZA","South Africa",1486
+2023,85,"BA","Bosnia and Herzegovina",1485
+2023,86,"KZ","Kazakhstan",1481
+2023,87,"IS","Iceland",1479
+2023,87,"CV","Cape Verde",1479
+2023,89,"AM","Armenia",1469
+2023,89,"BY","Belarus",1469
+2023,91,"BG","Bulgaria",1457
+2023,92,"CN","China",1452
+2023,93,"BH","Bahrain",1449
+2023,94,"MQ","Martinique",1442
+2023,94,"NS","Northern Cyprus",1442
+2023,96,"GA","Gabon",1439
+2023,97,"TT","Trinidad and Tobago",1432
+2023,98,"SY","Syria",1426
+2023,99,"KD","Kurdistan",1424
+2023,100,"GN","Guinea",1423
+2023,101,"GW","Guinea-Bissau",1413
+2023,102,"PS","Palestine",1409
+2023,103,"SV","El Salvador",1408
+2023,104,"GM","Gambia",1396
+2023,105,"TG","Togo",1394
+2023,106,"VN","Vietnam",1393
+2023,107,"MR","Mauritania",1390
+2023,108,"AO","Angola",1385
+2023,109,"TH","Thailand",1384
+2023,110,"NA","Namibia",1377
+2023,111,"TJ","Tajikistan",1376
+2023,112,"KP","North Korea",1370
+2023,112,"KW","Kuwait",1370
+2023,114,"EE","Estonia",1365
+2023,114,"UG","Uganda",1365
+2023,116,"LY","Libya",1357
+2023,117,"MZ","Mozambique",1354
+2023,118,"TZ","Tanzania",1349
+2023,119,"MW","Malawi",1348
+2023,120,"LV","Latvia",1347
+2023,121,"KE","Kenya",1346
+2023,122,"RE","Reunion",1345
+2023,123,"BW","Botswana",1343
+2023,124,"BJ","Benin",1341
+2023,125,"MD","Moldova",1338
+2023,126,"CW","Curaçao",1337
+2023,127,"ZW","Zimbabwe",1334
+2023,128,"NI","Nicaragua",1332
+2023,129,"GP","Guadeloupe",1326
+2023,130,"SD","Sudan",1322
+2023,130,"CY","Cyprus",1322
+2023,132,"LT","Lithuania",1320
+2023,132,"ZN","Zanzibar",1320
+2023,134,"LB","Lebanon",1312
+2023,135,"SL","Sierra Leone",1311
+2023,135,"MG","Madagascar",1311
+2023,137,"RW","Rwanda",1305
+2023,137,"SB","Solomon Islands",1305
+2023,139,"SR","Suriname",1303
+2023,139,"CF","Central African Republic",1303
+2023,141,"MY","Malaysia",1302
+2023,142,"ET","Ethiopia",1299
+2023,143,"CU","Cuba",1290
+2023,144,"BI","Burundi",1287
+2023,145,"GF","French Guiana",1286
+2023,146,"ID","Indonesia",1285
+2023,147,"KM","Comoros",1274
+2023,148,"GY","Guyana",1273
+2023,149,"CG","Congo",1267
+2023,150,"FO","Faroe Islands",1264
+2023,151,"IN","India",1262
+2023,152,"LR","Liberia",1257
+2023,153,"SW","Eswatini",1254
+2023,154,"KG","Kyrgyzstan",1252
+2023,155,"MT","Malta",1249
+2023,156,"LS","Lesotho",1241
+2023,157,"NE","Niger",1238
+2023,158,"NC","New Caledonia",1230
+2023,159,"TM","Turkmenistan",1222
+2023,160,"YT","Mayotte",1216
+2023,161,"DO","Dominican Republic",1205
+2023,162,"FJ","Fiji",1202
+2023,163,"TI","Tahiti",1184
+2023,164,"TD","Chad",1155
+2023,165,"BM","Bermuda",1147
+2023,165,"PR","Puerto Rico",1147
+2023,167,"SS","South Sudan",1144
+2023,168,"ER","Eritrea",1139
+2023,169,"SG","Singapore",1118
+2023,170,"PG","Papua New Guinea",1107
+2023,171,"YE","Yemen",1104
+2023,172,"AD","Andorra",1102
+2023,173,"GD","Grenada",1095
+2023,174,"LC","Saint Lucia",1092
+2023,175,"VU","Vanuatu",1079
+2023,176,"KN","Saint Kitts and Nevis",1078
+2023,177,"AF","Afghanistan",1077
+2023,178,"VC","Saint Vincent and the Grenadines",1072
+2023,179,"HK","Hong Kong",1068
+2023,180,"BZ","Belize",1061
+2023,181,"GI","Gibraltar",1057
+2023,182,"ST","Sao Tome and Principe",1054
+2023,183,"PH","Philippines",1053
+2023,184,"MU","Mauritius",1043
+2023,185,"MS","Montserrat",1022
+2023,186,"AG","Antigua and Barbuda",1011
+2023,187,"JS","Somaliland",1005
+2023,188,"AW","Aruba",1001
+2023,189,"DM","Dominica",998
+2023,190,"EH","Western Sahara",996
+2023,191,"LI","Liechtenstein",955
+2023,192,"GL","Greenland",952
+2023,193,"MF","Saint Martin",940
+2023,194,"BD","Bangladesh",939
+2023,195,"BB","Barbados",938
+2023,196,"TW","Taiwan",925
+2023,197,"DJ","Djibouti",911
+2023,198,"MM","Myanmar",910
+2023,199,"MC","Monaco",903
+2023,200,"NP","Nepal",902
+2023,201,"SO","Somalia",894
+2023,202,"MV","Maldives",883
+2023,203,"SX","Sint Maarten",878
+2023,204,"SC","Seychelles",855
+2023,205,"KH","Cambodia",848
+2023,206,"BQ","Bonaire",832
+2023,207,"PK","Pakistan",831
+2023,208,"BS","Bahamas",816
+2023,209,"KY","Cayman Islands",800
+2023,210,"MN","Mongolia",794
+2023,211,"HG","Chagos Islands",782
+2023,212,"SM","San Marino",777
+2023,213,"EU","Sint Eustatius",757
+2023,214,"TV","Tuvalu",756
+2023,215,"BL","Saint Barthelemy",725
+2023,216,"TC","Turks and Caicos Islands",701
+2023,217,"GU","Guam",700
+2023,218,"WF","Wallis and Futuna",699
+2023,219,"WS","Samoa",698
+2023,220,"VA","Vatican",692
+2023,221,"LK","Sri Lanka",690
+2023,222,"CK","Cook Islands",686
+2023,223,"PM","Saint Pierre and Miquelon",677
+2023,224,"AB","Saba",671
+2023,225,"LA","Laos",668
+2023,226,"MO","Macao",667
+2023,227,"VG","British Virgin Islands",658
+2023,228,"TE","Tibet",629
+2023,229,"BT","Bhutan",624
+2023,230,"VI","US Virgin Islands",613
+2023,231,"TL","East Timor",611
+2023,232,"BN","Brunei",598
+2023,233,"CX","Christmas Island",578
+2023,234,"FK","Falkland Islands",571
+2023,235,"FM","FS Micronesia",564
+2023,236,"AI","Anguilla",547
+2023,237,"KI","Kiribati",544
+2023,238,"TO","Tonga",524
+2023,239,"NU","Niue",496
+2023,240,"MP","Northern Mariana Islands",434
+2023,241,"CC","Cocos Islands",422
+2023,242,"PW","Palau",402
+2023,243,"AS","Eastern Samoa",376
+2024,1,"ES","Spain",2178
+2024,2,"AR","Argentina",2108
+2024,3,"FR","France",2055
+2024,4,"EN","England",2006
+2024,5,"BR","Brazil",1996
+2024,6,"PT","Portugal",1993
+2024,7,"CO","Colombia",1977
+2024,8,"DE","Germany",1971
+2024,9,"UY","Uruguay",1948
+2024,10,"NL","Netherlands",1938
+2024,11,"IT","Italy",1930
+2024,12,"EC","Ecuador",1909
+2024,13,"JP","Japan",1889
+2024,14,"HR","Croatia",1886
+2024,15,"AT","Austria",1871
+2024,16,"DK","Denmark",1857
+2024,17,"BE","Belgium",1851
+2024,18,"IR","Iran",1838
+2024,19,"CH","Switzerland",1814
+2024,20,"GR","Greece",1812
+2024,21,"RS","Serbia",1809
+2024,22,"NO","Norway",1806
+2024,23,"MA","Morocco",1802
+2024,23,"UA","Ukraine",1802
+2024,25,"RU","Russia",1789
+2024,26,"CA","Canada",1784
+2024,27,"HU","Hungary",1778
+2024,28,"PY","Paraguay",1775
+2024,29,"KR","South Korea",1774
+2024,29,"TR","Turkey",1774
+2024,31,"SN","Senegal",1771
+2024,32,"MX","Mexico",1769
+2024,33,"SQ","Scotland",1759
+2024,34,"US","United States",1758
+2024,35,"CZ","Czechia",1754
+2024,36,"SE","Sweden",1744
+2024,36,"VE","Venezuela",1744
+2024,38,"WA","Wales",1732
+2024,39,"SI","Slovenia",1727
+2024,40,"PA","Panama",1726
+2024,41,"PE","Peru",1722
+2024,42,"RO","Romania",1719
+2024,43,"AU","Australia",1718
+2024,44,"CL","Chile",1713
+2024,45,"SK","Slovakia",1701
+2024,46,"PL","Poland",1699
+2024,47,"GE","Georgia",1692
+2024,48,"DZ","Algeria",1685
+2024,49,"UZ","Uzbekistan",1684
+2024,50,"BO","Bolivia",1658
+2024,51,"EG","Egypt",1657
+2024,52,"CR","Costa Rica",1652
+2024,53,"AL","Albania",1635
+2024,54,"JO","Jordan",1617
+2024,55,"NM","North Macedonia",1610
+2024,55,"ML","Mali",1610
+2024,57,"IE","Ireland",1608
+2024,58,"IL","Israel",1601
+2024,59,"TN","Tunisia",1598
+2024,60,"CM","Cameroon",1594
+2024,61,"IQ","Iraq",1584
+2024,62,"NZ","New Zealand",1583
+2024,63,"CI","Ivory Coast",1579
+2024,64,"ZA","South Africa",1576
+2024,64,"IS","Iceland",1576
+2024,66,"JM","Jamaica",1575
+2024,67,"AO","Angola",1570
+2024,68,"EI","Northern Ireland",1560
+2024,68,"HN","Honduras",1560
+2024,70,"KO","Kosovo",1554
+2024,71,"NG","Nigeria",1550
+2024,72,"CD","DR Congo",1540
+2024,73,"FI","Finland",1538
+2024,73,"HT","Haiti",1538
+2024,75,"SA","Saudi Arabia",1536
+2024,76,"OM","Oman",1534
+2024,77,"AE","United Arab Emirates",1533
+2024,78,"QA","Qatar",1524
+2024,79,"ME","Montenegro",1521
+2024,80,"BH","Bahrain",1509
+2024,81,"GT","Guatemala",1506
+2024,82,"GQ","Equatorial Guinea",1496
+2024,83,"GN","Guinea",1490
+2024,84,"BG","Bulgaria",1486
+2024,85,"BA","Bosnia and Herzegovina",1485
+2024,86,"BF","Burkina Faso",1481
+2024,87,"CV","Cape Verde",1472
+2024,88,"BY","Belarus",1459
+2024,89,"MZ","Mozambique",1447
+2024,90,"LU","Luxembourg",1445
+2024,91,"GA","Gabon",1442
+2024,91,"NS","Northern Cyprus",1442
+2024,93,"SY","Syria",1437
+2024,94,"KZ","Kazakhstan",1431
+2024,95,"TH","Thailand",1430
+2024,96,"GH","Ghana",1429
+2024,96,"BJ","Benin",1429
+2024,98,"KM","Comoros",1424
+2024,98,"KD","Kurdistan",1424
+2024,100,"MQ","Martinique",1418
+2024,101,"CN","China",1413
+2024,102,"AM","Armenia",1411
+2024,103,"ZM","Zambia",1408
+2024,104,"TZ","Tanzania",1407
+2024,104,"PS","Palestine",1407
+2024,106,"KE","Kenya",1402
+2024,107,"AZ","Azerbaijan",1398
+2024,108,"UG","Uganda",1395
+2024,109,"TT","Trinidad and Tobago",1394
+2024,110,"LY","Libya",1391
+2024,111,"SV","El Salvador",1390
+2024,112,"SD","Sudan",1388
+2024,113,"KP","North Korea",1387
+2024,114,"TG","Togo",1381
+2024,115,"GM","Gambia",1378
+2024,116,"ZW","Zimbabwe",1377
+2024,117,"EE","Estonia",1376
+2024,118,"MR","Mauritania",1364
+2024,119,"NI","Nicaragua",1363
+2024,120,"SR","Suriname",1356
+2024,120,"RW","Rwanda",1356
+2024,122,"MD","Moldova",1355
+2024,122,"BW","Botswana",1355
+2024,124,"RE","Reunion",1345
+2024,125,"LB","Lebanon",1339
+2024,126,"CW","Curaçao",1335
+2024,126,"GP","Guadeloupe",1335
+2024,128,"KW","Kuwait",1334
+2024,129,"GW","Guinea-Bissau",1330
+2024,130,"NE","Niger",1321
+2024,131,"ID","Indonesia",1320
+2024,131,"ZN","Zanzibar",1320
+2024,133,"NA","Namibia",1319
+2024,134,"MW","Malawi",1309
+2024,135,"VN","Vietnam",1306
+2024,136,"TJ","Tajikistan",1305
+2024,137,"CY","Cyprus",1301
+2024,138,"SL","Sierra Leone",1295
+2024,139,"MG","Madagascar",1287
+2024,139,"DO","Dominican Republic",1287
+2024,141,"CF","Central African Republic",1285
+2024,142,"LT","Lithuania",1284
+2024,143,"KG","Kyrgyzstan",1281
+2024,144,"CU","Cuba",1280
+2024,144,"BI","Burundi",1280
+2024,146,"FO","Faroe Islands",1277
+2024,147,"LV","Latvia",1276
+2024,148,"ET","Ethiopia",1275
+2024,149,"MT","Malta",1269
+2024,150,"LR","Liberia",1265
+2024,151,"NC","New Caledonia",1261
+2024,152,"MY","Malaysia",1255
+2024,153,"GY","Guyana",1244
+2024,154,"FJ","Fiji",1232
+2024,155,"LS","Lesotho",1230
+2024,156,"CG","Congo",1223
+2024,156,"GF","French Guiana",1223
+2024,158,"SW","Eswatini",1217
+2024,159,"YT","Mayotte",1216
+2024,160,"TI","Tahiti",1207
+2024,161,"TM","Turkmenistan",1205
+2024,162,"IN","India",1175
+2024,163,"TD","Chad",1166
+2024,164,"BM","Bermuda",1142
+2024,165,"ER","Eritrea",1139
+2024,166,"HK","Hong Kong",1137
+2024,167,"VC","Saint Vincent and the Grenadines",1129
+2024,168,"SB","Solomon Islands",1126
+2024,169,"YE","Yemen",1125
+2024,170,"SS","South Sudan",1121
+2024,170,"PH","Philippines",1121
+2024,172,"PR","Puerto Rico",1120
+2024,173,"PG","Papua New Guinea",1104
+2024,174,"KN","Saint Kitts and Nevis",1103
+2024,175,"BZ","Belize",1096
+2024,176,"AF","Afghanistan",1088
+2024,177,"AD","Andorra",1083
+2024,178,"SG","Singapore",1076
+2024,179,"GD","Grenada",1064
+2024,180,"GI","Gibraltar",1055
+2024,181,"ST","Sao Tome and Principe",1046
+2024,182,"VU","Vanuatu",1045
+2024,183,"MU","Mauritius",1036
+2024,184,"LC","Saint Lucia",1034
+2024,185,"MF","Saint Martin",1018
+2024,186,"JS","Somaliland",1005
+2024,187,"EH","Western Sahara",996
+2024,188,"DM","Dominica",977
+2024,189,"MS","Montserrat",951
+2024,190,"BB","Barbados",950
+2024,191,"GL","Greenland",945
+2024,192,"DJ","Djibouti",942
+2024,193,"NP","Nepal",937
+2024,194,"SX","Sint Maarten",932
+2024,195,"TW","Taiwan",924
+2024,196,"MM","Myanmar",918
+2024,196,"AG","Antigua and Barbuda",918
+2024,198,"LI","Liechtenstein",913
+2024,199,"BD","Bangladesh",906
+2024,200,"AW","Aruba",903
+2024,200,"MC","Monaco",903
+2024,202,"SO","Somalia",895
+2024,203,"MV","Maldives",890
+2024,204,"SC","Seychelles",859
+2024,205,"KH","Cambodia",849
+2024,206,"SM","San Marino",848
+2024,207,"BQ","Bonaire",838
+2024,208,"KY","Cayman Islands",828
+2024,209,"PK","Pakistan",826
+2024,210,"BS","Bahamas",792
+2024,211,"HG","Chagos Islands",782
+2024,212,"TV","Tuvalu",756
+2024,213,"EU","Sint Eustatius",737
+2024,214,"MN","Mongolia",730
+2024,215,"WS","Samoa",728
+2024,216,"LK","Sri Lanka",727
+2024,217,"BL","Saint Barthelemy",725
+2024,218,"GU","Guam",714
+2024,219,"LA","Laos",700
+2024,220,"WF","Wallis and Futuna",699
+2024,221,"VA","Vatican",692
+2024,222,"AB","Saba",691
+2024,223,"PM","Saint Pierre and Miquelon",677
+2024,224,"BN","Brunei",667
+2024,225,"TL","East Timor",660
+2024,226,"TC","Turks and Caicos Islands",648
+2024,227,"TE","Tibet",629
+2024,228,"VG","British Virgin Islands",626
+2024,229,"CK","Cook Islands",622
+2024,229,"BT","Bhutan",622
+2024,231,"AI","Anguilla",621
+2024,232,"MO","Macao",600
+2024,233,"VI","US Virgin Islands",587
+2024,234,"CX","Christmas Island",578
+2024,235,"FK","Falkland Islands",571
+2024,236,"FM","FS Micronesia",564
+2024,237,"KI","Kiribati",544
+2024,238,"TO","Tonga",520
+2024,239,"NU","Niue",496
+2024,240,"MP","Northern Mariana Islands",432
+2024,241,"CC","Cocos Islands",422
+2024,242,"PW","Palau",402
+2024,243,"AS","Eastern Samoa",388
+2025,1,"ES","Spain",2172
+2025,2,"AR","Argentina",2113
+2025,3,"FR","France",2062
+2025,4,"EN","England",2042
+2025,5,"CO","Colombia",1998
+2025,6,"BR","Brazil",1978
+2025,7,"PT","Portugal",1976
+2025,8,"NL","Netherlands",1959
+2025,9,"HR","Croatia",1933
+2025,9,"EC","Ecuador",1933
+2025,11,"NO","Norway",1922
+2025,12,"DE","Germany",1910
+2025,13,"CH","Switzerland",1897
+2025,14,"UY","Uruguay",1890
+2025,15,"TR","Turkey",1881
+2025,16,"JP","Japan",1878
+2025,17,"DK","Denmark",1865
+2025,18,"IT","Italy",1859
+2025,19,"BE","Belgium",1850
+2025,20,"MA","Morocco",1840
+2025,21,"MX","Mexico",1834
+2025,22,"PY","Paraguay",1833
+2025,23,"AT","Austria",1818
+2025,24,"SN","Senegal",1807
+2025,25,"UA","Ukraine",1802
+2025,25,"CA","Canada",1802
+2025,27,"SQ","Scotland",1790
+2025,28,"KR","South Korea",1784
+2025,29,"RU","Russia",1782
+2025,30,"AU","Australia",1773
+2025,31,"RS","Serbia",1768
+2025,32,"GR","Greece",1761
+2025,33,"DZ","Algeria",1757
+2025,34,"IR","Iran",1755
+2025,35,"US","United States",1747
+2025,36,"PA","Panama",1742
+2025,37,"PL","Poland",1735
+2025,37,"UZ","Uzbekistan",1735
+2025,39,"CZ","Czechia",1731
+2025,39,"CL","Chile",1731
+2025,41,"WA","Wales",1715
+2025,41,"VE","Venezuela",1715
+2025,43,"KO","Kosovo",1714
+2025,44,"PE","Peru",1707
+2025,45,"HU","Hungary",1698
+2025,46,"SI","Slovenia",1695
+2025,47,"JO","Jordan",1689
+2025,48,"IE","Ireland",1688
+2025,49,"SK","Slovakia",1687
+2025,50,"NG","Nigeria",1669
+2025,51,"BO","Bolivia",1666
+2025,52,"AL","Albania",1664
+2025,53,"SE","Sweden",1660
+2025,54,"CD","DR Congo",1657
+2025,55,"GE","Georgia",1650
+2025,56,"RO","Romania",1642
+2025,57,"CR","Costa Rica",1632
+2025,58,"IL","Israel",1631
+2025,59,"CI","Ivory Coast",1627
+2025,60,"EG","Egypt",1623
+2025,61,"TN","Tunisia",1615
+2025,62,"EI","Northern Ireland",1603
+2025,63,"ML","Mali",1599
+2025,64,"CM","Cameroon",1594
+2025,65,"NM","North Macedonia",1592
+2025,65,"SA","Saudi Arabia",1592
+2025,67,"NZ","New Zealand",1585
+2025,68,"IQ","Iraq",1582
+2025,69,"BA","Bosnia and Herzegovina",1572
+2025,70,"BF","Burkina Faso",1571
+2025,71,"HN","Honduras",1567
+2025,72,"IS","Iceland",1566
+2025,73,"CV","Cape Verde",1561
+2025,74,"ZA","South Africa",1550
+2025,75,"AO","Angola",1543
+2025,76,"HT","Haiti",1542
+2025,77,"AE","United Arab Emirates",1540
+2025,78,"GT","Guatemala",1528
+2025,78,"JM","Jamaica",1528
+2025,80,"GH","Ghana",1509
+2025,80,"FI","Finland",1509
+2025,82,"BY","Belarus",1496
+2025,83,"OM","Oman",1490
+2025,84,"SY","Syria",1486
+2025,85,"GN","Guinea",1485
+2025,86,"PS","Palestine",1469
+2025,87,"CW","Curaçao",1466
+2025,88,"BG","Bulgaria",1453
+2025,89,"ME","Montenegro",1444
+2025,90,"NS","Northern Cyprus",1442
+2025,91,"SR","Suriname",1440
+2025,92,"BJ","Benin",1428
+2025,93,"LY","Libya",1425
+2025,93,"QA","Qatar",1425
+2025,95,"GM","Gambia",1424
+2025,95,"KD","Kurdistan",1424
+2025,97,"BH","Bahrain",1418
+2025,98,"KZ","Kazakhstan",1410
+2025,99,"GA","Gabon",1405
+2025,100,"NE","Niger",1404
+2025,101,"TT","Trinidad and Tobago",1403
+2025,101,"CN","China",1403
+2025,103,"LU","Luxembourg",1395
+2025,104,"UG","Uganda",1394
+2025,105,"AM","Armenia",1389
+2025,106,"MZ","Mozambique",1387
+2025,107,"GQ","Equatorial Guinea",1383
+2025,108,"FO","Faroe Islands",1381
+2025,109,"KP","North Korea",1375
+2025,109,"KM","Comoros",1375
+2025,111,"ZM","Zambia",1371
+2025,112,"MG","Madagascar",1368
+2025,112,"TH","Thailand",1368
+2025,114,"EE","Estonia",1359
+2025,115,"SD","Sudan",1355
+2025,116,"RE","Reunion",1345
+2025,117,"SL","Sierra Leone",1344
+2025,117,"KE","Kenya",1344
+2025,119,"TG","Togo",1343
+2025,120,"ZW","Zimbabwe",1342
+2025,120,"MQ","Martinique",1342
+2025,120,"TZ","Tanzania",1342
+2025,123,"ID","Indonesia",1341
+2025,124,"AZ","Azerbaijan",1339
+2025,125,"GP","Guadeloupe",1338
+2025,126,"LB","Lebanon",1332
+2025,127,"VN","Vietnam",1329
+2025,128,"KW","Kuwait",1328
+2025,128,"NI","Nicaragua",1328
+2025,130,"SV","El Salvador",1324
+2025,131,"ZN","Zanzibar",1320
+2025,132,"MY","Malaysia",1313
+2025,132,"KG","Kyrgyzstan",1313
+2025,134,"NA","Namibia",1311
+2025,134,"MR","Mauritania",1311
+2025,136,"RW","Rwanda",1309
+2025,137,"CY","Cyprus",1302
+2025,138,"LR","Liberia",1300
+2025,139,"TJ","Tajikistan",1297
+2025,140,"NC","New Caledonia",1294
+2025,141,"DO","Dominican Republic",1293
+2025,142,"MD","Moldova",1288
+2025,143,"LV","Latvia",1286
+2025,144,"BW","Botswana",1285
+2025,145,"MT","Malta",1278
+2025,146,"LT","Lithuania",1277
+2025,147,"GY","Guyana",1275
+2025,148,"ET","Ethiopia",1264
+2025,149,"MW","Malawi",1252
+2025,150,"GW","Guinea-Bissau",1244
+2025,151,"BI","Burundi",1239
+2025,152,"CF","Central African Republic",1238
+2025,153,"CU","Cuba",1229
+2025,154,"GF","French Guiana",1223
+2025,155,"TM","Turkmenistan",1217
+2025,156,"LS","Lesotho",1216
+2025,156,"YT","Mayotte",1216
+2025,158,"SW","Eswatini",1210
+2025,159,"CG","Congo",1207
+2025,160,"TI","Tahiti",1177
+2025,161,"VC","Saint Vincent and the Grenadines",1171
+2025,162,"PH","Philippines",1156
+2025,163,"YE","Yemen",1151
+2025,164,"ER","Eritrea",1139
+2025,165,"HK","Hong Kong",1136
+2025,166,"PG","Papua New Guinea",1135
+2025,167,"SS","South Sudan",1134
+2025,167,"PR","Puerto Rico",1134
+2025,169,"SG","Singapore",1131
+2025,170,"IN","India",1123
+2025,171,"GD","Grenada",1122
+2025,172,"TD","Chad",1120
+2025,172,"BM","Bermuda",1120
+2025,174,"VU","Vanuatu",1113
+2025,175,"FJ","Fiji",1108
+2025,176,"BZ","Belize",1105
+2025,177,"MU","Mauritius",1091
+2025,178,"SB","Solomon Islands",1090
+2025,179,"AD","Andorra",1083
+2025,180,"ST","Sao Tome and Principe",1056
+2025,181,"AF","Afghanistan",1035
+2025,182,"GI","Gibraltar",1017
+2025,183,"LC","Saint Lucia",1008
+2025,184,"KN","Saint Kitts and Nevis",1005
+2025,184,"JS","Somaliland",1005
+2025,186,"MF","Saint Martin",1003
+2025,187,"EH","Western Sahara",996
+2025,188,"MS","Montserrat",972
+2025,189,"SO","Somalia",961
+2025,190,"SX","Sint Maarten",956
+2025,191,"AW","Aruba",950
+2025,192,"MM","Myanmar",945
+2025,192,"GL","Greenland",945
+2025,194,"BD","Bangladesh",940
+2025,195,"DM","Dominica",938
+2025,196,"BB","Barbados",921
+2025,197,"NP","Nepal",919
+2025,198,"DJ","Djibouti",915
+2025,199,"MC","Monaco",903
+2025,200,"LI","Liechtenstein",900
+2025,201,"AG","Antigua and Barbuda",895
+2025,202,"TW","Taiwan",866
+2025,203,"KH","Cambodia",844
+2025,204,"SC","Seychelles",842
+2025,205,"MV","Maldives",841
+2025,206,"SM","San Marino",833
+2025,207,"PK","Pakistan",830
+2025,208,"BQ","Bonaire",823
+2025,209,"KY","Cayman Islands",806
+2025,210,"LK","Sri Lanka",783
+2025,211,"HG","Chagos Islands",782
+2025,212,"TV","Tuvalu",756
+2025,213,"EU","Sint Eustatius",737
+2025,214,"MN","Mongolia",730
+2025,215,"WS","Samoa",728
+2025,216,"BL","Saint Barthelemy",725
+2025,217,"BS","Bahamas",719
+2025,218,"GU","Guam",714
+2025,219,"LA","Laos",708
+2025,220,"WF","Wallis and Futuna",699
+2025,221,"VG","British Virgin Islands",693
+2025,222,"VA","Vatican",692
+2025,223,"AB","Saba",691
+2025,224,"TL","East Timor",680
+2025,225,"PM","Saint Pierre and Miquelon",677
+2025,226,"TC","Turks and Caicos Islands",657
+2025,227,"BN","Brunei",655
+2025,228,"AI","Anguilla",645
+2025,229,"TE","Tibet",629
+2025,230,"CK","Cook Islands",622
+2025,231,"VI","US Virgin Islands",618
+2025,232,"BT","Bhutan",615
+2025,233,"MO","Macao",596
+2025,234,"CX","Christmas Island",578
+2025,235,"FK","Falkland Islands",571
+2025,236,"FM","FS Micronesia",564
+2025,237,"MH","Marshall Islands",559
+2025,238,"KI","Kiribati",544
+2025,239,"TO","Tonga",520
+2025,240,"NU","Niue",496
+2025,241,"MP","Northern Mariana Islands",432
+2025,242,"CC","Cocos Islands",422
+2025,243,"PW","Palau",402
+2025,244,"AS","Eastern Samoa",388
+2026,1,"ES","Spain",2129
+2026,2,"AR","Argentina",2128
+2026,3,"FR","France",2084
+2026,4,"EN","England",2055
+2026,5,"CO","Colombia",1998
+2026,6,"BR","Brazil",1986
+2026,7,"NL","Netherlands",1972
+2026,8,"PT","Portugal",1967
+2026,9,"DE","Germany",1954
+2026,10,"NO","Norway",1929
+2026,11,"JP","Japan",1910
+2026,12,"MX","Mexico",1896
+2026,13,"EC","Ecuador",1890
+2026,14,"CH","Switzerland",1885
+2026,15,"HR","Croatia",1881
+2026,16,"BE","Belgium",1879
+2026,17,"UY","Uruguay",1870
+2026,18,"DK","Denmark",1869
+2026,18,"IT","Italy",1869
+2026,20,"MA","Morocco",1866
+2026,21,"AT","Austria",1857
+2026,22,"SN","Senegal",1839
+2026,23,"US","United States",1820
+2026,24,"PY","Paraguay",1816
+2026,25,"TR","Turkey",1813
+2026,26,"AU","Australia",1799
+2026,27,"UA","Ukraine",1780
+2026,28,"CA","Canada",1777
+2026,29,"RU","Russia",1772
+2026,30,"KR","South Korea",1771
+2026,31,"SQ","Scotland",1768
+2026,32,"NG","Nigeria",1767
+2026,33,"DZ","Algeria",1759
+2026,34,"IR","Iran",1756
+2026,35,"GR","Greece",1744
+2026,36,"RS","Serbia",1734
+2026,37,"VE","Venezuela",1733
+2026,38,"CI","Ivory Coast",1728
+2026,39,"SE","Sweden",1727
+2026,40,"CL","Chile",1717
+2026,41,"KO","Kosovo",1715
+2026,42,"EG","Egypt",1711
+2026,43,"HU","Hungary",1710
+2026,43,"PL","Poland",1710
+2026,45,"PE","Peru",1699
+2026,45,"IE","Ireland",1699
+2026,47,"UZ","Uzbekistan",1698
+2026,48,"CZ","Czechia",1696
+2026,49,"PA","Panama",1683
+2026,50,"WA","Wales",1682
+2026,50,"SI","Slovenia",1682
+2026,52,"CD","DR Congo",1674
+2026,53,"SK","Slovakia",1667
+2026,54,"GE","Georgia",1654
+2026,55,"JO","Jordan",1653
+2026,56,"IL","Israel",1647
+2026,57,"RO","Romania",1639
+2026,58,"BO","Bolivia",1621
+2026,59,"AL","Albania",1616
+2026,60,"CM","Cameroon",1614
+2026,61,"CR","Costa Rica",1608
+2026,62,"EI","Northern Ireland",1606
+2026,62,"CV","Cape Verde",1606
+2026,64,"SA","Saudi Arabia",1598
+2026,65,"BA","Bosnia and Herzegovina",1596
+2026,66,"IQ","Iraq",1592
+2026,67,"NM","North Macedonia",1589
+2026,68,"ML","Mali",1588
+2026,69,"TN","Tunisia",1585
+2026,70,"NZ","New Zealand",1578
+2026,71,"HN","Honduras",1570
+2026,72,"IS","Iceland",1568
+2026,73,"GH","Ghana",1557
+2026,74,"AO","Angola",1542
+2026,75,"AE","United Arab Emirates",1540
+2026,76,"FI","Finland",1536
+2026,77,"BF","Burkina Faso",1529
+2026,78,"HT","Haiti",1528
+2026,79,"ZA","South Africa",1527
+2026,79,"JM","Jamaica",1527
+2026,81,"BY","Belarus",1522
+2026,82,"GT","Guatemala",1504
+2026,83,"SY","Syria",1479
+2026,83,"OM","Oman",1479
+2026,85,"PS","Palestine",1465
+2026,86,"GN","Guinea",1463
+2026,87,"ME","Montenegro",1461
+2026,88,"BG","Bulgaria",1458
+2026,89,"LU","Luxembourg",1450
+2026,90,"NS","Northern Cyprus",1442
+2026,91,"QA","Qatar",1437
+2026,92,"SR","Suriname",1431
+2026,93,"KZ","Kazakhstan",1428
+2026,94,"CW","Curaçao",1427
+2026,95,"CN","China",1424
+2026,95,"KD","Kurdistan",1424
+2026,97,"LY","Libya",1420
+2026,98,"GM","Gambia",1419
+2026,99,"BH","Bahrain",1414
+2026,100,"BJ","Benin",1405
+2026,101,"GA","Gabon",1401
+2026,102,"UG","Uganda",1394
+2026,103,"TT","Trinidad and Tobago",1386
+2026,103,"FO","Faroe Islands",1386
+2026,105,"NE","Niger",1382
+2026,106,"MG","Madagascar",1380
+2026,106,"GQ","Equatorial Guinea",1380
+2026,108,"TG","Togo",1379
+2026,109,"TH","Thailand",1376
+2026,110,"KP","North Korea",1375
+2026,111,"KM","Comoros",1374
+2026,112,"AM","Armenia",1373
+2026,113,"ZW","Zimbabwe",1372
+2026,113,"ID","Indonesia",1372
+2026,115,"ZM","Zambia",1371
+2026,116,"KE","Kenya",1363
+2026,117,"EE","Estonia",1360
+2026,118,"VN","Vietnam",1351
+2026,119,"SD","Sudan",1350
+2026,120,"RE","Reunion",1345
+2026,121,"SV","El Salvador",1342
+2026,121,"MZ","Mozambique",1342
+2026,123,"SL","Sierra Leone",1341
+2026,124,"GP","Guadeloupe",1338
+2026,125,"RW","Rwanda",1337
+2026,126,"NI","Nicaragua",1333
+2026,127,"KW","Kuwait",1332
+2026,128,"MR","Mauritania",1329
+2026,129,"AZ","Azerbaijan",1322
+2026,130,"ZN","Zanzibar",1320
+2026,131,"CY","Cyprus",1314
+2026,132,"TZ","Tanzania",1313
+2026,133,"MQ","Martinique",1312
+2026,134,"LR","Liberia",1304
+2026,135,"NA","Namibia",1303
+2026,136,"KG","Kyrgyzstan",1295
+2026,137,"MY","Malaysia",1293
+2026,138,"GY","Guyana",1292
+2026,139,"LB","Lebanon",1288
+2026,139,"LV","Latvia",1288
+2026,141,"ET","Ethiopia",1287
+2026,142,"NC","New Caledonia",1286
+2026,143,"TJ","Tajikistan",1285
+2026,143,"BI","Burundi",1285
+2026,145,"DO","Dominican Republic",1283
+2026,146,"LT","Lithuania",1279
+2026,147,"MD","Moldova",1270
+2026,148,"BW","Botswana",1267
+2026,149,"MT","Malta",1255
+2026,150,"GW","Guinea-Bissau",1248
+2026,151,"CU","Cuba",1239
+2026,151,"MW","Malawi",1239
+2026,153,"CF","Central African Republic",1236
+2026,154,"GF","French Guiana",1223
+2026,155,"YT","Mayotte",1216
+2026,156,"TM","Turkmenistan",1209
+2026,157,"CG","Congo",1207
+2026,158,"ER","Eritrea",1201
+2026,159,"LS","Lesotho",1198
+2026,160,"YE","Yemen",1195
+2026,161,"PH","Philippines",1179
+2026,162,"TI","Tahiti",1177
+2026,163,"SW","Eswatini",1148
+2026,164,"VC","Saint Vincent and the Grenadines",1141
+2026,165,"PG","Papua New Guinea",1135
+2026,165,"PR","Puerto Rico",1135
+2026,167,"SG","Singapore",1134
+2026,168,"IN","India",1128
+2026,169,"BM","Bermuda",1117
+2026,169,"VU","Vanuatu",1117
+2026,171,"SS","South Sudan",1109
+2026,172,"FJ","Fiji",1104
+2026,173,"HK","Hong Kong",1101
+2026,174,"GD","Grenada",1098
+2026,175,"AD","Andorra",1080
+2026,176,"MU","Mauritius",1073
+2026,176,"TD","Chad",1073
+2026,176,"BZ","Belize",1073
+2026,179,"SB","Solomon Islands",1054
+2026,180,"MF","Saint Martin",1042
+2026,181,"ST","Sao Tome and Principe",1035
+2026,182,"KN","Saint Kitts and Nevis",1029
+2026,183,"GI","Gibraltar",1011
+2026,184,"JS","Somaliland",1005
+2026,185,"LC","Saint Lucia",1003
+2026,186,"EH","Western Sahara",996
+2026,187,"MM","Myanmar",984
+2026,188,"AW","Aruba",979
+2026,188,"SO","Somalia",979
+2026,190,"SX","Sint Maarten",975
+2026,191,"MS","Montserrat",972
+2026,192,"AF","Afghanistan",961
+2026,193,"GL","Greenland",945
+2026,194,"BD","Bangladesh",942
+2026,195,"DJ","Djibouti",940
+2026,196,"DM","Dominica",934
+2026,197,"PK","Pakistan",909
+2026,198,"MC","Monaco",903
+2026,199,"BB","Barbados",898
+2026,200,"AG","Antigua and Barbuda",895
+2026,200,"LI","Liechtenstein",895
+2026,202,"NP","Nepal",893
+2026,203,"KH","Cambodia",871
+2026,204,"SC","Seychelles",853
+2026,205,"LK","Sri Lanka",836
+2026,206,"SM","San Marino",825
+2026,207,"TW","Taiwan",822
+2026,208,"BQ","Bonaire",817
+2026,209,"MV","Maldives",801
+2026,210,"KY","Cayman Islands",800
+2026,211,"HG","Chagos Islands",782
+2026,212,"TV","Tuvalu",756
+2026,213,"VG","British Virgin Islands",743
+2026,214,"EU","Sint Eustatius",737
+2026,215,"LA","Laos",734
+2026,215,"TL","East Timor",734
+2026,217,"WS","Samoa",728
+2026,218,"MN","Mongolia",726
+2026,219,"BL","Saint Barthelemy",725
+2026,220,"GU","Guam",706
+2026,221,"WF","Wallis and Futuna",699
+2026,222,"VA","Vatican",692
+2026,223,"AB","Saba",691
+2026,224,"BS","Bahamas",685
+2026,225,"PM","Saint Pierre and Miquelon",677
+2026,226,"TC","Turks and Caicos Islands",657
+2026,227,"AI","Anguilla",646
+2026,228,"TE","Tibet",629
+2026,229,"VI","US Virgin Islands",628
+2026,230,"BT","Bhutan",623
+2026,231,"CK","Cook Islands",622
+2026,232,"MO","Macao",589
+2026,233,"CX","Christmas Island",578
+2026,234,"BN","Brunei",572
+2026,235,"FK","Falkland Islands",571
+2026,236,"FM","FS Micronesia",564
+2026,237,"MH","Marshall Islands",559
+2026,238,"KI","Kiribati",544
+2026,239,"TO","Tonga",520
+2026,240,"NU","Niue",496
+2026,241,"MP","Northern Mariana Islands",432
+2026,242,"CC","Cocos Islands",422
+2026,243,"PW","Palau",402
+2026,244,"AS","Eastern Samoa",369

@@ -1,0 +1,153 @@
+date,group,team_id,team,formation,formation_norm,opponent,opp_formation,gf,ga,result
+2026-06-11,Group A,MEX,Mexico,4-1-2-3,4123,South Africa,5-3-2,2,0,W
+2026-06-11,Group A,RSA,South Africa,5-3-2,532,Mexico,4-1-2-3,0,2,L
+2026-06-12,Group A,KOR,Korea Republic,3-4-3,343,Czechia,5-2-3,2,1,W
+2026-06-12,Group A,CZE,Czechia,5-2-3,523,Korea Republic,3-4-3,1,2,L
+2026-06-12,Group B,CAN,Canada,4-4-2,442,Bosnia and Herzegovina,4-4-2,1,1,D
+2026-06-12,Group B,BIH,Bosnia and Herzegovina,4-4-2,442,Canada,4-4-2,1,1,D
+2026-06-13,Group D,USA,USA,4-2-3-1,4231,Paraguay,4-4-2,4,1,W
+2026-06-13,Group D,PAR,Paraguay,4-4-2,442,USA,4-2-3-1,1,4,L
+2026-06-13,Group B,QAT,Qatar,4-2-3-1,4231,Switzerland,4-3-3,1,1,D
+2026-06-13,Group B,SUI,Switzerland,4-3-3,433,Qatar,4-2-3-1,1,1,D
+2026-06-13,Group C,BRA,Brazil,4-4-2,442,Morocco,4-2-3-1,1,1,D
+2026-06-13,Group C,MAR,Morocco,4-2-3-1,4231,Brazil,4-4-2,1,1,D
+2026-06-14,Group C,HAI,Haiti,4-4-2,442,Scotland,4-4-2,0,1,L
+2026-06-14,Group C,SCO,Scotland,4-4-2,442,Haiti,4-4-2,1,0,W
+2026-06-14,Group D,AUS,Australia,5-4-1,541,Türkiye,4-2-3-1,2,0,W
+2026-06-14,Group D,TUR,Türkiye,4-2-3-1,4231,Australia,5-4-1,0,2,L
+2026-06-14,Group E,GER,Germany,3-4-3,343,Curaçao,4-1-2-3,7,1,W
+2026-06-14,Group E,CUW,Curaçao,4-1-2-3,4123,Germany,3-4-3,1,7,L
+2026-06-14,Group F,NED,Netherlands,4-1-2-3,4123,Japan,3-4-3,2,2,D
+2026-06-14,Group F,JPN,Japan,3-4-3,343,Netherlands,4-1-2-3,2,2,D
+2026-06-14,Group E,CIV,Côte d'Ivoire,4-4-2,442,Ecuador,4-4-2,1,0,W
+2026-06-14,Group E,ECU,Ecuador,4-4-2,442,Côte d'Ivoire,4-4-2,0,1,L
+2026-06-15,Group F,SWE,Sweden,3-4-1-2,3412,Tunisia,5-3-2,5,1,W
+2026-06-15,Group F,TUN,Tunisia,5-3-2,532,Sweden,3-4-1-2,1,5,L
+2026-06-15,Group H,ESP,Spain,4-1-2-3,4123,Cabo Verde,4-1-2-3,0,0,D
+2026-06-15,Group H,CPV,Cabo Verde,4-1-2-3,4123,Spain,4-1-2-3,0,0,D
+2026-06-15,Group G,BEL,Belgium,4-2-3-1,4231,Egypt,4-2-3-1,1,1,D
+2026-06-15,Group G,EGY,Egypt,4-2-3-1,4231,Belgium,4-2-3-1,1,1,D
+2026-06-15,Group H,KSA,Saudi Arabia,4-4-2,442,Uruguay,4-4-2,1,1,D
+2026-06-15,Group H,URU,Uruguay,4-4-2,442,Saudi Arabia,4-4-2,1,1,D
+2026-06-16,Group G,IRN,IR Iran,4-3-3,433,New Zealand,4-4-2,2,2,D
+2026-06-16,Group G,NZL,New Zealand,4-4-2,442,IR Iran,4-3-3,2,2,D
+2026-06-16,Group I,FRA,France,4-2-3-1,4231,Senegal,4-3-3,3,1,W
+2026-06-16,Group I,SEN,Senegal,4-3-3,433,France,4-2-3-1,1,3,L
+2026-06-16,Group I,IRQ,Iraq,4-4-2,442,Norway,4-1-2-3,1,4,L
+2026-06-16,Group I,NOR,Norway,4-1-2-3,4123,Iraq,4-4-2,4,1,W
+2026-06-17,Group J,ARG,Argentina,4-3-3,433,Algeria,4-3-3,3,0,W
+2026-06-17,Group J,ALG,Algeria,4-3-3,433,Argentina,4-3-3,0,3,L
+2026-06-17,Group J,AUT,Austria,4-2-3-1,4231,Jordan,3-4-3,3,1,W
+2026-06-17,Group J,JOR,Jordan,3-4-3,343,Austria,4-2-3-1,1,3,L
+2026-06-17,Group K,POR,Portugal,4-2-3-1,4231,Congo DR,5-3-2,1,1,D
+2026-06-17,Group K,COD,Congo DR,5-3-2,532,Portugal,4-2-3-1,1,1,D
+2026-06-17,Group L,ENG,England,4-2-3-1,4231,Croatia,3-4-3,4,2,W
+2026-06-17,Group L,CRO,Croatia,3-4-3,343,England,4-2-3-1,2,4,L
+2026-06-17,Group L,GHA,Ghana,4-1-2-3,4123,Panama,3-4-3,1,0,W
+2026-06-17,Group L,PAN,Panama,3-4-3,343,Ghana,4-1-2-3,0,1,L
+2026-06-18,Group K,UZB,Uzbekistan,3-4-3,343,Colombia,4-1-2-3,1,3,L
+2026-06-18,Group K,COL,Colombia,4-1-2-3,4123,Uzbekistan,3-4-3,3,1,W
+2026-06-18,Group A,CZE,Czechia,3-5-2,352,South Africa,4-3-3,1,1,D
+2026-06-18,Group A,RSA,South Africa,4-3-3,433,Czechia,3-5-2,1,1,D
+2026-06-18,Group B,SUI,Switzerland,4-3-3,433,Bosnia and Herzegovina,4-4-2,4,1,W
+2026-06-18,Group B,BIH,Bosnia and Herzegovina,4-4-2,442,Switzerland,4-3-3,1,4,L
+2026-06-18,Group B,CAN,Canada,4-4-2,442,Qatar,4-3-3,6,0,W
+2026-06-18,Group B,QAT,Qatar,4-3-3,433,Canada,4-4-2,0,6,L
+2026-06-19,Group A,MEX,Mexico,4-1-2-3,4123,Korea Republic,3-4-3,1,0,W
+2026-06-19,Group A,KOR,Korea Republic,3-4-3,343,Mexico,4-1-2-3,0,1,L
+2026-06-19,Group D,USA,USA,3-5-2,352,Australia,5-4-1,2,0,W
+2026-06-19,Group D,AUS,Australia,5-4-1,541,USA,3-5-2,0,2,L
+2026-06-19,Group C,SCO,Scotland,4-4-2,442,Morocco,4-2-3-1,0,1,L
+2026-06-19,Group C,MAR,Morocco,4-2-3-1,4231,Scotland,4-4-2,1,0,W
+2026-06-20,Group C,BRA,Brazil,4-3-3,433,Haiti,5-4-1,3,0,W
+2026-06-20,Group C,HAI,Haiti,5-4-1,541,Brazil,4-3-3,0,3,L
+2026-06-20,Group D,TUR,Türkiye,4-2-3-1,4231,Paraguay,4-2-3-1,0,1,L
+2026-06-20,Group D,PAR,Paraguay,4-2-3-1,4231,Türkiye,4-2-3-1,1,0,W
+2026-06-20,Group F,NED,Netherlands,4-3-3,433,Sweden,3-5-2,5,1,W
+2026-06-20,Group F,SWE,Sweden,3-5-2,352,Netherlands,4-3-3,1,5,L
+2026-06-20,Group E,GER,Germany,4-2-3-1,4231,Côte d'Ivoire,4-1-2-3,2,1,W
+2026-06-20,Group E,CIV,Côte d'Ivoire,4-1-2-3,4123,Germany,4-2-3-1,1,2,L
+2026-06-21,Group E,ECU,Ecuador,3-5-2,352,Curaçao,5-3-2,0,0,D
+2026-06-21,Group E,CUW,Curaçao,5-3-2,532,Ecuador,3-5-2,0,0,D
+2026-06-21,Group F,TUN,Tunisia,5-3-2,532,Japan,3-4-3,0,4,L
+2026-06-21,Group F,JPN,Japan,3-4-3,343,Tunisia,5-3-2,4,0,W
+2026-06-21,Group H,ESP,Spain,4-1-2-3,4123,Saudi Arabia,5-4-1,4,0,W
+2026-06-21,Group H,KSA,Saudi Arabia,5-4-1,541,Spain,4-1-2-3,0,4,L
+2026-06-21,Group G,BEL,Belgium,4-2-3-1,4231,IR Iran,5-2-3,0,0,D
+2026-06-21,Group G,IRN,IR Iran,5-2-3,523,Belgium,4-2-3-1,0,0,D
+2026-06-21,Group H,URU,Uruguay,4-1-2-3,4123,Cabo Verde,4-1-2-3,2,2,D
+2026-06-21,Group H,CPV,Cabo Verde,4-1-2-3,4123,Uruguay,4-1-2-3,2,2,D
+2026-06-22,Group G,NZL,New Zealand,4-4-2,442,Egypt,4-2-3-1,1,3,L
+2026-06-22,Group G,EGY,Egypt,4-2-3-1,4231,New Zealand,4-4-2,3,1,W
+2026-06-22,Group J,ARG,Argentina,4-1-3-2,4132,Austria,4-2-3-1,2,0,W
+2026-06-22,Group J,AUT,Austria,4-2-3-1,4231,Argentina,4-1-3-2,0,2,L
+2026-06-22,Group I,FRA,France,4-2-3-1,4231,Iraq,4-2-3-1,3,0,W
+2026-06-22,Group I,IRQ,Iraq,4-2-3-1,4231,France,4-2-3-1,0,3,L
+2026-06-23,Group I,NOR,Norway,4-1-2-3,4123,Senegal,4-3-3,3,2,W
+2026-06-23,Group I,SEN,Senegal,4-3-3,433,Norway,4-1-2-3,2,3,L
+2026-06-23,Group J,JOR,Jordan,3-4-3,343,Algeria,4-2-1-3,1,2,L
+2026-06-23,Group J,ALG,Algeria,4-2-1-3,4213,Jordan,3-4-3,2,1,W
+2026-06-23,Group K,POR,Portugal,4-2-3-1,4231,Uzbekistan,3-4-3,5,0,W
+2026-06-23,Group K,UZB,Uzbekistan,3-4-3,343,Portugal,4-2-3-1,0,5,L
+2026-06-23,Group L,ENG,England,4-2-3-1,4231,Ghana,4-4-2,0,0,D
+2026-06-23,Group L,GHA,Ghana,4-4-2,442,England,4-2-3-1,0,0,D
+2026-06-23,Group L,PAN,Panama,3-4-3,343,Croatia,4-2-3-1,0,1,L
+2026-06-23,Group L,CRO,Croatia,4-2-3-1,4231,Panama,3-4-3,1,0,W
+2026-06-24,Group K,COL,Colombia,4-1-2-3,4123,Congo DR,5-3-2,1,0,W
+2026-06-24,Group K,COD,Congo DR,5-3-2,532,Colombia,4-1-2-3,0,1,L
+2026-06-24,Group B,BIH,Bosnia and Herzegovina,4-4-2,442,Qatar,4-1-2-3,3,1,W
+2026-06-24,Group B,QAT,Qatar,4-1-2-3,4123,Bosnia and Herzegovina,4-4-2,1,3,L
+2026-06-24,Group B,SUI,Switzerland,4-4-2,442,Canada,4-4-2,2,1,W
+2026-06-24,Group B,CAN,Canada,4-4-2,442,Switzerland,4-4-2,1,2,L
+2026-06-24,Group C,MAR,Morocco,4-2-3-1,4231,Haiti,4-4-2,4,2,W
+2026-06-24,Group C,HAI,Haiti,4-4-2,442,Morocco,4-2-3-1,2,4,L
+2026-06-24,Group C,SCO,Scotland,4-2-3-1,4231,Brazil,4-3-3,0,3,L
+2026-06-24,Group C,BRA,Brazil,4-3-3,433,Scotland,4-2-3-1,3,0,W
+2026-06-25,Group A,RSA,South Africa,4-2-3-1,4231,Korea Republic,3-4-3,1,0,W
+2026-06-25,Group A,KOR,Korea Republic,3-4-3,343,South Africa,4-2-3-1,0,1,L
+2026-06-25,Group A,CZE,Czechia,5-2-3,523,Mexico,4-1-2-3,0,3,L
+2026-06-25,Group A,MEX,Mexico,4-1-2-3,4123,Czechia,5-2-3,3,0,W
+2026-06-25,Group E,CUW,Curaçao,5-4-1,541,Côte d'Ivoire,4-1-2-3,0,2,L
+2026-06-25,Group E,CIV,Côte d'Ivoire,4-1-2-3,4123,Curaçao,5-4-1,2,0,W
+2026-06-25,Group E,ECU,Ecuador,4-4-2,442,Germany,4-2-3-1,2,1,W
+2026-06-25,Group E,GER,Germany,4-2-3-1,4231,Ecuador,4-4-2,1,2,L
+2026-06-25,Group F,TUN,Tunisia,5-4-1,541,Netherlands,4-1-2-3,1,3,L
+2026-06-25,Group F,NED,Netherlands,4-1-2-3,4123,Tunisia,5-4-1,3,1,W
+2026-06-25,Group F,JPN,Japan,3-4-3,343,Sweden,3-4-3,1,1,D
+2026-06-25,Group F,SWE,Sweden,3-4-3,343,Japan,3-4-3,1,1,D
+2026-06-26,Group D,PAR,Paraguay,5-3-2,532,Australia,3-4-3,0,0,D
+2026-06-26,Group D,AUS,Australia,3-4-3,343,Paraguay,5-3-2,0,0,D
+2026-06-26,Group D,TUR,Türkiye,3-4-3,343,USA,4-1-2-3,3,2,W
+2026-06-26,Group D,USA,USA,4-1-2-3,4123,Türkiye,3-4-3,2,3,L
+2026-06-26,Group I,SEN,Senegal,4-1-2-3,4123,Iraq,4-4-2,5,0,W
+2026-06-26,Group I,IRQ,Iraq,4-4-2,442,Senegal,4-1-2-3,0,5,L
+2026-06-26,Group I,NOR,Norway,4-1-2-3,4123,France,4-2-3-1,1,4,L
+2026-06-26,Group I,FRA,France,4-2-3-1,4231,Norway,4-1-2-3,4,1,W
+2026-06-27,Group H,URU,Uruguay,4-1-2-3,4123,Spain,4-1-2-3,0,1,L
+2026-06-27,Group H,ESP,Spain,4-1-2-3,4123,Uruguay,4-1-2-3,1,0,W
+2026-06-27,Group H,CPV,Cabo Verde,4-1-2-3,4123,Saudi Arabia,4-4-2,0,0,D
+2026-06-27,Group H,KSA,Saudi Arabia,4-4-2,442,Cabo Verde,4-1-2-3,0,0,D
+2026-06-27,Group G,NZL,New Zealand,4-2-3-1,4231,Belgium,4-2-3-1,1,5,L
+2026-06-27,Group G,BEL,Belgium,4-2-3-1,4231,New Zealand,4-2-3-1,5,1,W
+2026-06-27,Group G,EGY,Egypt,4-2-3-1,4231,IR Iran,5-4-1,1,1,D
+2026-06-27,Group G,IRN,IR Iran,5-4-1,541,Egypt,4-2-3-1,1,1,D
+2026-06-27,Group L,PAN,Panama,3-4-3,343,England,4-2-3-1,0,2,L
+2026-06-27,Group L,ENG,England,4-2-3-1,4231,Panama,3-4-3,2,0,W
+2026-06-27,Group L,CRO,Croatia,4-2-3-1,4231,Ghana,4-1-2-3,2,1,W
+2026-06-27,Group L,GHA,Ghana,4-1-2-3,4123,Croatia,4-2-3-1,1,2,L
+2026-06-27,Group K,COD,Congo DR,4-4-2,442,Uzbekistan,3-4-3,3,1,W
+2026-06-27,Group K,UZB,Uzbekistan,3-4-3,343,Congo DR,4-4-2,1,3,L
+2026-06-27,Group K,COL,Colombia,4-1-2-3,4123,Portugal,4-2-3-1,0,0,D
+2026-06-27,Group K,POR,Portugal,4-2-3-1,4231,Colombia,4-1-2-3,0,0,D
+2026-06-28,Group J,ALG,Algeria,4-2-3-1,4231,Austria,4-2-3-1,3,3,D
+2026-06-28,Group J,AUT,Austria,4-2-3-1,4231,Algeria,4-2-3-1,3,3,D
+2026-06-28,Group J,JOR,Jordan,3-4-3,343,Argentina,4-1-2-3,1,3,L
+2026-06-28,Group J,ARG,Argentina,4-1-2-3,4123,Jordan,3-4-3,3,1,W
+2026-06-28,,RSA,South Africa,4-2-3-1,4231,Canada,4-4-2,0,1,L
+2026-06-28,,CAN,Canada,4-4-2,442,South Africa,4-2-3-1,1,0,W
+2026-06-29,,BRA,Brazil,4-1-2-3,4123,Japan,3-4-3,2,1,W
+2026-06-29,,JPN,Japan,3-4-3,343,Brazil,4-1-2-3,1,2,L
+2026-06-29,,GER,Germany,4-2-3-1,4231,Paraguay,4-4-2,1,1,D
+2026-06-29,,PAR,Paraguay,4-4-2,442,Germany,4-2-3-1,1,1,D
+2026-06-30,,NED,Netherlands,3-4-3,343,Morocco,4-2-3-1,1,1,D
+2026-06-30,,MAR,Morocco,4-2-3-1,4231,Netherlands,3-4-3,1,1,D

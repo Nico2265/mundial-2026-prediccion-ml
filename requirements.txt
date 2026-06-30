@@ -1,0 +1,10 @@
+# Dependencias del proyecto de prediccion del Mundial 2026
+# Python 3.12 OBLIGATORIO (TensorFlow no tiene wheels para 3.13/3.14)
+# keras 3.15 viene incluido con tensorflow 2.21; el resto de subdependencias se resuelven solas.
+tensorflow==2.21.0
+scikit-learn==1.9.0
+pandas==3.0.3
+numpy==2.5.0
+scipy==1.18.0
+matplotlib==3.11.0
+optuna==4.9.0

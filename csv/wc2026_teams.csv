@@ -1,0 +1,49 @@
+team_id,team_name,elo_code,confederation
+ALG,Algeria,DZ,CAF
+ARG,Argentina,AR,CONMEBOL
+AUS,Australia,AU,AFC
+AUT,Austria,AT,UEFA
+BEL,Belgium,BE,UEFA
+BIH,Bosnia and Herzegovina,BA,UEFA
+BRA,Brazil,BR,CONMEBOL
+CAN,Canada,CA,CONCACAF
+CIV,Ivory Coast,CI,CAF
+COD,Congo-Kinshasa,CQ,CAF
+COL,Colombia,CO,CONMEBOL
+CPV,Cape Verde,CV,CAF
+CRO,Croatia,HR,UEFA
+CUW,CuraÃ§ao,CW,CONCACAF
+CZE,Czechia,CZ,UEFA
+ECU,Ecuador,EC,CONMEBOL
+EGY,Egypt,EG,CAF
+ENG,England,EN,UEFA
+ESP,Spain,ES,UEFA
+FRA,France,FR,UEFA
+GER,Germany,DE,UEFA
+GHA,Ghana,GH,CAF
+HAI,Haiti,HT,CONCACAF
+IRN,Iran,IR,AFC
+IRQ,Iraq,IQ,AFC
+JOR,Jordan,JO,AFC
+JPN,Japan,JP,AFC
+KOR,South Korea,KR,AFC
+KSA,Saudi Arabia,SA,AFC
+MAR,Morocco,MA,CAF
+MEX,Mexico,MX,CONCACAF
+NED,Netherlands,NL,UEFA
+NOR,Norway,NO,UEFA
+NZL,New Zealand,NZ,OFC
+PAN,Panama,PA,CONCACAF
+PAR,Paraguay,PY,CONMEBOL
+POR,Portugal,PT,UEFA
+QAT,Qatar,QA,AFC
+RSA,South Africa,ZA,CAF
+SCO,Scotland,SQ,UEFA
+SEN,Senegal,SN,CAF
+SUI,Switzerland,CH,UEFA
+SWE,Sweden,SE,UEFA
+TUN,Tunisia,TN,CAF
+TUR,Turkey,TR,UEFA
+URU,Uruguay,UY,CONMEBOL
+USA,United States,US,CONCACAF
+UZB,Uzbekistan,UZ,AFC

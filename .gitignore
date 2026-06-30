@@ -1,0 +1,39 @@
+# === Entorno Python (NO portable entre equipos: se recrea con requirements.txt) ===
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.ipynb_checkpoints/
+
+# === Datos crudos scrapeados: NO usados en produccion o regenerables ===
+# Sus salidas limpias ya estan versionadas dentro de csv/.
+
+# 108 MB - atributos FC24/FC25 (excluidos del modelo por leakage)
+ea_sports_data/
+
+# 58 MB - re-descargable con: python download_data.py
+transfermarkt_history/
+
+# 30 MB - raw_json del ranking FIFA (ningun script lo lee; salida en csv/normalized/fifa_rankings.csv)
+fifa_data/
+
+# HTML crudo de valores/lesiones (salida en csv/transfermarkt_*.csv)
+transfermarkt_data/
+
+# TSV crudo de eloratings (salida en csv/matches_elo.csv)
+eloratings_data/
+
+# mirror HTML (no usado por el codigo)
+www.eloratings.net/
+
+# === Sistema operativo / editores ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

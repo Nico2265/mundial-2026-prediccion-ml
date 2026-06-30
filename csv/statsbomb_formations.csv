@@ -1,0 +1,257 @@
+season,match_date,stage,team_id,team,formation,opp_id,opponent,opp_formation,gf,ga,result
+2022,2022-12-01,Group Stage,CAN,Canada,4411,MAR,Morocco,433,1,2,L
+2022,2022-12-01,Group Stage,MAR,Morocco,433,CAN,Canada,4411,2,1,W
+2022,2022-11-21,Group Stage,ENG,England,4231,IRN,Iran,343,6,2,W
+2022,2022-11-21,Group Stage,IRN,Iran,343,ENG,England,4231,2,6,L
+2022,2022-12-01,Group Stage,CRO,Croatia,433,BEL,Belgium,4231,0,0,D
+2022,2022-12-01,Group Stage,BEL,Belgium,4231,CRO,Croatia,433,0,0,D
+2022,2022-11-25,Group Stage,NED,Netherlands,3412,ECU,Ecuador,3421,1,1,D
+2022,2022-11-25,Group Stage,ECU,Ecuador,3421,NED,Netherlands,3412,1,1,D
+2022,2022-12-01,Group Stage,JPN,Japan,343,ESP,Spain,433,2,1,W
+2022,2022-12-01,Group Stage,ESP,Spain,433,JPN,Japan,343,1,2,L
+2022,2022-11-25,Group Stage,ENG,England,4231,USA,United States,442,0,0,D
+2022,2022-11-25,Group Stage,USA,United States,442,ENG,England,4231,0,0,D
+2022,2022-11-29,Group Stage,IRN,Iran,4411,USA,United States,433,0,1,L
+2022,2022-11-29,Group Stage,USA,United States,433,IRN,Iran,4411,1,0,W
+2022,2022-11-23,Group Stage,MAR,Morocco,4141,CRO,Croatia,433,0,0,D
+2022,2022-11-23,Group Stage,CRO,Croatia,433,MAR,Morocco,4141,0,0,D
+2022,2022-11-25,Group Stage,WAL,Wales,352,IRN,Iran,4411,0,2,L
+2022,2022-11-25,Group Stage,IRN,Iran,4411,WAL,Wales,352,2,0,W
+2022,2022-11-30,Group Stage,TUN,Tunisia,3421,FRA,France,433,1,0,W
+2022,2022-11-30,Group Stage,FRA,France,433,TUN,Tunisia,3421,0,1,L
+2022,2022-11-29,Group Stage,WAL,Wales,4231,ENG,England,433,0,3,L
+2022,2022-11-29,Group Stage,ENG,England,433,WAL,Wales,4231,3,0,W
+2022,2022-11-24,Group Stage,SUI,Switzerland,4231,CMR,Cameroon,433,1,0,W
+2022,2022-11-24,Group Stage,CMR,Cameroon,433,SUI,Switzerland,4231,0,1,L
+2022,2022-11-24,Group Stage,POR,Portugal,433,GHA,Ghana,352,3,2,W
+2022,2022-11-24,Group Stage,GHA,Ghana,352,POR,Portugal,433,2,3,L
+2022,2022-11-21,Group Stage,SEN,Senegal,4231,NED,Netherlands,3412,0,2,L
+2022,2022-11-21,Group Stage,NED,Netherlands,3412,SEN,Senegal,4231,2,0,W
+2022,2022-11-21,Group Stage,USA,United States,433,WAL,Wales,352,1,1,D
+2022,2022-11-21,Group Stage,WAL,Wales,352,USA,United States,433,1,1,D
+2022,2022-11-26,Group Stage,POL,Poland,442,KSA,Saudi Arabia,4231,2,0,W
+2022,2022-11-26,Group Stage,KSA,Saudi Arabia,4231,POL,Poland,442,0,2,L
+2022,2022-11-29,Group Stage,NED,Netherlands,3412,QAT,Qatar,352,2,0,W
+2022,2022-11-29,Group Stage,QAT,Qatar,352,NED,Netherlands,3412,0,2,L
+2022,2022-11-26,Group Stage,FRA,France,4231,DEN,Denmark,343,2,1,W
+2022,2022-11-26,Group Stage,DEN,Denmark,343,FRA,France,4231,1,2,L
+2022,2022-11-23,Group Stage,GER,Germany,4231,JPN,Japan,4231,1,2,L
+2022,2022-11-23,Group Stage,JPN,Japan,4231,GER,Germany,4231,2,1,W
+2022,2022-11-22,Group Stage,DEN,Denmark,352,TUN,Tunisia,343,0,0,D
+2022,2022-11-22,Group Stage,TUN,Tunisia,343,DEN,Denmark,352,0,0,D
+2022,2022-11-22,Group Stage,MEX,Mexico,433,POL,Poland,4141,0,0,D
+2022,2022-11-22,Group Stage,POL,Poland,4141,MEX,Mexico,433,0,0,D
+2022,2022-11-25,Group Stage,QAT,Qatar,352,SEN,Senegal,4231,1,3,L
+2022,2022-11-25,Group Stage,SEN,Senegal,4231,QAT,Qatar,352,3,1,W
+2022,2022-11-23,Group Stage,BEL,Belgium,3421,CAN,Canada,3421,1,0,W
+2022,2022-11-23,Group Stage,CAN,Canada,3421,BEL,Belgium,3421,0,1,L
+2022,2022-11-28,Group Stage,BRA,Brazil,433,SUI,Switzerland,4231,1,0,W
+2022,2022-11-28,Group Stage,SUI,Switzerland,4231,BRA,Brazil,433,0,1,L
+2022,2022-12-09,Quarter-finals,NED,Netherlands,3412,ARG,Argentina,352,2,2,D
+2022,2022-12-09,Quarter-finals,ARG,Argentina,352,NED,Netherlands,3412,2,2,D
+2022,2022-12-01,Group Stage,CRC,Costa Rica,343,GER,Germany,4231,2,4,L
+2022,2022-12-01,Group Stage,GER,Germany,4231,CRC,Costa Rica,343,4,2,W
+2022,2022-11-27,Group Stage,JPN,Japan,442,CRC,Costa Rica,343,0,1,L
+2022,2022-11-27,Group Stage,CRC,Costa Rica,343,JPN,Japan,442,1,0,W
+2022,2022-12-18,Final,ARG,Argentina,433,FRA,France,4231,3,3,D
+2022,2022-12-18,Final,FRA,France,4231,ARG,Argentina,433,3,3,D
+2022,2022-12-17,3rd Place Final,CRO,Croatia,4231,MAR,Morocco,433,2,1,W
+2022,2022-12-17,3rd Place Final,MAR,Morocco,433,CRO,Croatia,4231,1,2,L
+2022,2022-12-02,Group Stage,SRB,Serbia,3412,SUI,Switzerland,4231,2,3,L
+2022,2022-12-02,Group Stage,SUI,Switzerland,4231,SRB,Serbia,3412,3,2,W
+2022,2022-12-03,Round of 16,ARG,Argentina,433,AUS,Australia,442,2,1,W
+2022,2022-12-03,Round of 16,AUS,Australia,442,ARG,Argentina,433,1,2,L
+2022,2022-11-30,Group Stage,AUS,Australia,442,DEN,Denmark,433,1,0,W
+2022,2022-11-30,Group Stage,DEN,Denmark,433,AUS,Australia,442,0,1,L
+2022,2022-11-24,Group Stage,BRA,Brazil,4231,SRB,Serbia,3421,2,0,W
+2022,2022-11-24,Group Stage,SRB,Serbia,3421,BRA,Brazil,4231,0,2,L
+2022,2022-11-26,Group Stage,TUN,Tunisia,3421,AUS,Australia,442,0,1,L
+2022,2022-11-26,Group Stage,AUS,Australia,442,TUN,Tunisia,3421,1,0,W
+2022,2022-11-29,Group Stage,ECU,Ecuador,433,SEN,Senegal,4231,1,2,L
+2022,2022-11-29,Group Stage,SEN,Senegal,4231,ECU,Ecuador,433,2,1,W
+2022,2022-11-24,Group Stage,URU,Uruguay,433,KOR,South Korea,4231,0,0,D
+2022,2022-11-24,Group Stage,KOR,South Korea,4231,URU,Uruguay,433,0,0,D
+2022,2022-12-10,Quarter-finals,MAR,Morocco,4141,POR,Portugal,433,1,0,W
+2022,2022-12-10,Quarter-finals,POR,Portugal,433,MAR,Morocco,4141,0,1,L
+2022,2022-11-30,Group Stage,KSA,Saudi Arabia,442,MEX,Mexico,4231,1,2,L
+2022,2022-11-30,Group Stage,MEX,Mexico,4231,KSA,Saudi Arabia,442,2,1,W
+2022,2022-11-30,Group Stage,POL,Poland,442,ARG,Argentina,433,0,2,L
+2022,2022-11-30,Group Stage,ARG,Argentina,433,POL,Poland,442,2,0,W
+2022,2022-11-26,Group Stage,ARG,Argentina,442,MEX,Mexico,352,2,0,W
+2022,2022-11-26,Group Stage,MEX,Mexico,352,ARG,Argentina,442,0,2,L
+2022,2022-12-06,Round of 16,POR,Portugal,433,SUI,Switzerland,352,6,1,W
+2022,2022-12-06,Round of 16,SUI,Switzerland,352,POR,Portugal,433,1,6,L
+2022,2022-12-04,Round of 16,ENG,England,433,SEN,Senegal,4231,3,0,W
+2022,2022-12-04,Round of 16,SEN,Senegal,4231,ENG,England,433,0,3,L
+2022,2022-12-13,Semi-finals,ARG,Argentina,442,CRO,Croatia,433,3,0,W
+2022,2022-12-13,Semi-finals,CRO,Croatia,433,ARG,Argentina,442,0,3,L
+2022,2022-12-10,Quarter-finals,ENG,England,433,FRA,France,4231,1,2,L
+2022,2022-12-10,Quarter-finals,FRA,France,4231,ENG,England,433,2,1,W
+2022,2022-12-14,Semi-finals,FRA,France,4231,MAR,Morocco,343,2,0,W
+2022,2022-12-14,Semi-finals,MAR,Morocco,343,FRA,France,4231,0,2,L
+2022,2022-12-09,Quarter-finals,CRO,Croatia,433,BRA,Brazil,4411,1,1,D
+2022,2022-12-09,Quarter-finals,BRA,Brazil,4411,CRO,Croatia,433,1,1,D
+2022,2022-12-06,Round of 16,MAR,Morocco,433,ESP,Spain,433,0,0,D
+2022,2022-12-06,Round of 16,ESP,Spain,433,MAR,Morocco,433,0,0,D
+2022,2022-12-05,Round of 16,JPN,Japan,343,CRO,Croatia,433,1,1,D
+2022,2022-12-05,Round of 16,CRO,Croatia,433,JPN,Japan,343,1,1,D
+2022,2022-12-05,Round of 16,BRA,Brazil,4231,KOR,South Korea,442,4,1,W
+2022,2022-12-05,Round of 16,KOR,South Korea,442,BRA,Brazil,4231,1,4,L
+2022,2022-12-04,Round of 16,FRA,France,4231,POL,Poland,4141,3,1,W
+2022,2022-12-04,Round of 16,POL,Poland,4141,FRA,France,4231,1,3,L
+2022,2022-12-03,Round of 16,NED,Netherlands,3412,USA,United States,433,3,1,W
+2022,2022-12-03,Round of 16,USA,United States,433,NED,Netherlands,3412,1,3,L
+2022,2022-11-28,Group Stage,POR,Portugal,41212,URU,Uruguay,352,2,0,W
+2022,2022-11-28,Group Stage,URU,Uruguay,352,POR,Portugal,41212,0,2,L
+2022,2022-11-27,Group Stage,ESP,Spain,433,GER,Germany,4231,1,1,D
+2022,2022-11-27,Group Stage,GER,Germany,4231,ESP,Spain,433,1,1,D
+2022,2022-11-28,Group Stage,CMR,Cameroon,433,SRB,Serbia,3421,3,3,D
+2022,2022-11-28,Group Stage,SRB,Serbia,3421,CMR,Cameroon,433,3,3,D
+2022,2022-11-27,Group Stage,BEL,Belgium,4231,MAR,Morocco,433,0,2,L
+2022,2022-11-27,Group Stage,MAR,Morocco,433,BEL,Belgium,4231,2,0,W
+2022,2022-11-20,Group Stage,QAT,Qatar,352,ECU,Ecuador,442,0,2,L
+2022,2022-11-20,Group Stage,ECU,Ecuador,442,QAT,Qatar,352,2,0,W
+2022,2022-11-22,Group Stage,ARG,Argentina,442,KSA,Saudi Arabia,4141,1,2,L
+2022,2022-11-22,Group Stage,KSA,Saudi Arabia,4141,ARG,Argentina,442,2,1,W
+2022,2022-11-28,Group Stage,KOR,South Korea,4231,GHA,Ghana,4231,2,3,L
+2022,2022-11-28,Group Stage,GHA,Ghana,4231,KOR,South Korea,4231,3,2,W
+2022,2022-12-02,Group Stage,GHA,Ghana,4231,URU,Uruguay,442,0,2,L
+2022,2022-12-02,Group Stage,URU,Uruguay,442,GHA,Ghana,4231,2,0,W
+2022,2022-11-23,Group Stage,ESP,Spain,433,CRC,Costa Rica,442,7,0,W
+2022,2022-11-23,Group Stage,CRC,Costa Rica,442,ESP,Spain,433,0,7,L
+2022,2022-11-27,Group Stage,CRO,Croatia,433,CAN,Canada,442,4,1,W
+2022,2022-11-27,Group Stage,CAN,Canada,442,CRO,Croatia,433,1,4,L
+2022,2022-12-02,Group Stage,CMR,Cameroon,442,BRA,Brazil,4231,1,0,W
+2022,2022-12-02,Group Stage,BRA,Brazil,4231,CMR,Cameroon,442,0,1,L
+2022,2022-11-22,Group Stage,FRA,France,4231,AUS,Australia,4141,4,1,W
+2022,2022-11-22,Group Stage,AUS,Australia,4141,FRA,France,4231,1,4,L
+2022,2022-12-02,Group Stage,KOR,South Korea,433,POR,Portugal,433,2,1,W
+2022,2022-12-02,Group Stage,POR,Portugal,433,KOR,South Korea,433,1,2,L
+2018,2018-07-06,Quarter-finals,BRA,Brazil,433,BEL,Belgium,433,1,2,L
+2018,2018-07-06,Quarter-finals,BEL,Belgium,433,BRA,Brazil,433,2,1,W
+2018,2018-07-02,Round of 16,BEL,Belgium,541,JPN,Japan,4231,3,2,W
+2018,2018-07-02,Round of 16,JPN,Japan,4231,BEL,Belgium,541,2,3,L
+2018,2018-06-24,Group Stage,ENG,England,352,PAN,Panama,4141,6,1,W
+2018,2018-06-24,Group Stage,PAN,Panama,4141,ENG,England,352,1,6,L
+2018,2018-06-19,Group Stage,POL,Poland,4231,SEN,Senegal,442,1,2,L
+2018,2018-06-19,Group Stage,SEN,Senegal,442,POL,Poland,4231,2,1,W
+2018,2018-06-22,Group Stage,SRB,Serbia,4231,SUI,Switzerland,4231,1,2,L
+2018,2018-06-22,Group Stage,SUI,Switzerland,4231,SRB,Serbia,4231,2,1,W
+2018,2018-06-18,Group Stage,SWE,Sweden,442,KOR,South Korea,433,1,0,W
+2018,2018-06-18,Group Stage,KOR,South Korea,433,SWE,Sweden,442,0,1,L
+2018,2018-06-17,Group Stage,GER,Germany,4231,MEX,Mexico,4231,0,1,L
+2018,2018-06-17,Group Stage,MEX,Mexico,4231,GER,Germany,4231,1,0,W
+2018,2018-06-20,Group Stage,IRN,Iran,4141,ESP,Spain,4141,0,1,L
+2018,2018-06-20,Group Stage,ESP,Spain,4141,IRN,Iran,4141,1,0,W
+2018,2018-06-20,Group Stage,URU,Uruguay,442,KSA,Saudi Arabia,4231,1,0,W
+2018,2018-06-20,Group Stage,KSA,Saudi Arabia,4231,URU,Uruguay,442,0,1,L
+2018,2018-06-21,Group Stage,FRA,France,4231,PER,Peru,4231,1,0,W
+2018,2018-06-21,Group Stage,PER,Peru,4231,FRA,France,4231,0,1,L
+2018,2018-06-21,Group Stage,ARG,Argentina,3421,CRO,Croatia,4141,0,3,L
+2018,2018-06-21,Group Stage,CRO,Croatia,4141,ARG,Argentina,3421,3,0,W
+2018,2018-07-03,Round of 16,COL,Colombia,433,ENG,England,352,1,1,D
+2018,2018-07-03,Round of 16,ENG,England,352,COL,Colombia,433,1,1,D
+2018,2018-06-28,Group Stage,PAN,Panama,4141,TUN,Tunisia,4141,1,2,L
+2018,2018-06-28,Group Stage,TUN,Tunisia,4141,PAN,Panama,4141,2,1,W
+2018,2018-06-28,Group Stage,JPN,Japan,442,POL,Poland,433,0,1,L
+2018,2018-06-28,Group Stage,POL,Poland,433,JPN,Japan,442,1,0,W
+2018,2018-06-26,Group Stage,ISL,Iceland,4231,CRO,Croatia,4321,1,2,L
+2018,2018-06-26,Group Stage,CRO,Croatia,4321,ISL,Iceland,4231,2,1,W
+2018,2018-06-19,Group Stage,RUS,Russia,4231,EGY,Egypt,4231,3,1,W
+2018,2018-06-19,Group Stage,EGY,Egypt,4231,RUS,Russia,4231,1,3,L
+2018,2018-06-16,Group Stage,ARG,Argentina,451,ISL,Iceland,4411,1,1,D
+2018,2018-06-16,Group Stage,ISL,Iceland,4411,ARG,Argentina,451,1,1,D
+2018,2018-06-28,Group Stage,ENG,England,352,BEL,Belgium,343,0,1,L
+2018,2018-06-28,Group Stage,BEL,Belgium,343,ENG,England,352,1,0,W
+2018,2018-07-03,Round of 16,SWE,Sweden,442,SUI,Switzerland,4231,1,0,W
+2018,2018-07-03,Round of 16,SUI,Switzerland,4231,SWE,Sweden,442,0,1,L
+2018,2018-06-25,Group Stage,IRN,Iran,4141,POR,Portugal,442,1,1,D
+2018,2018-06-25,Group Stage,POR,Portugal,442,IRN,Iran,4141,1,1,D
+2018,2018-06-20,Group Stage,POR,Portugal,442,MAR,Morocco,4231,1,0,W
+2018,2018-06-20,Group Stage,MAR,Morocco,4231,POR,Portugal,442,0,1,L
+2018,2018-07-11,Semi-finals,CRO,Croatia,4141,ENG,England,352,2,1,W
+2018,2018-07-11,Semi-finals,ENG,England,352,CRO,Croatia,4141,1,2,L
+2018,2018-06-22,Group Stage,BRA,Brazil,433,CRC,Costa Rica,343,2,0,W
+2018,2018-06-22,Group Stage,CRC,Costa Rica,343,BRA,Brazil,433,0,2,L
+2018,2018-06-15,Group Stage,EGY,Egypt,451,URU,Uruguay,442,0,1,L
+2018,2018-06-15,Group Stage,URU,Uruguay,442,EGY,Egypt,451,1,0,W
+2018,2018-06-23,Group Stage,KOR,South Korea,433,MEX,Mexico,4231,1,2,L
+2018,2018-06-23,Group Stage,MEX,Mexico,4231,KOR,South Korea,433,2,1,W
+2018,2018-06-18,Group Stage,BEL,Belgium,3421,PAN,Panama,4141,3,0,W
+2018,2018-06-18,Group Stage,PAN,Panama,4141,BEL,Belgium,3421,0,3,L
+2018,2018-06-24,Group Stage,POL,Poland,343,COL,Colombia,4231,0,3,L
+2018,2018-06-24,Group Stage,COL,Colombia,4231,POL,Poland,343,3,0,W
+2018,2018-06-15,Group Stage,POR,Portugal,442,ESP,Spain,433,3,3,D
+2018,2018-06-15,Group Stage,ESP,Spain,433,POR,Portugal,442,3,3,D
+2018,2018-06-27,Group Stage,SRB,Serbia,4231,BRA,Brazil,433,0,2,L
+2018,2018-06-27,Group Stage,BRA,Brazil,433,SRB,Serbia,4231,2,0,W
+2018,2018-06-23,Group Stage,GER,Germany,4321,SWE,Sweden,442,2,1,W
+2018,2018-06-23,Group Stage,SWE,Sweden,442,GER,Germany,4321,1,2,L
+2018,2018-06-18,Group Stage,TUN,Tunisia,4141,ENG,England,352,1,2,L
+2018,2018-06-18,Group Stage,ENG,England,352,TUN,Tunisia,4141,2,1,W
+2018,2018-06-30,Round of 16,FRA,France,4231,ARG,Argentina,433,4,3,W
+2018,2018-06-30,Round of 16,ARG,Argentina,433,FRA,France,4231,3,4,L
+2018,2018-07-01,Round of 16,CRO,Croatia,4141,DEN,Denmark,4411,1,1,D
+2018,2018-07-01,Round of 16,DEN,Denmark,4411,CRO,Croatia,4141,1,1,D
+2018,2018-06-22,Group Stage,NGA,Nigeria,352,ISL,Iceland,442,2,0,W
+2018,2018-06-22,Group Stage,ISL,Iceland,442,NGA,Nigeria,352,0,2,L
+2018,2018-06-16,Group Stage,CRO,Croatia,4231,NGA,Nigeria,433,2,0,W
+2018,2018-06-16,Group Stage,NGA,Nigeria,433,CRO,Croatia,4231,0,2,L
+2018,2018-06-26,Group Stage,AUS,Australia,4411,PER,Peru,4231,0,2,L
+2018,2018-06-26,Group Stage,PER,Peru,4231,AUS,Australia,4411,2,0,W
+2018,2018-06-28,Group Stage,SEN,Senegal,442,COL,Colombia,4231,0,1,L
+2018,2018-06-28,Group Stage,COL,Colombia,4231,SEN,Senegal,442,1,0,W
+2018,2018-06-27,Group Stage,SUI,Switzerland,4231,CRC,Costa Rica,343,2,2,D
+2018,2018-06-27,Group Stage,CRC,Costa Rica,343,SUI,Switzerland,4231,2,2,D
+2018,2018-06-16,Group Stage,FRA,France,433,AUS,Australia,451,2,1,W
+2018,2018-06-16,Group Stage,AUS,Australia,451,FRA,France,433,1,2,L
+2018,2018-06-25,Group Stage,URU,Uruguay,442,RUS,Russia,4231,3,0,W
+2018,2018-06-25,Group Stage,RUS,Russia,4231,URU,Uruguay,442,0,3,L
+2018,2018-07-02,Round of 16,BRA,Brazil,442,MEX,Mexico,433,2,0,W
+2018,2018-07-02,Round of 16,MEX,Mexico,433,BRA,Brazil,442,0,2,L
+2018,2018-06-21,Group Stage,DEN,Denmark,4231,AUS,Australia,442,1,1,D
+2018,2018-06-21,Group Stage,AUS,Australia,442,DEN,Denmark,4231,1,1,D
+2018,2018-06-17,Group Stage,CRC,Costa Rica,343,SRB,Serbia,451,0,1,L
+2018,2018-06-17,Group Stage,SRB,Serbia,451,CRC,Costa Rica,343,1,0,W
+2018,2018-07-06,Quarter-finals,URU,Uruguay,433,FRA,France,4231,0,2,L
+2018,2018-07-06,Quarter-finals,FRA,France,4231,URU,Uruguay,433,2,0,W
+2018,2018-07-15,Final,FRA,France,442,CRO,Croatia,433,4,2,W
+2018,2018-07-15,Final,CRO,Croatia,433,FRA,France,442,2,4,L
+2018,2018-07-01,Round of 16,ESP,Spain,4231,RUS,Russia,343,1,1,D
+2018,2018-07-01,Round of 16,RUS,Russia,343,ESP,Spain,4231,1,1,D
+2018,2018-06-23,Group Stage,BEL,Belgium,343,TUN,Tunisia,433,5,2,W
+2018,2018-06-23,Group Stage,TUN,Tunisia,433,BEL,Belgium,343,2,5,L
+2018,2018-06-16,Group Stage,PER,Peru,4231,DEN,Denmark,4231,0,1,L
+2018,2018-06-16,Group Stage,DEN,Denmark,4231,PER,Peru,4231,1,0,W
+2018,2018-06-25,Group Stage,ESP,Spain,433,MAR,Morocco,4141,2,2,D
+2018,2018-06-25,Group Stage,MAR,Morocco,4141,ESP,Spain,433,2,2,D
+2018,2018-06-17,Group Stage,BRA,Brazil,4321,SUI,Switzerland,4231,1,1,D
+2018,2018-06-17,Group Stage,SUI,Switzerland,4231,BRA,Brazil,4321,1,1,D
+2018,2018-06-26,Group Stage,NGA,Nigeria,352,ARG,Argentina,442,1,2,L
+2018,2018-06-26,Group Stage,ARG,Argentina,442,NGA,Nigeria,352,2,1,W
+2018,2018-06-30,Round of 16,URU,Uruguay,442,POR,Portugal,442,2,1,W
+2018,2018-06-30,Round of 16,POR,Portugal,442,URU,Uruguay,442,1,2,L
+2018,2018-06-15,Group Stage,MAR,Morocco,4231,IRN,Iran,4141,0,1,L
+2018,2018-06-15,Group Stage,IRN,Iran,4141,MAR,Morocco,4231,1,0,W
+2018,2018-06-14,Group Stage,RUS,Russia,451,KSA,Saudi Arabia,4141,5,0,W
+2018,2018-06-14,Group Stage,KSA,Saudi Arabia,4141,RUS,Russia,451,0,5,L
+2018,2018-06-27,Group Stage,MEX,Mexico,4231,SWE,Sweden,442,0,3,L
+2018,2018-06-27,Group Stage,SWE,Sweden,442,MEX,Mexico,4231,3,0,W
+2018,2018-07-07,Quarter-finals,SWE,Sweden,442,ENG,England,352,0,2,L
+2018,2018-07-07,Quarter-finals,ENG,England,352,SWE,Sweden,442,2,0,W
+2018,2018-06-27,Group Stage,KOR,South Korea,442,GER,Germany,4231,2,0,W
+2018,2018-06-27,Group Stage,GER,Germany,4231,KOR,South Korea,442,0,2,L
+2018,2018-06-19,Group Stage,COL,Colombia,4231,JPN,Japan,4231,1,2,L
+2018,2018-06-19,Group Stage,JPN,Japan,4231,COL,Colombia,4231,2,1,W
+2018,2018-07-10,Semi-finals,FRA,France,4231,BEL,Belgium,433,1,0,W
+2018,2018-07-10,Semi-finals,BEL,Belgium,433,FRA,France,4231,0,1,L
+2018,2018-07-14,3rd Place Final,BEL,Belgium,343,ENG,England,352,2,0,W
+2018,2018-07-14,3rd Place Final,ENG,England,352,BEL,Belgium,343,0,2,L
+2018,2018-07-07,Quarter-finals,RUS,Russia,4231,CRO,Croatia,4231,2,2,D
+2018,2018-07-07,Quarter-finals,CRO,Croatia,4231,RUS,Russia,4231,2,2,D
+2018,2018-06-26,Group Stage,DEN,Denmark,4141,FRA,France,4231,0,0,D
+2018,2018-06-26,Group Stage,FRA,France,4231,DEN,Denmark,4141,0,0,D
+2018,2018-06-24,Group Stage,JPN,Japan,4231,SEN,Senegal,4141,2,2,D
+2018,2018-06-24,Group Stage,SEN,Senegal,4141,JPN,Japan,4231,2,2,D
+2018,2018-06-25,Group Stage,KSA,Saudi Arabia,4141,EGY,Egypt,4231,2,1,W
+2018,2018-06-25,Group Stage,EGY,Egypt,4231,KSA,Saudi Arabia,4141,1,2,L

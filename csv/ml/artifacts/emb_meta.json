@@ -1,0 +1,5 @@
+{
+  "emb_ensemble_w": 0.65,
+  "emb_test_logloss": 0.7610766887664795,
+  "ensemble_test_logloss": 0.7568011697422462
+}

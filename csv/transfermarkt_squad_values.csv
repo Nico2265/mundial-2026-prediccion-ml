@@ -1,0 +1,49 @@
+team_id,team_name,tm_verein_id,tm_slug,squad_size,avg_age,total_market_value_eur_m,value_log,n_player_values
+ALG,Algeria,3614,algerien,26,26.9,256.9,19.3642,26
+ARG,Argentina,3437,argentinien,26,29.2,807.5,20.5095,26
+AUS,Australia,3433,australien,26,27.4,77.45,18.1651,26
+AUT,Austria,3383,osterreich,26,28.7,245.2,19.3176,26
+BEL,Belgium,3382,belgien,26,27.7,547.5,20.1209,26
+BIH,Bosnia and Herzegovina,3446,bosnien-herzegowina,26,26.5,146.4,18.8019,26
+BRA,Brazil,3439,brasilien,26,29.4,928.2,20.6488,26
+CAN,Canada,3510,kanada,26,27.0,198.65,19.1071,26
+CIV,Ivory Coast,3591,elfenbeinkuste,26,25.9,522.1,20.0734,26
+COD,Congo-Kinshasa,3854,demokratische-republik-kongo,26,29.1,143.9,18.7846,26
+COL,Colombia,3816,kolumbien,26,30.1,302.35,19.5271,26
+CPV,Cape Verde,4311,kap-verde,26,29.7,54.5,17.8137,26
+CRO,Croatia,3556,kroatien,26,28.4,370.0,19.729,34
+CUW,Curaçao,32364,curacao,26,28.1,25.77,17.0647,26
+CZE,Czechia,3445,tschechien,26,27.7,188.18,19.0529,26
+ECU,Ecuador,5750,ecuador,26,26.1,368.7,19.7255,26
+EGY,Egypt,3672,agypten,26,29.1,175.95,18.9857,59
+ENG,England,3299,england,26,27.3,1877.5,21.3532,39
+ESP,Spain,3375,spanien,26,26.8,1222.8,20.9244,26
+FRA,France,3377,frankreich,26,27.1,1523.0,21.1439,26
+GER,Germany,3262,deutschland,26,28.1,947.0,20.6688,26
+GHA,Ghana,3441,ghana,26,27.0,234.35,19.2723,26
+HAI,Haiti,14161,haiti,26,27.6,55.9,17.8391,26
+IRN,Iran,3582,iran,26,30.4,32.05,17.2828,26
+IRQ,Iraq,3560,irak,26,27.0,21.2,16.8695,26
+JOR,Jordan,15737,jordanien,26,28.5,20.3,16.8261,26
+JPN,Japan,3435,japan,26,27.5,270.85,19.4171,26
+KOR,South Korea,3589,sudkorea,26,28.1,139.05,18.7503,26
+KSA,Saudi Arabia,3807,saudi-arabien,26,28.6,40.67,17.521,26
+MAR,Morocco,3575,marokko,26,26.6,447.7,19.9196,26
+MEX,Mexico,6303,mexiko,26,28.0,191.85,19.0722,26
+NED,Netherlands,3379,niederlande,26,27.8,754.2,20.4412,26
+NOR,Norway,3440,norwegen,26,26.9,589.9,20.1955,26
+NZL,New Zealand,9171,neuseeland,26,28.3,34.3,17.3507,26
+PAN,Panama,3577,panama,26,30.5,34.55,17.3579,26
+PAR,Paraguay,3581,paraguay,26,29.1,153.65,18.8502,26
+POR,Portugal,3300,portugal,26,28.1,1005.5,20.7288,26
+QAT,Qatar,14162,katar,26,29.5,19.93,16.8077,26
+RSA,South Africa,3806,sudafrika,26,26.9,49.25,17.7124,26
+SCO,Scotland,3380,schottland,26,29.3,170.25,18.9528,26
+SEN,Senegal,3499,senegal,26,27.1,478.1,19.9853,26
+SUI,Switzerland,3384,schweiz,26,28.4,332.5,19.6222,26
+SWE,Sweden,3557,schweden,26,27.6,406.07,19.822,26
+TUN,Tunisia,3670,tunesien,26,26.7,69.95,18.0633,26
+TUR,Turkey,3381,turkei,26,27.7,473.7,19.9761,26
+URU,Uruguay,3449,uruguay,26,28.8,359.3,19.6997,26
+USA,United States,3505,vereinigte-staaten,26,27.0,385.65,19.7704,26
+UZB,Uzbekistan,3563,usbekistan,26,28.3,85.12,18.2596,26

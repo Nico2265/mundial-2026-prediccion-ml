@@ -1,0 +1,305 @@
+elo_code,team_name,team_id,confederation,id_source
+DN,Aden,DN,,elo_only
+AF,Afghanistan,AFG,AFC,fifa
+AL,Albania,ALB,UEFA,fifa
+DZ,Algeria,ALG,CAF,fifa
+AD,Andorra,AND,UEFA,fifa
+AO,Angola,ANG,CAF,fifa
+AI,Anguilla,AIA,CONCACAF,fifa
+AG,Antigua and Barbuda,ATG,CONCACAF,fifa
+AR,Argentina,ARG,CONMEBOL,fifa
+AM,Armenia,ARM,UEFA,fifa
+AW,Aruba,ARU,CONCACAF,fifa
+AU,Australia,AUS,AFC,fifa
+AT,Austria,AUT,UEFA,fifa
+AH,Austria-Hungary,AH,,elo_only
+AZ,Azerbaijan,AZE,UEFA,fifa
+BS,Bahamas,BAH,CONCACAF,fifa
+BH,Bahrain,BHR,AFC,fifa
+BD,Bangladesh,BAN,AFC,fifa
+BB,Barbados,BRB,CONCACAF,fifa
+UT,Basutoland,UT,,elo_only
+BY,Belarus,BLR,UEFA,fifa
+BC,Belgian Congo,BC,,elo_only
+BE,Belgium,BEL,UEFA,fifa
+BZ,Belize,BLZ,CONCACAF,fifa
+OR,Belorussia,OR,,elo_only
+BJ,Benin,BEN,CAF,fifa
+BM,Bermuda,BER,CONCACAF,fifa
+BT,Bhutan,BHU,AFC,fifa
+HA,Bohemia,HA,,elo_only
+EM,Bohemia and Moravia,EM,,elo_only
+BO,Bolivia,BOL,CONMEBOL,fifa
+BQ,Bonaire,BQ,,elo_only
+BA,Bosnia and Herzegovina,BIH,UEFA,fifa
+BW,Botswana,BOT,CAF,fifa
+VG,British Virgin Islands,VGB,CONCACAF,fifa
+BX,British Honduras,BX,,elo_only
+RI,British India,RI,,elo_only
+RG,British Guiana,RG,,elo_only
+BR,Brazil,BRA,CONMEBOL,fifa
+BN,Brunei,BRU,AFC,fifa
+BG,Bulgaria,BUL,UEFA,fifa
+BF,Burkina Faso,BFA,CAF,fifa
+BU,Burma,BU,,elo_only
+BI,Burundi,BDI,CAF,fifa
+KH,Cambodia,CAM,AFC,fifa
+CM,Cameroon,CMR,CAF,fifa
+CA,Canada,CAN,CONCACAF,fifa
+CV,Cape Verde,CPV,CAF,fifa
+KY,Cayman Islands,CAY,CONCACAF,fifa
+CF,Central African Republic,CTA,CAF,fifa
+CE,Ceylon,CE,,elo_only
+TD,Chad,CHA,CAF,fifa
+HG,Chagos Islands,HG,,elo_only
+CL,Chile,CHI,CONMEBOL,fifa
+CN,China,CHN,AFC,fifa
+DS,Commonwealth of Independent States,DS,,elo_only
+CX,Christmas Island,CX,,elo_only
+CC,Cocos Islands,CC,,elo_only
+CO,Colombia,COL,CONMEBOL,fifa
+KM,Comoros,COM,CAF,fifa
+CG,Congo,CGO,CAF,fifa
+CB,Congo-Brazzaville,CGO,CAF,fifa
+CJ,Congo-Leopoldville,CJ,,elo_only
+CQ,Congo-Kinshasa,COD,CAF,fifa
+CK,Cook Islands,COK,OFC,fifa
+CR,Costa Rica,CRC,CONCACAF,fifa
+HR,Croatia,CRO,UEFA,fifa
+CU,Cuba,CUB,CONCACAF,fifa
+CW,CuraÃ§ao,CUW,CONCACAF,fifa
+CY,Cyprus,CYP,UEFA,fifa
+CZ,Czechia,CZE,UEFA,fifa
+CS,Czechoslovakia,TCH,UEFA,fifa
+DH,Dahomey,DH,,elo_only
+DK,Denmark,DEN,UEFA,fifa
+DJ,Djibouti,DJI,CAF,fifa
+DM,Dominica,DMA,CONCACAF,fifa
+DO,Dominican Republic,DOM,CONCACAF,fifa
+CD,DR Congo,COD,CAF,fifa
+DI,Dutch East Indies,DI,,elo_only
+DD,East Germany,DD,,elo_only
+EP,East Pakistan,EP,,elo_only
+TL,East Timor,TLS,AFC,fifa
+AS,Eastern Samoa,ASA,OFC,fifa
+EC,Ecuador,ECU,CONMEBOL,fifa
+EG,Egypt,EGY,CAF,fifa
+SV,El Salvador,SLV,CONCACAF,fifa
+EN,England,ENG,UEFA,fifa
+GQ,Equatorial Guinea,EQG,CAF,fifa
+ER,Eritrea,ERI,CAF,fifa
+EE,Estonia,EST,UEFA,fifa
+ET,Ethiopia,ETH,CAF,fifa
+FK,Falkland Islands,FK,,elo_only
+FO,Faroe Islands,FRO,UEFA,fifa
+FJ,Fiji,FIJ,OFC,fifa
+FI,Finland,FIN,UEFA,fifa
+FR,France,FRA,UEFA,fifa
+FC,French Congo,FC,,elo_only
+FS,French Somaliland,FS,,elo_only
+FN,French Sudan,FN,,elo_only
+FT,French Togoland,FT,,elo_only
+GF,French Guiana,GF,,elo_only
+FM,FS Micronesia,FM,,elo_only
+GA,Gabon,GAB,CAF,fifa
+GM,Gambia,GAM,CAF,fifa
+GE,Georgia,GEO,UEFA,fifa
+DE,Germany,GER,UEFA,fifa
+GH,Ghana,GHA,CAF,fifa
+GI,Gibraltar,GIB,UEFA,fifa
+GC,Gold Coast,GC,,elo_only
+GB,Great Britain,GB,,elo_only
+GR,Greece,GRE,UEFA,fifa
+GL,Greenland,GL,,elo_only
+GD,Grenada,GRN,CONCACAF,fifa
+GP,Guadeloupe,GP,,elo_only
+GU,Guam,GUM,AFC,fifa
+GT,Guatemala,GUA,CONCACAF,fifa
+GN,Guinea,GUI,CAF,fifa
+GW,Guinea-Bissau,GNB,CAF,fifa
+GY,Guyana,GUY,CONCACAF,fifa
+HT,Haiti,HAI,CONCACAF,fifa
+HN,Honduras,HON,CONCACAF,fifa
+HK,Hong Kong,HKG,AFC,fifa
+HU,Hungary,HUN,UEFA,fifa
+IS,Iceland,ISL,UEFA,fifa
+IN,India,IND,AFC,fifa
+ID,Indonesia,IDN,AFC,fifa
+IR,Iran,IRN,AFC,fifa
+IQ,Iraq,IRQ,AFC,fifa
+IE,Ireland,IRL,UEFA,fifa
+IL,Israel,ISR,UEFA,fifa
+IT,Italy,ITA,UEFA,fifa
+CI,Ivory Coast,CIV,CAF,fifa
+JM,Jamaica,JAM,CONCACAF,fifa
+JP,Japan,JPN,AFC,fifa
+JO,Jordan,JOR,AFC,fifa
+KZ,Kazakhstan,KAZ,UEFA,fifa
+KE,Kenya,KEN,CAF,fifa
+KU,Khmer Republic,KU,,elo_only
+KI,Kiribati,KI,,elo_only
+KA,Korea,PRK,AFC,fifa
+KO,Kosovo,KOS,UEFA,fifa
+KD,Kurdistan,KD,,elo_only
+KW,Kuwait,KUW,AFC,fifa
+KG,Kyrgyzstan,KGZ,AFC,fifa
+LA,Laos,LAO,AFC,fifa
+LV,Latvia,LVA,UEFA,fifa
+LB,Lebanon,LBN,AFC,fifa
+LS,Lesotho,LES,CAF,fifa
+LR,Liberia,LBR,CAF,fifa
+LY,Libya,LBY,CAF,fifa
+LI,Liechtenstein,LIE,UEFA,fifa
+LT,Lithuania,LTU,UEFA,fifa
+LU,Luxembourg,LUX,UEFA,fifa
+MO,Macao,MAC,AFC,fifa
+MK,Macedonia,MKD,UEFA,fifa
+MG,Madagascar,MAD,CAF,fifa
+MW,Malawi,MWI,CAF,fifa
+AY,Malaya,AY,,elo_only
+MY,Malaysia,MAS,AFC,fifa
+MV,Maldives,MDV,AFC,fifa
+ML,Mali,MLI,CAF,fifa
+MI,Mali Federation,MI,,elo_only
+MT,Malta,MLT,UEFA,fifa
+MH,Marshall Islands,MH,,elo_only
+MQ,Martinique,MQ,,elo_only
+MR,Mauritania,MTN,CAF,fifa
+MU,Mauritius,MRI,CAF,fifa
+YT,Mayotte,YT,,elo_only
+MX,Mexico,MEX,CONCACAF,fifa
+OD,Moldavia,OD,,elo_only
+MD,Moldova,MDA,UEFA,fifa
+MC,Monaco,MC,,elo_only
+MN,Mongolia,MNG,AFC,fifa
+ME,Montenegro,MNE,UEFA,fifa
+MS,Montserrat,MSR,CONCACAF,fifa
+MA,Morocco,MAR,CAF,fifa
+MZ,Mozambique,MOZ,CAF,fifa
+MM,Myanmar,MYA,AFC,fifa
+,Namibia,NAM,CAF,fifa
+NP,Nepal,NEP,AFC,fifa
+NL,Netherlands,NED,UEFA,fifa
+NC,New Caledonia,NCL,OFC,fifa
+NH,New Hebrides,NH,,elo_only
+NZ,New Zealand,NZL,OFC,fifa
+NI,Nicaragua,NCA,CONCACAF,fifa
+NE,Niger,NIG,CAF,fifa
+NG,Nigeria,NGA,CAF,fifa
+NU,Niue,NU,,elo_only
+KP,North Korea,PRK,AFC,fifa
+NM,North Macedonia,MKD,UEFA,fifa
+NV,North Vietnam,NV,,elo_only
+NY,North Yemen,NY,,elo_only
+NS,Northern Cyprus,NS,,elo_only
+ND,Northern Rhodesia,ND,,elo_only
+NO,Norway,NOR,UEFA,fifa
+AN,Netherlands Antilles,ANT,CONCACAF,fifa
+EI,Northern Ireland,NIR,UEFA,fifa
+NN,Nyasaland,NN,,elo_only
+MP,Northern Mariana Islands,MP,,elo_only
+OM,Oman,OMA,AFC,fifa
+PK,Pakistan,PAK,AFC,fifa
+PW,Palau,PW,,elo_only
+PS,Palestine,PLE,AFC,fifa
+PA,Panama,PAN,CONCACAF,fifa
+PG,Papua New Guinea,PNG,OFC,fifa
+PY,Paraguay,PAR,CONMEBOL,fifa
+PE,Peru,PER,CONMEBOL,fifa
+PH,Philippines,PHI,AFC,fifa
+PL,Poland,POL,UEFA,fifa
+PT,Portugal,POR,UEFA,fifa
+PU,Portuguese Guinea,PU,,elo_only
+PR,Puerto Rico,PUR,CONCACAF,fifa
+QA,Qatar,QAT,AFC,fifa
+RE,Reunion,RE,,elo_only
+RH,Rhodesia,RH,,elo_only
+RB,Ruanda-Urundi,RB,,elo_only
+RO,Romania,ROU,UEFA,fifa
+RU,Russia,RUS,UEFA,fifa
+RW,Rwanda,RWA,CAF,fifa
+SP,Saar,SP,,elo_only
+AB,Saba,AB,,elo_only
+WS,Samoa,SAM,OFC,fifa
+SM,San Marino,SMR,UEFA,fifa
+ST,Sao Tome and Principe,STP,CAF,fifa
+SA,Saudi Arabia,KSA,AFC,fifa
+SQ,Scotland,SCO,UEFA,fifa
+SN,Senegal,SEN,CAF,fifa
+RS,Serbia,SRB,UEFA,fifa
+RM,Serbia and Montenegro,SCG,UEFA,fifa
+SC,Seychelles,SEY,CAF,fifa
+SL,Sierra Leone,SLE,CAF,fifa
+SG,Singapore,SGP,AFC,fifa
+SK,Slovakia,SVK,UEFA,fifa
+SI,Slovenia,SVN,UEFA,fifa
+SB,Solomon Islands,SOL,OFC,fifa
+SO,Somalia,SOM,CAF,fifa
+JS,Somaliland,JS,,elo_only
+ZA,South Africa,RSA,CAF,fifa
+KR,South Korea,KOR,AFC,fifa
+SS,South Sudan,SSD,CAF,fifa
+RV,South Vietnam,RV,,elo_only
+DY,South Yemen,DY,,elo_only
+ZD,Southern Rhodesia,ZD,,elo_only
+ES,Spain,ESP,UEFA,fifa
+LK,Sri Lanka,SRI,AFC,fifa
+BL,Saint Barthelemy,BL,,elo_only
+EU,Sint Eustatius,EU,,elo_only
+KT,Saint Kitts,KT,,elo_only
+KN,Saint Kitts and Nevis,SKN,CONCACAF,fifa
+LC,Saint Lucia,LCA,CONCACAF,fifa
+SX,Sint Maarten,SX,,elo_only
+MF,Saint Martin,MF,,elo_only
+PM,Saint Pierre and Miquelon,PM,,elo_only
+VC,Saint Vincent and the Grenadines,VIN,CONCACAF,fifa
+SD,Sudan,SDN,CAF,fifa
+UM,Surinam,UM,,elo_only
+SR,Suriname,SUR,CONCACAF,fifa
+SW,Eswatini,SWZ,CAF,fifa
+SZ,Swaziland,SWZ,CAF,fifa
+SE,Sweden,SWE,UEFA,fifa
+CH,Switzerland,SUI,UEFA,fifa
+SY,Syria,SYR,AFC,fifa
+TI,Tahiti,TAH,OFC,fifa
+TW,Taiwan,TPE,AFC,fifa
+TJ,Tajikistan,TJK,AFC,fifa
+TY,Tanganyika,TY,,elo_only
+TZ,Tanzania,TAN,CAF,fifa
+TH,Thailand,THA,AFC,fifa
+TE,Tibet,TE,,elo_only
+TG,Togo,TOG,CAF,fifa
+TO,Tonga,TGA,OFC,fifa
+TT,Trinidad and Tobago,TRI,CONCACAF,fifa
+TN,Tunisia,TUN,CAF,fifa
+TR,Turkey,TUR,UEFA,fifa
+TM,Turkmenistan,TKM,AFC,fifa
+TC,Turks and Caicos Islands,TCA,CONCACAF,fifa
+TV,Tuvalu,TV,,elo_only
+AE,United Arab Emirates,UAE,AFC,fifa
+UH,Ubangi-Shari,UH,,elo_only
+UG,Uganda,UGA,CAF,fifa
+UA,Ukraine,UKR,UEFA,fifa
+RR,United Arab Republic,RR,,elo_only
+UK,United Kingdom,UK,,elo_only
+UV,Upper Volta,UV,,elo_only
+UY,Uruguay,URU,CONMEBOL,fifa
+VI,US Virgin Islands,VIR,CONCACAF,fifa
+US,United States,USA,CONCACAF,fifa
+SU,Soviet Union,SU,,elo_only
+UZ,Uzbekistan,UZB,AFC,fifa
+VU,Vanuatu,VAN,OFC,fifa
+VA,Vatican,VA,,elo_only
+VE,Venezuela,VEN,CONMEBOL,fifa
+VN,Vietnam,VIE,AFC,fifa
+WA,Wales,WAL,UEFA,fifa
+WF,Wallis and Futuna,WF,,elo_only
+WG,West Germany,WG,,elo_only
+EH,Western Sahara,EH,,elo_only
+WM,Western Samoa,SAM,OFC,fifa
+YE,Yemen,YEM,AFC,fifa
+YU,Yugoslavia,YUG,UEFA,fifa
+ZR,Zaire,ZAI,CAF,fifa
+ZM,Zambia,ZAM,CAF,fifa
+ZN,Zanzibar,ZN,,elo_only
+ZW,Zimbabwe,ZIM,CAF,fifa

@@ -1,0 +1,495 @@
+team_id,nationality_name,short_name,long_name,player_positions,nation_position,overall,potential,age,club_name,value_eur,international_reputation
+ARG,Argentina,L. Messi,Lionel Andrés Messi Cuccittini,"CF, CAM",RW,90,90,36,Inter Miami,41000000.0,5
+ARG,Argentina,L. Martínez,Lautaro Javier Martínez,ST,SUB,87,90,25,Inter,107000000.0,3
+ARG,Argentina,P. Dybala,Paulo Bruno Exequiel Dybala,"CF, CAM",SUB,86,86,29,Roma,68000000.0,3
+ARG,Argentina,E. Martínez,Damián Emiliano Martínez,GK,GK,85,85,30,Aston Villa,36000000.0,3
+ARG,Argentina,M. Acuña,Marcos Javier Acuña,"LB, LM",LB,85,85,31,Sevilla,39000000.0,3
+ARG,Argentina,L. Martínez,Lisandro Martínez,CB,SUB,84,87,25,Manchester United,49500000.0,2
+ARG,Argentina,R. De Paul,Rodrigo Javier De Paul,CM,RCM,84,84,29,Atlético Madrid,41000000.0,3
+ARG,Argentina,E. Fernández,Enzo Jeremías Fernández,"CM, CDM",CDM,83,89,22,Chelsea,58000000.0,3
+ARG,Argentina,G. Rodríguez,Guido Rodríguez,CDM,SUB,83,84,28,Real Betis,35000000.0,2
+ARG,Argentina,Á. Di María,Ángel Fabián Di María Hernández,"CF, RW, RM",LW,83,83,35,Benfica,15500000.0,4
+ARG,Argentina,C. Romero,Cristian Gabriel Romero,CB,RCB,82,86,25,Tottenham Hotspur,38000000.0,3
+ARG,Argentina,N. Molina,Nahuel Molina Lucero,"RB, RWB, RM",RB,82,86,25,Atlético Madrid,39500000.0,1
+ARG,Argentina,A. Mac Allister,Alexis Mac Allister,"CM, CAM, CDM",LCM,82,84,24,Liverpool,39500000.0,3
+ARG,Argentina,N. Otamendi,Nicolás Hernán Gonzalo Otamendi,CB,LCB,82,82,35,Benfica,8000000.0,3
+ARG,Argentina,N. González,Nicolás Iván González,"RW, LW",SUB,81,84,25,Fiorentina,34000000.0,2
+ARG,Argentina,G. Lo Celso,Giovani Lo Celso,"CAM, ST",SUB,81,82,27,Tottenham Hotspur,29500000.0,2
+ARG,Argentina,J. Álvarez,Julián Álvarez,"ST, CF, CAM",ST,80,86,23,Manchester City,33500000.0,2
+ARG,Argentina,J. Foyth,Juan Marcos Foyth,"RB, CB, CDM",SUB,80,85,25,Villarreal,29000000.0,1
+ARG,Argentina,E. Palacios,Exequiel Alejandro Palacios,"CM, CDM, CAM",SUB,80,84,24,Bayer 04 Leverkusen,30000000.0,2
+ARG,Argentina,N. Tagliafico,Nicolás Alejandro Tagliafico,LB,SUB,80,80,30,Olympique Lyonnais,18000000.0,3
+ARG,Argentina,T. Almada,Thiago Ezequiel Almada,"CAM, CM, CF",RES,79,87,22,Atlanta United,39500000.0,3
+ARG,Argentina,G. Montiel,Gonzalo Ariel Montiel,"RB, RWB",SUB,79,81,26,Nottingham Forest,20000000.0,1
+ARG,Argentina,J. Musso,Juan Agustín Musso,GK,SUB,79,80,29,Atalanta,13500000.0,1
+ARG,Argentina,L. Paredes,Leandro Daniel Paredes,"CM, CDM",SUB,77,77,29,Roma,10500000.0,3
+ARG,Argentina,F. Armani,Franco Armani,GK,RES,77,77,36,River Plate,1200000.0,1
+ARG,Argentina,G. Pezzella,Germán Alejandro Pezzella,CB,RES,76,76,32,Real Betis,4900000.0,1
+BEL,Belgium,K. De Bruyne,Kevin De Bruyne,"CM, CAM",CAM,91,91,32,Manchester City,103000000.0,5
+BEL,Belgium,T. Courtois,Thibaut Nicolas Marc Courtois,GK,GK,90,90,31,Real Madrid,63000000.0,5
+BEL,Belgium,R. Lukaku,Romelu Lukaku Menama,ST,ST,84,84,30,Roma,41500000.0,4
+BEL,Belgium,K. Casteels,Koen Casteels,GK,SUB,84,84,31,VfL Wolfsburg,22500000.0,3
+BEL,Belgium,Y. Carrasco,Yannick Ferreira Carrasco,"LW, LWB",LM,84,84,29,Al Shabab,41500000.0,3
+BEL,Belgium,L. Openda,Ikoma Loïs Openda,ST,SUB,82,86,23,RB Leipzig,44000000.0,2
+BEL,Belgium,Y. Tielemans,Youri Tielemans,"CM, CDM",LDM,82,84,26,Aston Villa,37500000.0,2
+BEL,Belgium,L. Trossard,Leandro Trossard,"CF, LW",SUB,81,81,28,Arsenal,26500000.0,2
+BEL,Belgium,J. Vertonghen,Jan Bert Lieve Vertonghen,CB,LCB,79,79,36,Anderlecht,3100000.0,3
+BEL,Belgium,M. Sels,Matz Willy Els Sels,GK,SUB,79,79,31,Strasbourg,9500000.0,2
+BEL,Belgium,A. Saelemaekers,Alexis Jesse Saelemaekers,"RM, RW",SUB,78,82,24,Bologna,20000000.0,1
+BEL,Belgium,D. Lukébakio,Dodi Lukébakio,"RM, ST",RM,78,79,25,Sevilla,17000000.0,2
+BEL,Belgium,J. Doku,Jérémy Doku,"RM, RW",SUB,77,85,21,Manchester City,23500000.0,3
+BEL,Belgium,A. Theate,Arthur Nicolas Theate,CB,LB,77,81,23,Rennes,13500000.0,1
+BEL,Belgium,T. Castagne,Timothy Castagne,"RB, LB, RW",RB,77,78,27,Fulham,11000000.0,1
+BEL,Belgium,C. De Ketelaere,Charles De Ketelaere,"CAM, ST",SUB,76,83,22,Atalanta,15000000.0,1
+BEL,Belgium,A. Onana,Amadou Zeund Georges Ba Mvom Onana,"CDM, CM",RDM,76,83,21,Everton,14500000.0,1
+BEL,Belgium,S. Bornauw,Sebastiaan Bornauw,CB,SUB,76,81,24,VfL Wolfsburg,10000000.0,2
+BEL,Belgium,O. Mangala,Orel Mangala,"CM, CDM",SUB,76,80,25,Nottingham Forest,10500000.0,2
+BEL,Belgium,W. Faes,Wout Felix Lina Faes,CB,RCB,76,79,25,Leicester City,9000000.0,1
+BEL,Belgium,T. Meunier,Thomas Meunier,"RB, RM",SUB,76,76,31,Borussia Dortmund,5500000.0,3
+BEL,Belgium,J. Bakayoko,Johan Bakayoko,RW,RES,75,86,20,PSV,12500000.0,1
+BEL,Belgium,D. Praet,Dennis Praet,"CAM, CF, CM",SUB,75,75,29,Leicester City,5500000.0,2
+BEL,Belgium,R. Lavia,Roméo Lavia,CDM,RES,73,86,19,Chelsea,7000000.0,1
+BEL,Belgium,T. Kaminski,Thomas Kaminski,GK,SUB,73,74,30,Luton Town,2300000.0,1
+BEL,Belgium,Z. Debast,Zeno Debast,CB,RES,71,83,19,Anderlecht,4200000.0,1
+CRO,Croatia,L. Modrić,Luka Modrić,CM,RCM,87,87,37,Real Madrid,25000000.0,4
+CRO,Croatia,M. Brozović,Marcelo Brozović,"CDM, CM",CDM,83,83,30,Al Nassr,30500000.0,3
+CRO,Croatia,J. Gvardiol,Joško Gvardiol,"CB, LB",LCB,82,88,21,Manchester City,44500000.0,3
+CRO,Croatia,D. Livaković,Dominik Livaković,GK,GK,82,84,28,Fenerbahçe,26000000.0,3
+CRO,Croatia,M. Kovačić,Mateo Kovačić,"CM, CDM",LCM,82,82,29,Manchester City,29500000.0,3
+CRO,Croatia,A. Kramarić,Andrej Kramarić,"CF, CM, CAM",ST,81,81,32,TSG Hoffenheim,21000000.0,3
+CRO,Croatia,M. Pašalić,Mario Pašalić,"CAM, CF, CM",RW,80,80,28,Atalanta,21000000.0,2
+CRO,Croatia,J. Šutalo,Josip Šutalo,CB,RCB,79,85,23,Ajax,25000000.0,1
+CRO,Croatia,L. Majer,Lovro Majer,CM,SUB,79,83,25,VfL Wolfsburg,24500000.0,2
+CRO,Croatia,I. Perišić,Ivan Perišić,"LW, LWB",LB,79,79,34,Tottenham Hotspur,8000000.0,3
+CRO,Croatia,N. Vlašić,Nikola Vlašić,"CF, LM, CAM",SUB,78,80,25,Torino,18000000.0,2
+CRO,Croatia,B. Sosa,Borna Sosa,LB,SUB,77,80,25,Ajax,13000000.0,2
+CRO,Croatia,M. Livaja,Marko Livaja,"CF, ST",RES,77,77,29,Hajduk Split,10500000.0,1
+CRO,Croatia,J. Juranović,Josip Juranović,"RWB, LWB",RB,77,77,27,FC Union Berlin,10000000.0,1
+CRO,Croatia,L. Ivanušec,Luka Ivanušec,"CAM, LW, CM",LW,76,81,24,Feyenoord,11500000.0,1
+CRO,Croatia,J. Stanišić,Josip Stanišić,"RB, CB",SUB,75,81,23,Bayer 04 Leverkusen,8500000.0,1
+CRO,Croatia,K. Jakić,Kristijan Jakić,"CDM, CM, CB",RES,75,77,26,Eintracht Frankfurt,6000000.0,1
+CRO,Croatia,D. Vida,Domagoj Vida,CB,SUB,75,75,34,AEK Athens,1800000.0,3
+CRO,Croatia,B. Petković,Bruno Petković,"ST, CAM",SUB,75,75,28,Dinamo Zagreb,6000000.0,1
+CRO,Croatia,M. Oršić,Mislav Oršić,"LW, LM, ST",RES,75,75,30,Trabzonspor,5500000.0,2
+CRO,Croatia,P. Musa,Petar Musa,ST,SUB,74,79,25,Benfica,6500000.0,1
+CRO,Croatia,M. Erlić,Martin Erlić,CB,SUB,74,77,25,Sassuolo,5000000.0,1
+CRO,Croatia,I. Ivušić,Ivica Ivušić,GK,SUB,73,76,28,,,1
+CRO,Croatia,B. Barišić,Borna Barišić,LB,SUB,73,73,30,Rangers,2600000.0,1
+CRO,Croatia,D. Beljo,Dion Drena Beljo,ST,SUB,72,81,21,FC Augsburg,5500000.0,1
+CRO,Croatia,N. Labrović,Nediljko Labrović,GK,SUB,72,79,23,,,1
+CZE,Czech Republic,T. Souček,Tomáš Souček,"CDM, CM",RCM,79,80,28,West Ham United,17000000.0,2
+CZE,Czech Republic,V. Coufal,Vladimír Coufal,RB,RM,78,78,30,West Ham United,12000000.0,2
+CZE,Czech Republic,A. Hložek,Adam Hložek,"ST, CAM",SUB,77,85,20,Bayer 04 Leverkusen,23500000.0,1
+CZE,Czech Republic,L. Krejčí,Ladislav Krejčí,"CB, CDM, CM",LCB,77,84,24,Sparta Praha,19500000.0,1
+CZE,Czech Republic,J. Pavlenka,Jiří Pavlenka,GK,GK,77,77,31,Werder Bremen,5500000.0,2
+CZE,Czech Republic,T. Holeš,Tomáš Holeš,"CB, CDM",RCB,77,77,30,Slavia Praha,8500000.0,1
+CZE,Czech Republic,A. Král,Alex Král,"CDM, CM",LCM,76,81,25,FC Union Berlin,10000000.0,2
+CZE,Czech Republic,V. Černý,Václav Černý,RW,RW,76,79,25,VfL Wolfsburg,10000000.0,1
+CZE,Czech Republic,J. Kuchta,Jan Kuchta,ST,ST,76,79,26,Sparta Praha,10000000.0,1
+CZE,Czech Republic,J. Staněk,Jindřich Staněk,GK,SUB,76,78,27,Viktoria Plzeň,7000000.0,1
+CZE,Czech Republic,P. Ševčík,Petr Ševčík,"CM, RM, CDM",RES,76,76,29,Slavia Praha,7500000.0,1
+CZE,Czech Republic,T. Čvančara,Tomáš Čvančara,"ST, RW",LW,75,80,22,Borussia Mönchengladbach,8500000.0,1
+CZE,Czech Republic,O. Lingr,Ondřej Lingr,"CAM, LW, RW",SUB,75,80,24,Feyenoord,8500000.0,1
+CZE,Czech Republic,M. Sadílek,Michal Sadílek,"CDM, CM, LB",SUB,74,79,24,FC Twente,6000000.0,1
+CZE,Czech Republic,L. Provod,Lukáš Provod,"LM, CM",LM,74,75,26,Slavia Praha,5000000.0,1
+CZE,Czech Republic,L. Sadílek,Lukáš Sadílek,"CM, CDM",SUB,74,75,27,Sparta Praha,4800000.0,1
+CZE,Czech Republic,J. Zelený,Jaroslav Zelený,"LWB, LM, CB",SUB,74,74,30,Sparta Praha,3600000.0,1
+CZE,Czech Republic,J. Brabec,Jakub Brabec,CB,CB,74,74,30,,,1
+CZE,Czech Republic,L. Masopust,Lukáš Masopust,"RM, RB, CB",SUB,74,74,30,Slavia Praha,4100000.0,1
+CZE,Czech Republic,V. Jurečka,Václav Jurečka,"ST, RW",SUB,74,74,29,Slavia Praha,4200000.0,1
+CZE,Czech Republic,D. Zima,David Zima,CB,SUB,73,80,22,Torino,5500000.0,1
+CZE,Czech Republic,D. Douděra,David Douděra,"RM, RB",RES,73,76,25,Slavia Praha,4000000.0,1
+CZE,Czech Republic,T. Koubek,Tomáš Koubek,GK,SUB,72,72,30,FC Augsburg,1600000.0,2
+CZE,Czech Republic,V. Jemelka,Václav Jemelka,"CB, LB",RES,72,72,28,Viktoria Plzeň,2000000.0,1
+CZE,Czech Republic,M. Chytil,Mojmír Chytil,ST,SUB,71,78,24,Slavia Praha,3800000.0,1
+CZE,Czech Republic,P. Stronati,Patrizio Stronati,CB,SUB,66,66,28,,,1
+ENG,England,H. Kane,Harry Kane,ST,ST,90,90,29,FC Bayern München,119500000.0,5
+ENG,England,J. Bellingham,Jude Victor William Bellingham,"CM, CAM",LCM,86,91,20,Real Madrid,100500000.0,3
+ENG,England,B. Saka,Bukayo Saka,"RW, RM",RW,86,90,21,Arsenal,99000000.0,2
+ENG,England,T. Alexander-Arnold,Trent Alexander-Arnold,RB,SUB,86,88,24,Liverpool,81000000.0,3
+ENG,England,P. Foden,Philip Foden,"LW, RW",SUB,85,90,23,Manchester City,81500000.0,3
+ENG,England,M. Rashford,Marcus Rashford,"LW, LM, ST",SUB,85,88,25,Manchester United,71500000.0,3
+ENG,England,D. Rice,Declan Rice,"CDM, CM",CDM,85,87,24,Arsenal,63000000.0,3
+ENG,England,J. Stones,John Stones,"CB, RB",RCB,85,86,29,Manchester City,49500000.0,2
+ENG,England,K. Trippier,Kieran Trippier,RB,SUB,85,85,32,Newcastle United,37500000.0,2
+ENG,England,J. Grealish,Jack Grealish,"LW, LM",LW,85,85,27,Manchester City,57500000.0,3
+ENG,England,A. Ramsdale,Aaron Ramsdale,GK,SUB,84,87,25,Arsenal,43000000.0,2
+ENG,England,R. James,Reece James,"RB, RWB",SUB,84,86,23,Chelsea,50500000.0,2
+ENG,England,J. Maddison,James Maddison,"CAM, RM, CM",RES,84,85,26,Tottenham Hotspur,49500000.0,2
+ENG,England,K. Walker,Kyle Walker,RB,RB,84,84,33,Manchester City,22000000.0,3
+ENG,England,N. Pope,Nick Pope,GK,RES,84,84,31,Newcastle United,22500000.0,2
+ENG,England,R. Sterling,Raheem Sterling,"LW, RW, ST",SUB,83,83,28,Chelsea,36500000.0,4
+ENG,England,L. Shaw,Luke Shaw,"LB, CB",LB,83,83,27,Manchester United,35000000.0,2
+ENG,England,J. Pickford,Jordan Pickford,GK,GK,82,84,29,Everton,25000000.0,3
+ENG,England,C. Wilson,Callum Wilson,ST,RES,82,82,31,Newcastle United,25500000.0,2
+ENG,England,B. Chilwell,Ben Chilwell,"LB, LWB",SUB,81,84,26,Chelsea,31000000.0,2
+ENG,England,M. Mount,Mason Mount,"CAM, RW, CM",SUB,81,84,24,Manchester United,35000000.0,3
+ENG,England,J. Henderson,Jordan Henderson,"CM, CDM",RCM,80,80,33,Al Ettifaq,13000000.0,3
+ENG,England,K. Phillips,Kalvin Phillips,"CDM, CM",SUB,79,82,27,Manchester City,20000000.0,2
+ENG,England,H. Maguire,Harry Maguire,CB,LCB,79,79,30,Manchester United,14500000.0,3
+ENG,England,M. Guéhi,Addji Keaninkin Marc-Israel Guéhi,CB,SUB,78,85,22,Crystal Palace,26500000.0,2
+ENG,England,C. Gallagher,Conor Gallagher,"CM, CDM",SUB,78,83,23,Chelsea,21000000.0,2
+ESP,Spain,Rodri,Rodrigo Hernández Cascante,"CDM, CM",RCM,89,90,27,Manchester City,105500000.0,4
+ESP,Spain,Pedri,Pedro González López,CM,LCM,86,92,20,FC Barcelona,105000000.0,3
+ESP,Spain,A. Laporte,Aymeric Laporte,CB,LCB,85,86,29,Al Nassr,49500000.0,3
+ESP,Spain,Mikel Merino,Mikel Merino Zazón,"CM, CAM, LM",CAM,84,85,27,Real Sociedad,48000000.0,2
+ESP,Spain,Gavi,Pablo Martín Páez Gavira,"CM, LW",LW,83,90,18,FC Barcelona,68500000.0,3
+ESP,Spain,Dani Olmo,Daniel Olmo Carvajal,"CAM, CF",SUB,83,87,25,RB Leipzig,50500000.0,3
+ESP,Spain,Unai Simón,Unai Simón Mendibil,GK,GK,83,86,26,Athletic Club,36500000.0,3
+ESP,Spain,Pau Torres,Pau Francisco Torres,CB,SUB,83,86,26,Aston Villa,42000000.0,3
+ESP,Spain,Nacho Fernández,José Ignacio Fernández Iglesias,"CB, LB, RB",SUB,83,83,33,Real Madrid,17500000.0,2
+ESP,Spain,Morata,Álvaro Borja Morata Martín,ST,ST,83,83,30,Atlético Madrid,35500000.0,3
+ESP,Spain,Marco Asensio,Marco Asensio Willemsen,RW,RW,83,83,27,Paris Saint Germain,38500000.0,3
+ESP,Spain,Ferran Torres,Ferran Torres García,"LW, RW, ST",SUB,82,88,23,FC Barcelona,48000000.0,3
+ESP,Spain,R. Le Normand,Robin Le Normand,CB,RCB,82,87,26,Real Sociedad,40000000.0,1
+ESP,Spain,David García,David García Zubiría,CB,SUB,82,83,29,Osasuna,28000000.0,2
+ESP,Spain,Joselu,José Luis Mato Sanmartín,ST,SUB,82,82,33,Real Madrid,19500000.0,3
+ESP,Spain,Carvajal,Daniel Carvajal Ramos,RB,SUB,82,82,31,Real Madrid,22000000.0,3
+ESP,Spain,Gayà,José Luís Gayà Peña,"LB, LWB",LB,82,82,28,Valencia,27500000.0,3
+ESP,Spain,Balde,Alejandro Balde Martínez,"LB, RB",SUB,81,89,19,FC Barcelona,53000000.0,2
+ESP,Spain,Kepa,Kepa Arrizabalaga Revuelta,GK,SUB,81,83,28,Real Madrid,22000000.0,2
+ESP,Spain,Fabián Ruiz,Fabián Ruiz Peña,"CM, CDM",SUB,81,81,27,Paris Saint Germain,27500000.0,2
+ESP,Spain,Zubimendi,Martín Zubimendi Ibáñez,"CDM, CM",SUB,80,85,24,Real Sociedad,29000000.0,1
+ESP,Spain,David Raya,David Raya Martin,GK,RES,80,82,27,Arsenal,19500000.0,1
+ESP,Spain,Nico Williams,Nicholas Williams Arthuer,"RM, LM",SUB,79,85,20,Athletic Club,27500000.0,2
+ESP,Spain,Azpilicueta,César Azpilicueta Tanco,"RB, CB",RB,79,79,33,Atlético Madrid,9000000.0,3
+ESP,Spain,Abel Ruiz,Abel Ruiz Ortega,ST,RES,76,84,23,Sporting Braga,17000000.0,1
+ESP,Spain,Álex Baena,Alejandro Baena Rodríguez,"CM, LM",RES,76,83,21,Villarreal,15000000.0,1
+FRA,France,K. Mbappé,Kylian Mbappé Lottin,"ST, LW",LW,91,94,24,Paris Saint Germain,181500000.0,5
+FRA,France,A. Griezmann,Antoine Griezmann,"ST, CF",CAM,88,88,32,Atlético Madrid,74000000.0,5
+FRA,France,M. Maignan,Mike Maignan,GK,GK,87,89,27,Milan,73000000.0,3
+FRA,France,C. Nkunku,Christopher Nkunku,"CF, CAM, ST",SUB,86,88,25,Chelsea,86500000.0,3
+FRA,France,O. Dembélé,Ousmane Dembélé,"RW, LW",SUB,86,87,26,Paris Saint Germain,80000000.0,3
+FRA,France,T. Hernández,Theo Bernard François Hernández,"LB, LM",LB,85,90,25,Milan,73500000.0,3
+FRA,France,J. Koundé,Jules Koundé,"CB, RB",RB,85,89,24,FC Barcelona,69500000.0,3
+FRA,France,K. Coman,Kingsley Junior Coman,"LM, RM",RW,85,85,27,FC Bayern München,57500000.0,4
+FRA,France,A. Tchouaméni,Aurélien Tchouaméni,"CDM, CM",RCM,84,89,23,Real Madrid,58500000.0,3
+FRA,France,M. Diaby,Moussa Diaby,"RM, LM",SUB,84,88,23,Aston Villa,60500000.0,3
+FRA,France,R. Kolo Muani,Randal Kolo Muani,"ST, RM",SUB,84,87,24,Paris Saint Germain,58500000.0,3
+FRA,France,A. Rabiot,Adrien Rabiot,"CM, LM",LCM,84,84,28,Juventus,42000000.0,2
+FRA,France,B. Pavard,Benjamin Pavard,"CB, RB",SUB,83,84,27,Inter,36500000.0,3
+FRA,France,E. Camavinga,Eduardo Celmi Camavinga,"CDM, CM, LB",SUB,82,89,20,Real Madrid,56500000.0,3
+FRA,France,D. Upamecano,Dayotchanculle Oswald Upamecano,CB,LCB,82,86,24,FC Bayern München,39500000.0,3
+FRA,France,O. Giroud,Olivier Giroud,ST,ST,82,82,36,Milan,10500000.0,3
+FRA,France,I. Konaté,Ibrahima Konaté,CB,RCB,81,87,24,Liverpool,37000000.0,2
+FRA,France,B. Samba,Brice Samba,GK,SUB,81,83,29,Lens,21500000.0,1
+FRA,France,B. Kamara,Boubacar Bernard Kamara,"CDM, CM",RES,80,85,23,Aston Villa,29000000.0,2
+FRA,France,Y. Fofana,Youssouf Fofana,"CDM, CM",SUB,80,84,24,Monaco,27500000.0,2
+FRA,France,J. Veretout,Jordan Veretout,"CM, CDM",SUB,80,80,30,Olympique de Marseille,20000000.0,2
+FRA,France,W. Fofana,Wesley Fofana,CB,SUB,79,86,22,Chelsea,33000000.0,1
+FRA,France,A. Disasi,Axel Arthur Disasi,CB,SUB,79,84,25,Chelsea,23000000.0,2
+FRA,France,J. Todibo,Jean-Clair Dimitri Roger Todibo,CB,RES,79,84,23,Nice,24000000.0,2
+FRA,France,M. Thuram,Marcus Lilian Thuram-Ulien,ST,SUB,79,82,25,Inter,23500000.0,2
+FRA,France,A. Areola,Alphonse Areola,GK,RES,78,79,30,West Ham United,10500000.0,2
+GER,Germany,M. ter Stegen,Marc-André ter Stegen,GK,GK,89,89,31,FC Barcelona,54500000.0,5
+GER,Germany,J. Kimmich,Joshua Walter Kimmich,"CDM, RB, CM",RB,88,89,28,FC Bayern München,88000000.0,4
+GER,Germany,J. Musiala,Jamal Musiala,"CAM, CM, LM",RES,86,93,20,FC Bayern München,134500000.0,3
+GER,Germany,İ. Gündoğan,İlkay Gündoğan,"CM, CDM",RDM,86,86,32,FC Barcelona,53500000.0,3
+GER,Germany,F. Wirtz,Florian Richard Wirtz,"CAM, CM",CAM,85,91,20,Bayer 04 Leverkusen,83500000.0,3
+GER,Germany,K. Trapp,Kevin Trapp,GK,SUB,85,85,32,Eintracht Frankfurt,26500000.0,3
+GER,Germany,A. Rüdiger,Antonio Rüdiger,CB,LCB,85,85,30,Real Madrid,44000000.0,3
+GER,Germany,L. Goretzka,Leon Christoph Goretzka,"CM, CDM",RES,85,85,28,FC Bayern München,54000000.0,4
+GER,Germany,N. Süle,Niklas Süle,"CB, RB",RCB,84,86,27,Borussia Dortmund,45000000.0,3
+GER,Germany,J. Brandt,Julian Brandt,"CAM, RM, CM",SUB,84,85,27,Borussia Dortmund,48500000.0,3
+GER,Germany,T. Müller,Thomas Müller,"CAM, CF, ST",ST,84,84,33,FC Bayern München,26500000.0,4
+GER,Germany,S. Gnabry,Serge David Gnabry,"RM, ST, LM",LM,84,84,27,FC Bayern München,45000000.0,3
+GER,Germany,L. Sané,Leroy Aziz Sané,"RM, LM",RM,84,84,27,FC Bayern München,45000000.0,3
+GER,Germany,N. Schlotterbeck,Nico Schlotterbeck,CB,SUB,83,88,23,Borussia Dortmund,49500000.0,3
+GER,Germany,E. Can,Emre Can,"CDM, CB",LDM,83,83,29,Borussia Dortmund,31000000.0,3
+GER,Germany,J. Hofmann,Jonas Hofmann,"CAM, RM, LM",SUB,83,83,30,Bayer 04 Leverkusen,35000000.0,3
+GER,Germany,K. Havertz,Kai Lukas Havertz,"CAM, RW, ST",SUB,82,87,24,Arsenal,46000000.0,3
+GER,Germany,J. Tah,Jonathan Tah,CB,SUB,81,82,27,Bayer 04 Leverkusen,26000000.0,2
+GER,Germany,K. Adeyemi,Karim-David Adeyemi,"LM, RM, ST",SUB,80,87,21,Borussia Dortmund,43000000.0,2
+GER,Germany,O. Baumann,Oliver Baumann,GK,SUB,80,80,33,TSG Hoffenheim,7000000.0,2
+GER,Germany,N. Füllkrug,Niclas Füllkrug,ST,RES,80,80,30,Borussia Dortmund,20500000.0,2
+GER,Germany,R. Gosens,Robin Everardus Gosens,"LWB, LM",SUB,79,79,28,FC Union Berlin,16000000.0,3
+GER,Germany,B. Henrichs,Benjamin Henrichs,"RB, RM, LB",LB,78,80,26,RB Leipzig,16000000.0,2
+GER,Germany,M. Thiaw,Malick Laye Thiaw,CB,SUB,77,85,21,Milan,22000000.0,1
+GER,Germany,F. Nmecha,Felix Kalu Nmecha,"CM, LM",SUB,77,84,22,Borussia Dortmund,21500000.0,1
+GER,Germany,K. Schade,Kevin Schade,"RW, ST, LW",SUB,72,82,21,Brentford,5500000.0,1
+GHA,Ghana,T. Partey,Thomas Partey,"CDM, CM",RDM,85,85,30,Arsenal,45000000.0,2
+GHA,Ghana,Iñaki Williams,Iñaki Williams Arthuer,"RM, ST",ST,81,81,29,Athletic Club,25500000.0,2
+GHA,Ghana,M. Kudus,Mohammed Kudus,"RW, CAM",CAM,79,86,22,West Ham United,35500000.0,3
+GHA,Ghana,J. Aidoo,Joseph Aidoo,CB,SUB,79,81,27,Celta de Vigo,18500000.0,1
+GHA,Ghana,S. Abdul Samed,Salis Abdul Samed,"CDM, CM",LDM,78,82,23,Lens,18500000.0,1
+GHA,Ghana,M. Salisu,Mohamed Salisu Abdul Karim,CB,SUB,76,81,24,Monaco,10000000.0,1
+GHA,Ghana,A. Djiku,Alexander Djiku,CB,LCB,76,77,28,Fenerbahçe,7000000.0,2
+GHA,Ghana,T. Lamptey,Tariq Lamptey,"RB, RWB",RB,75,80,22,Brighton & Hove Albion,8000000.0,1
+GHA,Ghana,J. Paintsil,Joseph Martin Paintsil,"RM, LM",SUB,75,78,25,Genk,7500000.0,1
+GHA,Ghana,K. Sulemana,Kamaldeen Sulemana,"LW, LM, ST",LM,74,82,21,Southampton,9500000.0,1
+GHA,Ghana,L. Zigi,Lawrence Ati Zigi,GK,GK,74,78,26,St. Gallen,4500000.0,1
+GHA,Ghana,J. Ayew,Jordan Pierre Ayew,"RW, LW",SUB,74,74,31,Crystal Palace,3500000.0,2
+GHA,Ghana,D. Amartey,Daniel Amartey,CB,RCB,74,74,28,Beşiktaş,3600000.0,1
+GHA,Ghana,A. Ayew,André Morgan Rami Ayew,"ST, RW, LW",RM,73,73,33,,,3
+GHA,Ghana,A. Seidu,Alidu Seidu,"CB, RB",RES,72,80,23,Clermont,4900000.0,1
+GHA,Ghana,O. Bukari,Osman Bukari,"RW, ST",SUB,72,74,24,,,1
+GHA,Ghana,D. Odoi,Denis Odoi,"RB, CDM, CB",SUB,72,72,35,Club Brugge,725000.0,1
+GHA,Ghana,K. Sowah,Kamal Sowah,"ST, CF, CAM",SUB,71,78,23,Standard Liège,3800000.0,1
+GHA,Ghana,M. Ashimeru,Majeed Ashimeru,"CM, CDM, CAM",SUB,71,75,25,Anderlecht,2600000.0,1
+GHA,Ghana,A. Semenyo,Antoine Semenyo,ST,SUB,70,78,23,AFC Bournemouth,3600000.0,1
+GHA,Ghana,G. Mensah,Gideon Mensah,"LB, LWB",LB,70,74,24,Auxerre,2100000.0,1
+GHA,Ghana,R. Königsdörffer,Ransford-Yeboah Königsdörffer,"RW, ST, CAM",SUB,69,78,21,Hamburger SV,3100000.0,1
+GHA,Ghana,A. Nurudeen,Abdul Manaf Nurudeen,GK,SUB,66,74,24,AS Eupen,1600000.0,1
+GHA,Ghana,P. Kpozo,Patrick Kpozo,LB,RES,66,69,25,,,1
+GHA,Ghana,E. Addo,Edmund Addo,CDM,RES,65,72,23,,,1
+GHA,Ghana,J. Wollacott,Joseph Luke Wollacott,GK,SUB,64,68,26,Hibernian,625000.0,1
+MAR,Morocco,Y. Bounou,Yassine Bounou,GK,GK,85,85,32,Al Hilal,26500000.0,3
+MAR,Morocco,A. Hakimi,Achraf Hakimi Mouh,"RB, RWB",RB,84,86,24,Paris Saint Germain,50500000.0,3
+MAR,Morocco,N. Mazraoui,Noussair Mazraoui,RB,LB,82,85,25,FC Bayern München,37000000.0,2
+MAR,Morocco,Y. En-Nesyri,Youssef En-Nesyri,ST,ST,82,83,26,Sevilla,36500000.0,3
+MAR,Morocco,S. Amrabat,Sofyan Amrabat,"CDM, CM",CDM,80,83,26,Manchester United,25000000.0,1
+MAR,Morocco,H. Ziyech,Hakim Ziyech,"RW, CAM",RW,80,80,30,Galatasaray,20500000.0,3
+MAR,Morocco,N. Aguerd,Nayef Aguerd,CB,RCB,79,81,27,West Ham United,18500000.0,2
+MAR,Morocco,R. Saïss,Romain Saïss,CB,LCB,78,78,33,Al Shabab,6500000.0,2
+MAR,Morocco,A. Hamdallah,Abderrazak Hamdallah,ST,RES,77,77,32,Al Ittihad,8500000.0,2
+MAR,Morocco,A. Ounahi,Azzedine Ounahi,CM,LCM,76,82,23,Olympique de Marseille,12000000.0,1
+MAR,Morocco,S. Boufal,Sofiane Boufal,"CF, LM, ST",LW,76,76,29,,,2
+MAR,Morocco,Z. Aboukhlal,Zakaria Aboukhlal,"RM, LM",SUB,75,81,23,Toulouse,9000000.0,1
+MAR,Morocco,S. Amallah,Selim Amallah,"CAM, CM, LM",SUB,75,78,26,Valencia,7500000.0,1
+MAR,Morocco,J. El Yamiq,Jawad El Yamiq,CB,SUB,75,75,31,Al Wahda,3800000.0,2
+MAR,Morocco,A. Zaroury,Anass Zaroury,"LM, ST",RES,74,83,22,Burnley,9500000.0,1
+MAR,Morocco,Munir,Munir Mohand Mohamedi,GK,SUB,74,74,34,Al Wahda,725000.0,1
+MAR,Morocco,A. Ezzalzouli,Abdessamad Ezzalzouli,"LM, RM",SUB,73,83,21,Real Betis,7000000.0,1
+MAR,Morocco,I. Chair,Ilias Chair,"CAM, LM",SUB,73,77,25,Queens Park Rangers,4200000.0,1
+MAR,Morocco,I. Louza,Imrân Louza,"CM, CDM",SUB,73,76,24,Watford,4100000.0,1
+MAR,Morocco,Y. Attiat-Allah,Yahia Attiyat allah,LB,SUB,73,73,28,,,1
+MAR,Morocco,W. Cheddira,Walid Cheddira,"ST, CF",SUB,72,77,25,Frosinone,3500000.0,1
+MAR,Morocco,Y. Jabrane,Yahya Jabrane,CDM,SUB,72,72,32,,,1
+MAR,Morocco,B. El Khannouss,Bilal El Khannouss,"CAM, CM",RCM,71,86,19,Genk,4400000.0,1
+MAR,Morocco,A. Tagnaouti,Ahmed Reda Tagnaouti,GK,SUB,71,75,27,,,1
+MAR,Morocco,A. Sabiri,Abdelhamid Sabiri,"CAM, CM, LM",SUB,70,73,26,Al Fayha,2100000.0,1
+MAR,Morocco,A. Dari,Achraf Dari,CB,RES,69,76,24,Brest,2600000.0,1
+MEX,Mexico,E. Álvarez,Edson Omar Álvarez Velázquez,"CDM, CB",RCB,81,84,25,West Ham United,31000000.0,3
+MEX,Mexico,G. Ochoa,Francisco Guillermo Ochoa Magaña,GK,GK,81,81,37,Salernitana,2900000.0,1
+MEX,Mexico,J. Corona,Jesús Manuel Corona Ruíz,"RW, LW",SUB,80,80,30,,,3
+MEX,Mexico,A. Vega,Ernesto Alexis Vega Rojas,"LW, ST, LM",LW,79,82,25,,,1
+MEX,Mexico,L. Chávez,Luis Gerardo Chávez Magallón,"CM, CDM",RES,79,80,27,,,1
+MEX,Mexico,H. Martín,Henry Josué Martín Mex,ST,RES,79,79,30,,,1
+MEX,Mexico,S. Giménez,Santiago Tomás Giménez,ST,ST,78,84,22,Feyenoord,23000000.0,2
+MEX,Mexico,H. Herrera,Héctor Miguel Herrera López,"CM, CDM",RCM,78,78,33,Houston Dynamo,8500000.0,3
+MEX,Mexico,C. Montes,César Jasib Montes Castro,CB,SUB,77,82,26,Almería,14000000.0,1
+MEX,Mexico,O. Pineda,Orbelín Pineda Alvarado,"CAM, LM, CM",LCM,77,78,27,AEK Athens,12000000.0,1
+MEX,Mexico,C. Rodríguez,Carlos Alberto Rodríguez Gómez,"CAM, CM",SUB,76,79,26,,,1
+MEX,Mexico,R. Jiménez,Raúl Alonso Jiménez Rodríguez,ST,SUB,76,76,32,Fulham,6000000.0,3
+MEX,Mexico,E. Sánchez,Erick Daniel Sánchez Ocegueda,"CM, CDM",SUB,75,79,23,,,1
+MEX,Mexico,K. Álvarez,Kevin Nahin Álvarez Campos,RB,SUB,75,79,24,,,1
+MEX,Mexico,R. Alvarado,Roberto Carlos Alvarado Hernández,"RM, LM",SUB,75,78,24,,,1
+MEX,Mexico,U. Antuna,Carlos Uriel Antuna Romero,"RM, LM, RW",RW,75,76,25,,,1
+MEX,Mexico,J. Gallardo,Jesús Daniel Gallardo Vasconcelos,"LB, LM, LW",LB,75,75,28,,,1
+MEX,Mexico,L. Romo,Luis Francisco Romo Barrón,"CM, CDM",CDM,75,75,28,,,1
+MEX,Mexico,J. Angulo,Jesús Alberto Angulo Uriarte,"CB, LB, LWB",SUB,74,80,25,,,1
+MEX,Mexico,C. Huerta,César Saúl Huerta Valera,"LW, LM",SUB,74,80,22,,,1
+MEX,Mexico,L. Malagón,Luis Ángel Malagón Velázquez,GK,SUB,73,78,26,,,1
+MEX,Mexico,G. Arteaga,Gerardo Daniel Arteaga Zamora,LB,SUB,73,78,24,Genk,4300000.0,1
+MEX,Mexico,O. Herrera,Jonathan Ozziel Herrera Morales,"LM, LW",RES,72,80,22,,,1
+MEX,Mexico,J. Rodríguez,José Antonio Rodríguez Romero,GK,SUB,72,72,30,,,1
+MEX,Mexico,J. Araujo,Julian Vincente Araujo,RB,RB,70,80,21,Las Palmas,3400000.0,1
+MEX,Mexico,J. Vásquez,Johan Felipe Vásquez Ibarra,"CB, LB",LCB,70,79,24,Genoa,3300000.0,1
+NED,Netherlands,V. van Dijk,Virgil van Dijk,CB,CB,89,89,31,Liverpool,70500000.0,4
+NED,Netherlands,F. de Jong,Frenkie de Jong,"CM, CDM",LCM,87,90,26,FC Barcelona,103500000.0,4
+NED,Netherlands,M. de Ligt,Matthijs de Ligt,CB,SUB,86,89,23,FC Bayern München,83000000.0,3
+NED,Netherlands,M. Depay,Memphis Depay,"CF, LW, ST",ST,84,84,29,Atlético Madrid,42000000.0,4
+NED,Netherlands,C. Gakpo,Cody Mathès Gakpo,"CF, LW",LF,83,88,24,Liverpool,55500000.0,2
+NED,Netherlands,S. Botman,Sven Botman,CB,RES,83,87,23,Newcastle United,47000000.0,2
+NED,Netherlands,D. Malen,Donyell Malen,"RM, ST",SUB,82,84,24,Borussia Dortmund,39500000.0,2
+NED,Netherlands,S. de Vrij,Stefan de Vrij,CB,SUB,82,82,31,Inter,21000000.0,3
+NED,Netherlands,M. Flekken,Mark Flekken,GK,GK,82,82,30,Brentford,20500000.0,1
+NED,Netherlands,N. Aké,Nathan Aké,"CB, LB",LCB,81,82,28,Manchester City,24500000.0,3
+NED,Netherlands,D. Dumfries,Denzel Justus Morris Dumfries,"RWB, RM",RM,81,82,27,Inter,27000000.0,3
+NED,Netherlands,S. Berghuis,Steven Berghuis,"CAM, CM, RW",SUB,81,81,31,Ajax,21500000.0,3
+NED,Netherlands,T. Koopmeiners,Teun Koopmeiners,"CM, CDM",SUB,80,83,25,Atalanta,27500000.0,2
+NED,Netherlands,M. de Roon,Marten Elco de Roon,"CDM, CM, CB",RCM,80,80,32,Atalanta,14000000.0,3
+NED,Netherlands,X. Simons,Xavi Quentin Shay Simons,"CAM, LW, RW",RF,79,89,20,RB Leipzig,38500000.0,2
+NED,Netherlands,J. Timber,Jurriën David Norman Timber,"CB, RB",RES,79,86,22,Arsenal,33000000.0,3
+NED,Netherlands,L. Geertruida,Lutsharel Geertruida,"RB, CB, CDM",RCB,79,85,22,Feyenoord,26500000.0,2
+NED,Netherlands,S. Bergwijn,Steven Charles Bergwijn,"LW, RW",SUB,79,82,25,Ajax,23000000.0,3
+NED,Netherlands,J. Bijlow,Justin Bijlow,GK,RES,78,83,25,Feyenoord,16500000.0,2
+NED,Netherlands,N. Lang,Noa Noëll Lang,LW,SUB,78,83,24,PSV,21000000.0,1
+NED,Netherlands,J. Veerman,Joey Veerman,"CM, CDM, CAM",SUB,78,83,24,PSV,21000000.0,2
+NED,Netherlands,T. Reijnders,Tijjani Reijnders,CM,SUB,78,82,24,Milan,20000000.0,1
+NED,Netherlands,D. Blind,Daley Blind,"CB, LB",LM,77,77,33,Girona,5000000.0,3
+NED,Netherlands,W. Weghorst,Wout Weghorst,ST,SUB,77,77,30,TSG Hoffenheim,10500000.0,2
+NED,Netherlands,M. Wieffer,Mats Wieffer,"CDM, CM",SUB,76,83,23,Feyenoord,14000000.0,1
+NED,Netherlands,A. Noppert,Andries Noppert,GK,SUB,76,77,29,SC Heerenveen,6000000.0,2
+NOR,Norway,E. Haaland,Erling Braut Haaland,ST,ST,91,94,22,Manchester City,185000000.0,5
+NOR,Norway,M. Ødegaard,Martin Ødegaard,"CAM, CM",RCM,87,90,24,Arsenal,109000000.0,4
+NOR,Norway,A. Sørloth,Alexander Sørloth,ST,RM,79,80,27,Villarreal,20500000.0,2
+NOR,Norway,F. Aursnes,Fredrik Aursnes,"CM, LM, RB",LCM,79,80,27,Benfica,20000000.0,2
+NOR,Norway,J. Ryerson,Julian Ryerson,"LB, RB",RB,77,79,25,Borussia Dortmund,12000000.0,2
+NOR,Norway,B. Meling,Birger Solberg Meling,LB,LB,76,76,28,København,7000000.0,2
+NOR,Norway,P. Berg,Patrick Berg,"CDM, CM",CDM,75,80,25,Bodø / Glimt,7500000.0,1
+NOR,Norway,K. Ajer,Kristoffer Vassbakk Ajer,"CB, RB",SUB,75,80,25,Brentford,7500000.0,1
+NOR,Norway,S. Berge,Sander Gard Bolin Berge,CM,SUB,75,79,25,Burnley,8000000.0,1
+NOR,Norway,A. Hanche-Olsen,Andreas Schjølberg Hanche-Olsen,CB,SUB,75,78,26,FSV Mainz 05,6500000.0,1
+NOR,Norway,J. King,Joshua Christian Kojo King,"ST, CF, LW",RES,75,75,31,Fenerbahçe,4800000.0,1
+NOR,Norway,M. Pedersen,Marcus Holmgren Pedersen,"RB, LB",SUB,74,80,23,Sassuolo,6000000.0,1
+NOR,Norway,M. Thorsby,Morten Thorsby,"CM, LM",RES,74,75,27,Genoa,4800000.0,2
+NOR,Norway,O. Sahraoui,Osame Sahraoui,LM,RES,73,83,22,SC Heerenveen,7000000.0,1
+NOR,Norway,L. Østigård,Leo Skiri Østigård,CB,LCB,73,82,23,Napoli,6500000.0,1
+NOR,Norway,J. Larsen,Jørgen Strand Larsen,ST,SUB,73,82,23,Celta de Vigo,7000000.0,1
+NOR,Norway,K. Thorstvedt,Kristian Thorstvedt,"CM, CAM",SUB,73,77,24,Sassuolo,4300000.0,1
+NOR,Norway,O. Solbakken,Ola Selvaag Solbakken,"RM, RW, LW",LM,73,76,24,,,1
+NOR,Norway,M. Elyounoussi,Mohamed Amine Elyounoussi,"LW, RW",SUB,73,73,28,København,3100000.0,1
+NOR,Norway,H. Vetlesen,Hugo Vetlesen,"CAM, CM",SUB,72,79,23,Club Brugge,4700000.0,1
+NOR,Norway,S. Gregersen,Stian Rode Gregersen,CB,SUB,72,74,28,Bordeaux,2400000.0,1
+NOR,Norway,S. Strandberg,Ken Remi Stefan Strandberg,CB,RCB,72,72,32,Vålerenga,1500000.0,1
+NOR,Norway,B. Finne,Bård Finne,"ST, RW",SUB,70,70,28,Brann,1600000.0,1
+NOR,Norway,Ø. Nyland,Ørjan Håskjold Nyland,GK,GK,69,69,32,Sevilla,700000.0,1
+NOR,Norway,E. Selvik,Egil Selvik,GK,SUB,67,72,25,Haugesund,1200000.0,1
+NOR,Norway,M. Dyngeland,Mathias Lønne Dyngeland,GK,SUB,67,69,27,Brann,925000.0,1
+NZL,New Zealand,C. Wood,Christopher Grant Wood,ST,ST,75,75,31,Nottingham Forest,4800000.0,1
+NZL,New Zealand,L. Cacace,Liberato Gianpaolo Cacace,"LB, LWB",LB,71,81,22,Empoli,4000000.0,1
+NZL,New Zealand,M. Rojas,Marco Rojas,"LW, LM, RW",SUB,69,69,31,,,1
+NZL,New Zealand,M. Boxall,Michael Joseph Boxall,CB,RCB,69,69,34,Minnesota United,450000.0,1
+NZL,New Zealand,R. Thomas,Ryan Jared Thomas,"CM, CAM, CDM",RES,69,69,28,PEC Zwolle,1400000.0,1
+NZL,New Zealand,M. Stamenić,Marko Seufatu Nikola Stamenic,"CM, CDM",RCM,68,80,21,,,1
+NZL,New Zealand,S. Singh,Sarpreet Singh,"CAM, RM, LM",RES,68,71,24,Hansa Rostock,1600000.0,1
+NZL,New Zealand,O. Sail,Oliver Sail,GK,GK,68,70,27,Perth Glory,1100000.0,1
+NZL,New Zealand,B. Tuiloma,Bill Tuiloma,"CB, RB",RB,67,67,28,Charlotte,875000.0,1
+NZL,New Zealand,M. Garbett,Matthew Jimmy David Garbett,"CAM, CM",LCM,66,78,21,,,1
+NZL,New Zealand,E. Just,Elijah Henry Just,"LW, CF",LW,66,74,23,,,1
+NZL,New Zealand,J. Bell,Joe Zen Robert Bell,"CM, CDM",CDM,66,71,24,Viking,1300000.0,1
+NZL,New Zealand,S. Marinović,Stefan Tone Marinovic,GK,SUB,65,65,31,,,1
+NZL,New Zealand,C. Lewis,Clayton Rhys Lewis,"CDM, CM, CAM",SUB,65,65,26,Macarthur,700000.0,1
+NZL,New Zealand,B. Waine,Benjamin Peter Waine,ST,SUB,64,73,22,Plymouth Argyle,1300000.0,1
+NZL,New Zealand,C. McCowatt,Callum William McCowatt,"CM, LM, CF",RW,64,70,24,Silkeborg,925000.0,1
+NZL,New Zealand,F. de Vries,Francis de Vries,"LB, CB",SUB,64,64,28,,,1
+NZL,New Zealand,C. Elliot,Callan Rennie Elliot,RB,SUB,63,69,23,,,1
+NZL,New Zealand,N. Pijnaker,Nando Zen Pijnaker,CB,LCB,63,67,24,Sligo Rovers,625000.0,1
+NZL,New Zealand,A. Greive,Alexander Greive,ST,RES,63,67,24,St. Mirren,700000.0,1
+NZL,New Zealand,M. Crocombe,Maxime Teremoana Crocombe,GK,SUB,63,63,29,Burton Albion,325000.0,1
+NZL,New Zealand,M. Mata,Max Mata,ST,SUB,62,66,22,Shrewsbury Town,600000.0,1
+NZL,New Zealand,T. Payne,Timothy Payne,"CB, RB",SUB,62,62,29,Wellington Phoenix,325000.0,1
+NZL,New Zealand,D. Wynne,Deklan Terrence Wynne,LB,SUB,62,62,28,,,1
+NZL,New Zealand,N. Tzanev,Nikola Tzanev,GK,SUB,61,63,26,AFC Wimbledon,300000.0,1
+NZL,New Zealand,F. Surman,Finn Surman,CB,SUB,60,73,19,Wellington Phoenix,550000.0,1
+POR,Portugal,Rúben Dias,Rúben dos Santos Gato Alves Dias,CB,RCB,89,90,26,Manchester City,106500000.0,4
+POR,Portugal,Bruno Fernandes,Bruno Miguel Borges Fernandes,"CAM, CM",LCM,88,88,28,Manchester United,92000000.0,4
+POR,Portugal,Bernardo Silva,Bernardo Mota Veiga de Carvalho e Silva,"CM, RW",RW,88,88,28,Manchester City,91500000.0,3
+POR,Portugal,Rafael Leão,Rafael Alexandre Conceição Leão,"LW, CF, ST",LW,86,91,24,Milan,102500000.0,2
+POR,Portugal,Cristiano Ronaldo,Cristiano Ronaldo dos Santos Aveiro,ST,ST,86,86,38,Al Nassr,23000000.0,5
+POR,Portugal,João Cancelo,João Pedro Cavaco Cancelo,"LB, RB",LWB,86,86,29,FC Barcelona,59500000.0,3
+POR,Portugal,Diogo Jota,Diogo José Teixeira da Silva,"CF, LW",SUB,85,87,26,Liverpool,67500000.0,2
+POR,Portugal,Rúben Neves,Rúben Diogo da Silva Neves,"CDM, CM",RCM,84,86,26,Al Hilal,47000000.0,3
+POR,Portugal,Palhinha,João Maria Lobo Alves Palhinha Gonçalves,"CDM, CM",SUB,83,84,27,Fulham,37000000.0,2
+POR,Portugal,Diogo Costa,Diogo Meireles Costa,GK,GK,82,88,23,Porto,39000000.0,2
+POR,Portugal,Nuno Mendes,Nuno Alexandre Tavares Mendes,"LB, LWB",SUB,82,87,21,Paris Saint Germain,43500000.0,2
+POR,Portugal,R. Guerreiro,Raphaël Adelino José Guerreiro,"LB, LM, CM",SUB,82,82,29,FC Bayern München,27000000.0,3
+POR,Portugal,Otávio,Otávio Edmilson da Silva Monteiro,"RM, LM",SUB,82,82,28,Al Nassr,30500000.0,2
+POR,Portugal,Ricardo Horta,Ricardo Jorge da Luz Horta,"CAM, CF, RM",SUB,82,82,28,Sporting Braga,30500000.0,1
+POR,Portugal,João Félix,João Félix Sequeira,"CF, ST, LW",SUB,81,87,23,FC Barcelona,41000000.0,3
+POR,Portugal,Pepe,Kléper Laveran de Lima Ferreira,CB,CB,81,81,40,Porto,,4
+POR,Portugal,Rui Patrício,Rui Pedro dos Santos Patrício,GK,SUB,81,81,35,Roma,2900000.0,3
+POR,Portugal,Danilo Pereira,Danilo Luís Hélio Pereira,"CDM, CB",LCB,81,81,31,Paris Saint Germain,18000000.0,3
+POR,Portugal,Gonçalo Ramos,Gonçalo Matias Ramos,ST,SUB,80,87,22,Paris Saint Germain,43000000.0,1
+POR,Portugal,Diogo Dalot,José Diogo Dalot Teixeira,RB,RWB,80,84,24,Manchester United,28000000.0,2
+POR,Portugal,Vitinha,Vítor Machado Ferreira,CM,SUB,80,84,23,Paris Saint Germain,30000000.0,2
+POR,Portugal,Gonçalo Inácio,Gonçalo Bernardo Inácio,CB,SUB,79,86,21,Sporting CP,33000000.0,1
+POR,Portugal,José Sá,José Pedro Malheiro de Sá,GK,RES,79,79,30,Wolverhampton Wanderers,11500000.0,2
+POR,Portugal,António Silva,António João Pereira Albuquerque Tavares Silva,CB,RES,78,88,19,Benfica,28500000.0,2
+POR,Portugal,Renato Sanches,Renato Júnior Luz Sanches,"CM, RM",RES,78,81,25,Roma,18500000.0,3
+POR,Portugal,Nélson Semedo,Nélson Cabral Semedo,"RB, RWB",SUB,78,78,29,Wolverhampton Wanderers,12500000.0,2
+QAT,Qatar,A. Afif,Akram Hassan Afif,"LM, CF, CAM",LM,76,76,26,,,1
+QAT,Qatar,A. Ali,Almoez Ali Zainalabiddin Abdulla,"ST, RM",ST,71,72,26,,,1
+QAT,Qatar,K. Boudiaf,Karim Boudiaf,"CM, CDM",RCM,71,71,32,,,1
+QAT,Qatar,H. Al Haydos,Hassan Khalid Al Heidos,"RM, CAM, CM",RM,70,70,32,,,1
+QAT,Qatar,A. Hatem,Abdulaziz Hatem Mohammed Abdullah,"CM, CDM",LCM,70,70,32,,,1
+QAT,Qatar,B. Khoukhi,Boualem Khoukhi,"CB, CDM",LCB,70,70,32,,,1
+QAT,Qatar,H. Ahmed,Homam Ahmed Ahmed,LB,LB,68,74,23,,,1
+QAT,Qatar,I. Mohammad,Ismaeel Mohammad Mohammad,"RB, RM",RB,68,68,33,,,1
+QAT,Qatar,Pedro Miguel,Pedro Miguel C. Deus Correia,"RB, CB",SUB,68,68,32,,,1
+QAT,Qatar,A. Asad,Ali Assadalla Thaimn Qambar,"CAM, RM, LM",SUB,68,68,30,,,1
+QAT,Qatar,M. Barsham,Meshaal Aissa Barsham,GK,GK,67,73,25,,,1
+QAT,Qatar,B. Al Rawi,Bassam Hisham Al Rawi,"CB, RB",RCB,67,71,25,,,1
+QAT,Qatar,A. Fathi,Ahmed Fathi,"CDM, CM",CDM,67,67,30,,,1
+QAT,Qatar,T. Salman,Tarek Salman Salman,"CB, LB",RES,66,71,25,,,1
+QAT,Qatar,M. Muntari,Mohammed Muntari,ST,SUB,66,66,29,,,1
+QAT,Qatar,S. Zakaria,Salah Zakaria Hassan,GK,SUB,65,72,24,,,1
+QAT,Qatar,A. Madibo,Assim Omer Al Haj Madibo,"CDM, CM",SUB,65,68,26,,,1
+QAT,Qatar,S. Al Sheeb,Saad Abdullah Al Sheeb,GK,SUB,65,65,33,,,1
+QAT,Qatar,A. Alaaeldin,Ahmed Alaa Eldin Abdelmotaal,ST,SUB,65,65,30,,,1
+QAT,Qatar,M. Kheder,Musab Kheder,"RB, CB",RES,65,65,29,,,1
+QAT,Qatar,M. Waad,Mohammed Waed Abdulwahhab Al Bayati,"CDM, CB",SUB,64,71,23,,,1
+QAT,Qatar,K. Muneer,Khalid Muneer Mazeed,LM,RES,64,67,25,,,1
+QAT,Qatar,A. Marafee,Abdullah Marafee,CM,SUB,64,64,31,,,1
+QAT,Qatar,J. Gaber,Jassem Gaber Abdulsallam,"CB, CDM",SUB,62,73,21,,,1
+QAT,Qatar,S. Al Hajri,Salem Ali Al Hajri,"CDM, CB",SUB,62,64,27,,,1
+QAT,Qatar,M. Tarek,Moustafa Tarek,CM,SUB,60,71,22,,,1
+SCO,Scotland,A. Robertson,Andrew Robertson,LB,LWB,86,86,29,Liverpool,59500000.0,3
+SCO,Scotland,K. Tierney,Kieran Tierney,LB,LCB,80,82,26,Real Sociedad,24000000.0,2
+SCO,Scotland,S. McTominay,Scott McTominay,"CDM, CM",RDM,79,82,26,Manchester United,20500000.0,2
+SCO,Scotland,J. McGinn,John McGinn,"CM, RM, CDM",LAM,79,79,28,Aston Villa,17500000.0,2
+SCO,Scotland,C. McGregor,Callum William McGregor,"CDM, CM",LDM,79,79,30,Celtic,14500000.0,1
+SCO,Scotland,A. Hickey,Aaron Buchanan Hickey,"RB, RWB, LB",RWB,76,82,21,Brentford,11500000.0,1
+SCO,Scotland,L. Ferguson,Lewis Ferguson,"CM, CDM, CAM",SUB,75,81,23,Bologna,9000000.0,1
+SCO,Scotland,G. Taylor,Greg John Taylor,LB,SUB,75,78,25,Celtic,7000000.0,1
+SCO,Scotland,C. Adams,Ché Adams,ST,RES,75,76,26,Southampton,6500000.0,1
+SCO,Scotland,A. Gunn,Angus Gunn,GK,GK,74,77,27,Norwich City,4100000.0,1
+SCO,Scotland,R. Jack,Ryan Jack,"CM, CDM",SUB,74,74,31,Rangers,3500000.0,1
+SCO,Scotland,L. Cooper,Liam Cooper,CB,SUB,74,74,31,Leeds United,2900000.0,1
+SCO,Scotland,R. Christie,Ryan Christie,"RM, RW",RAM,74,74,28,AFC Bournemouth,4200000.0,1
+SCO,Scotland,S. McKenna,Scott McKenna,CB,SUB,73,76,26,Nottingham Forest,3500000.0,1
+SCO,Scotland,J. Hendry,Jack Hendry,CB,CB,73,75,28,Al Ettifaq,3100000.0,1
+SCO,Scotland,D. Turnbull,David Turnbull,"CM, CAM",RES,73,75,23,Celtic,3900000.0,1
+SCO,Scotland,G. Hanley,Grant Hanley,CB,SUB,73,73,31,Norwich City,2100000.0,1
+SCO,Scotland,S. Armstrong,Stuart Armstrong,"CM, RM",SUB,73,73,31,Southampton,2500000.0,1
+SCO,Scotland,N. Patterson,Nathan Kenneth Patterson,"RB, RWB",SUB,72,82,21,Everton,5000000.0,1
+SCO,Scotland,B. Gilmour,Billy Gilmour,"CDM, CM",SUB,72,80,22,Brighton & Hove Albion,5000000.0,1
+SCO,Scotland,K. McLean,Kenny McLean,"CDM, CM, LB",SUB,72,72,31,Norwich City,1600000.0,1
+SCO,Scotland,R. Porteous,Ryan Porteous,CB,RCB,71,75,24,Watford,2400000.0,1
+SCO,Scotland,Z. Clark,Zander Clark,GK,SUB,71,71,31,Hearts,1000000.0,1
+SCO,Scotland,L. Dykes,Lyndon John Dykes,ST,ST,70,71,27,Queens Park Rangers,1900000.0,1
+SCO,Scotland,J. Brown,Jacob Brown,"ST, RM",RES,69,72,25,Luton Town,1900000.0,1
+SCO,Scotland,L. Kelly,Liam Patrick Kelly,GK,SUB,67,68,27,Motherwell,875000.0,1
+SWE,Sweden,A. Isak,Alexander Isak,"ST, LW",LS,81,86,23,Newcastle United,39500000.0,2
+SWE,Sweden,D. Kulusevski,Dejan Kulusevski,RW,RM,81,85,23,Tottenham Hotspur,37000000.0,2
+SWE,Sweden,V. Lindelöf,Victor Jörgen Nilsson Lindelöf,CB,LCB,80,81,28,Manchester United,20000000.0,2
+SWE,Sweden,E. Forsberg,Emil Peter Forsberg,"CAM, CF",LM,80,80,31,RB Leipzig,17500000.0,3
+SWE,Sweden,J. Karlsson,Karl Jesper Karlsson,"LM, LW",SUB,78,81,24,Bologna,19000000.0,2
+SWE,Sweden,V. Claesson,Viktor Johan Anton Claesson,CM,SUB,77,77,31,København,8500000.0,1
+SWE,Sweden,M. Svanberg,Mattias Olof Svanberg,"CM, CDM",RCM,76,80,24,VfL Wolfsburg,10500000.0,2
+SWE,Sweden,L. Augustinsson,Hans Carl Ludwig Augustinsson,"LB, LM, LWB",LB,76,76,29,Anderlecht,6500000.0,1
+SWE,Sweden,I. Hien,Isak Hien,CB,RCB,75,83,24,Hellas Verona,11500000.0,1
+SWE,Sweden,V. Gyökeres,Viktor Einar Gyökeres,ST,RS,75,80,25,Sporting CP,8500000.0,1
+SWE,Sweden,S. Gustafson,Samuel Gustafson,"CDM, CM",SUB,75,76,28,Häcken,5500000.0,1
+SWE,Sweden,R. Olsen,Robin Patrick Olsen,GK,GK,75,75,33,Aston Villa,1800000.0,1
+SWE,Sweden,C. Starfelt,Carl Anders Theodor Starfelt,CB,SUB,74,76,28,Celta de Vigo,4200000.0,1
+SWE,Sweden,A. Elanga,Anthony David Junior Elanga,"RW, ST, LW",SUB,73,82,21,Nottingham Forest,7000000.0,1
+SWE,Sweden,J. Cajuste,Jens-Lys Michel Cajuste,"CDM, CM",SUB,73,79,23,Napoli,4400000.0,1
+SWE,Sweden,H. Ekdal,Hjalmar Ekdal,CB,RES,73,79,24,Burnley,4400000.0,1
+SWE,Sweden,A. Ekdal,Albin Ekdal,"CDM, CM",LCM,73,73,33,Spezia,1500000.0,2
+SWE,Sweden,E. Holm,Emil Alfons Holm,"RWB, RB, RM",RES,72,80,23,Atalanta,5000000.0,1
+SWE,Sweden,J. Karlström,Jesper Karlström,CDM,SUB,72,73,28,Lech Poznań,2300000.0,1
+SWE,Sweden,V. Johansson,Viktor Tobias Johansson,GK,SUB,71,74,24,Rotherham United,2000000.0,1
+SWE,Sweden,K. Nordfeldt,Bo Kristoffer Nordfeldt,GK,SUB,71,71,34,AIK,325000.0,1
+SWE,Sweden,M. Rohdén,Marcus Christer Rohdén,"CM, RM",RES,71,71,32,Fatih Karagümrük,1500000.0,1
+SWE,Sweden,R. Quaison,Robin Kwamina Quaison,"CF, ST, LM",SUB,70,70,29,Al Ettifaq,1600000.0,1
+SWE,Sweden,K. Sema,Ken Nlata Sema,"LM, LW",SUB,70,70,29,Watford,1600000.0,1
+SWE,Sweden,L. Wahlqvist,Linus Egnell Wahlqvist,"RB, CB",RB,69,72,26,Pogoń Szczecin,1700000.0,1
+SWE,Sweden,G. Lagerbielke,Gustaf Lagerbielke,CB,SUB,67,78,23,Celtic,2100000.0,1
+USA,United States,C. Pulisic,Christian Pulisic,"LW, RW, LM",LW,79,82,24,Milan,24000000.0,3
+USA,United States,G. Reyna,Giovanni Alejandro Reyna,"RM, CAM, LM",RW,78,85,20,Borussia Dortmund,28000000.0,2
+USA,United States,T. Adams,Tyler Shaan Adams,"CDM, CM",CDM,78,80,24,AFC Bournemouth,16500000.0,3
+USA,United States,M. Turner,Matthew Charles Turner,GK,GK,77,79,29,Nottingham Forest,8500000.0,1
+USA,United States,J. Ferreira,Jesús David Ferreira Castro,"ST, CAM",RES,76,83,22,Dallas,15500000.0,1
+USA,United States,S. Dest,Sergiño Gianni Dest,"RB, LB",RB,76,82,22,PSV,11500000.0,1
+USA,United States,W. McKennie,Weston James Earl McKennie,"CM, CDM, RM",RCM,76,80,24,Juventus,10500000.0,2
+USA,United States,A. Robinson,Antonee Robinson,"LB, LWB",LB,76,77,25,Fulham,8000000.0,1
+USA,United States,W. Zimmerman,Walker Dwain Zimmerman,CB,SUB,76,76,30,Nashville SC,6000000.0,2
+USA,United States,Z. Steffen,Zack Steffen,GK,SUB,75,75,28,Manchester City,4000000.0,1
+USA,United States,Y. Musah,Yunus Dimoara Musah,"CM, RM",LCM,74,83,20,Milan,9000000.0,1
+USA,United States,B. Aaronson,Brenden Russell Aaronson,"CAM, RM, CM",SUB,74,82,22,FC Union Berlin,9500000.0,1
+USA,United States,T. Weah,Timothy Tarpeh Weah,"RM, LB, RB",SUB,74,81,23,Juventus,8500000.0,2
+USA,United States,M. McKenzie,Mark Alexander McKenzie,CB,SUB,74,81,24,Genk,8000000.0,2
+USA,United States,J. Scally,Joseph Scally,RB,SUB,74,80,20,Borussia Mönchengladbach,6000000.0,1
+USA,United States,A. Trusty,Auston Levi-Jesaiah Trusty,"CB, LB",RES,73,79,24,Sheffield United,4400000.0,1
+USA,United States,J. Sargent,Joshua Thomas Sargent,"ST, RM",SUB,73,77,23,Norwich City,4400000.0,1
+USA,United States,L. de la Torre,Luca Daniel de la Torre,"LM, CM, CDM",SUB,73,76,25,Celta de Vigo,4000000.0,1
+USA,United States,T. Ream,Timothy Michael Ream,CB,LCB,73,73,35,Fulham,800000.0,1
+USA,United States,M. Robinson,Miles Gordon Robinson,CB,RCB,72,77,26,Atlanta United,3100000.0,1
+USA,United States,E. Horvath,Ethan Shea Horvath,GK,SUB,72,74,28,Nottingham Forest,2000000.0,1
+USA,United States,R. Pepi,Ricardo Daniel Pepi,ST,ST,71,83,20,PSV,4500000.0,1
+USA,United States,D. Dike,Daryl Dike,ST,SUB,71,80,23,West Bromwich Albion,4200000.0,1
+USA,United States,A. Zendejas,Alejandro Zendejas Saavedra,"RM, CM, LM",SUB,71,73,25,,,1
+USA,United States,A. Soñora,Alan Soñora,"CM, CAM, CDM",SUB,71,73,24,Huracán,2400000.0,1
+USA,United States,T. Booth,Taylor Anthony Booth,"RW, CAM",RES,69,78,22,FC Utrecht,3100000.0,1
